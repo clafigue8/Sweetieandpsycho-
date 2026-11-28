@@ -94,7 +94,14 @@
     activeProducts().some((p) => (p.collections || []).includes(c.id)));
   const findProduct = (id) => DATA.products.find((p) => p.id === id);
   const priceOf = (p, opt) => (p.optionPrices && opt != null && opt in p.optionPrices ? Number(p.optionPrices[opt]) : p.price);
-  const inStock = (p) => p.stock == null || p.stock === "" || Number(p.stock) > 0;
+  // Variantes: optionStock / optionImages / optionPrices por nombre de variante.
+  const stockOf = (p, opt) => (p.optionStock && opt != null && opt in p.optionStock ? p.optionStock[opt] : p.stock);
+  const availOf = (p, opt) => { const s = stockOf(p, opt); return s == null || s === "" || Number(s) > 0; };
+  const maxOf = (p, opt) => { const s = stockOf(p, opt); return s == null || s === "" ? 99 : Math.max(0, Number(s)); };
+  const inStock = (p) => (p.stock == null || p.stock === "" || Number(p.stock) > 0) &&
+    (!(p.options || []).length || !p.optionStock || p.options.some((o) => availOf(p, o)));
+  const minPrice = (p) => ((p.options || []).length && p.optionPrices ? Math.min(...p.options.map((o) => priceOf(p, o))) : p.price);
+  const pricesVary = (p) => (p.options || []).length > 1 && p.optionPrices && new Set(p.options.map((o) => priceOf(p, o))).size > 1;
 
   // ---------- Rutas: #/  #/coleccion/:id  #/producto/:id ----------
   let backHash = "#/";
@@ -490,8 +497,8 @@
   let NEWEST = null;
   function card(p) {
     NEWEST ??= newestIds();
-    const sale = p.comparePrice > p.price;
-    const pct = sale ? Math.round((1 - p.price / p.comparePrice) * 100) : 0;
+    const sale = p.comparePrice > minPrice(p);
+    const pct = sale ? Math.round((1 - minPrice(p) / p.comparePrice) * 100) : 0;
     const few = p.stock !== "" && p.stock != null && Number(p.stock) > 0 && Number(p.stock) <= 3;
     const badges = !inStock(p) ? `<span class="badge dark">Agotado</span>`
       : (sale ? `<span class="badge">−${pct}%</span>` : NEWEST.has(p.id) ? `<span class="badge new">Nuevo</span>` : "") +
@@ -502,7 +509,7 @@
       <div class="card-body">
         <h3>${esc(p.name)}</h3>
         ${(() => { const rs = ratingSummary(reviewsFor(p.id)); return rs ? `<div class="rating">${starsHtml(rs.avg)} <small>(${rs.count})</small></div>` : ""; })()}
-        <div class="price">${p.optionPrices ? "Desde " : ""}${money(p.price)}${sale ? `<s>${money(p.comparePrice)}</s>` : ""}</div>
+        <div class="price">${pricesVary(p) ? "Desde " : ""}${money(minPrice(p))}${sale ? `<s>${money(p.comparePrice)}</s>` : ""}</div>
       </div>
     </a>`;
   }
@@ -512,7 +519,9 @@
     const p = findProduct(id);
     if (!p || p.status !== "active") { location.hash = "#/"; return; }
     closeOverlay("cart"); closeOverlay("menu");
-    modalState = { p, img: 0, opt: (p.options || [])[0] || "", qty: 1 };
+    const first = (p.options || []).find((o) => availOf(p, o)) || (p.options || [])[0] || "";
+    const fi = p.optionImages && p.optionImages[first] ? (p.images || []).indexOf(p.optionImages[first]) : -1;
+    modalState = { p, img: fi > 0 ? fi : 0, opt: first, qty: 1 };
     drawProduct();
     openOverlay("product");
   }
@@ -520,11 +529,12 @@
   function drawProduct() {
     const { p, img, opt, qty } = modalState;
     const imgs = p.images || [];
-    const sale = p.comparePrice > p.price;
-    const avail = inStock(p);
+    const sale = p.comparePrice > priceOf(p, opt);
+    const avail = inStock(p) && availOf(p, opt);
     const prs = reviewsFor(p.id), rs = ratingSummary(prs);
-    const stockTxt = p.stock === "" || p.stock == null ? "" :
-      Number(p.stock) <= 0 ? "Agotado" : Number(p.stock) <= 3 ? `¡Solo quedan ${p.stock}!` : "Disponible";
+    const vs = stockOf(p, opt);
+    const stockTxt = vs === "" || vs == null ? "" :
+      Number(vs) <= 0 ? "Agotado" : Number(vs) <= 3 ? `¡Solo quedan ${vs}!` : "Disponible";
     $("#product-modal").innerHTML = `
       <button class="icon-btn close" data-close="product" aria-label="Cerrar">✕</button>
       <div class="prod-top"><button data-close="product">← Volver</button><span>${esc(DATA.store.name)}</span></div>
@@ -542,7 +552,7 @@
         ${(p.options || []).length ? `<div>
           <div class="opt-label">${esc(p.optionName || "Opción")}: ${esc(opt)}</div>
           <div class="opts">${p.options.map((o) =>
-            `<button class="${o === opt ? "active" : ""}" data-opt="${esc(o)}">${esc(o)}</button>`).join("")}</div>
+            `<button class="${o === opt ? "active" : ""} ${availOf(p, o) ? "" : "out"}" data-opt="${esc(o)}" title="${availOf(p, o) ? "" : "Agotado"}">${esc(o)}</button>`).join("")}</div>
         </div>` : ""}
         <div style="display:flex;gap:1rem;align-items:center;flex-wrap:wrap">
           <div class="qty"><button data-qty="-1" aria-label="Menos">−</button><span>${qty}</span><button data-qty="1" aria-label="Más">+</button></div>
@@ -565,9 +575,14 @@
     const t = e.target.closest("button");
     if (!t || !modalState || t.dataset.review != null) return;
     if (t.dataset.img) modalState.img = Number(t.dataset.img);
-    else if (t.dataset.opt != null) modalState.opt = t.dataset.opt;
-    else if (t.dataset.qty) {
-      const max = modalState.p.stock === "" || modalState.p.stock == null ? 99 : Number(modalState.p.stock);
+    else if (t.dataset.opt != null) {
+      const p = modalState.p, o = t.dataset.opt;
+      modalState.opt = o;
+      modalState.qty = Math.max(1, Math.min(modalState.qty, maxOf(p, o) || 1));
+      const ii = p.optionImages && p.optionImages[o] ? (p.images || []).indexOf(p.optionImages[o]) : -1;
+      if (ii >= 0) modalState.img = ii;
+    } else if (t.dataset.qty) {
+      const max = maxOf(modalState.p, modalState.opt);
       modalState.qty = Math.min(max, Math.max(1, modalState.qty + Number(t.dataset.qty)));
     } else if (t.id === "add-to-cart") {
       addToCart(modalState.p, modalState.opt, modalState.qty);
@@ -594,7 +609,7 @@
 
   function addToCart(p, opt, qty) {
     const ex = cart.find((l) => l.id === p.id && l.opt === opt);
-    const max = p.stock === "" || p.stock == null ? 99 : Number(p.stock);
+    const max = maxOf(p, opt);
     if (ex) ex.qty = Math.min(max, ex.qty + qty);
     else cart.push({ id: p.id, opt, qty });
     save(CART_KEY, cart);
@@ -701,7 +716,7 @@
     body.innerHTML = cart.map((l, i) => {
       const p = findProduct(l.id);
       return `<div class="line">
-        <div class="line-img">${media(p)}</div>
+        <div class="line-img">${(() => { const vi = p.optionImages && p.optionImages[l.opt] ? (p.images || []).indexOf(p.optionImages[l.opt]) : -1; return media(p, vi > 0 ? vi : 0); })()}</div>
         <div>
           <h4>${esc(p.name)}</h4>
           ${l.opt ? `<small>${esc(p.optionName || "Opción")}: ${esc(l.opt)}</small>` : ""}
@@ -732,7 +747,7 @@
     if (b.dataset.line) {
       const l = cart[b.dataset.line];
       const p = findProduct(l.id);
-      const max = p.stock === "" || p.stock == null ? 99 : Number(p.stock);
+      const max = maxOf(p, l.opt);
       l.qty = Math.min(max, l.qty + Number(b.dataset.d));
       if (l.qty <= 0) cart.splice(b.dataset.line, 1);
     } else if (b.dataset.remove) cart.splice(b.dataset.remove, 1);

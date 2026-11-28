@@ -179,3 +179,13 @@ dialog form { padding: 1.2rem 1.4rem; }
 .crop-aspects { display: flex; gap: .4rem; flex-wrap: wrap; }
 .crop-aspects button { border: 1px solid var(--line); background: var(--bg); color: var(--text); border-radius: 99px; padding: .3rem .8rem; font-size: .85rem; }
 .crop-aspects button.active { background: var(--brand); border-color: var(--brand); color: #fff; }
+
+/* Variantes */
+.var-box { border: 1px dashed var(--line); border-radius: 10px; padding: .6rem .8rem; }
+.var-list { display: grid; gap: .4rem; }
+.var-row { display: grid; grid-template-columns: 1.4fr .8fr .8fr 1.2fr auto; gap: .4rem; align-items: center; }
+.var-row input, .var-row select { padding: .4rem .5rem; font-size: .88rem; }
+.var-row .vimg { display: flex; gap: .3rem; align-items: center; }
+.var-row .vimg img { width: 34px; height: 34px; border-radius: 6px; object-fit: cover; background: var(--line); }
+.var-head { font-size: .72rem; color: var(--muted); font-weight: 700; text-transform: uppercase; }
+@media (max-width: 640px) { .var-row { grid-template-columns: 1fr 1fr; } .var-row .vimg { grid-column: 1 / -1; } .var-head { display: none; } }

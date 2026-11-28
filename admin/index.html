@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Administrar tienda</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
-  <link rel="stylesheet" href="admin.css?v=20261128h">
+  <link rel="stylesheet" href="admin.css?v=20261128i">
 </head>
 <body>
 
@@ -306,9 +306,13 @@
         <div class="checks" id="p-collections"></div>
         <p class="muted" style="font-size:.8rem;margin-top:.3rem" id="p-auto-hint"></p>
       </div>
-      <div class="row">
-        <label>Nombre de la opción<input name="optionName" placeholder="Talla, Color…"></label>
-        <label class="grow">Valores (separados por coma)<input name="options" placeholder="CH, M, G"></label>
+      <div class="var-box">
+        <div class="row" style="align-items:end">
+          <label style="max-width:260px">Variantes por<input name="optionName" placeholder="Color, Talla, Diseño…"></label>
+          <button type="button" class="btn ghost sm" id="p-var-add">+ Agregar variante</button>
+        </div>
+        <p class="muted" style="font-size:.8rem;margin:.3rem 0">Precio vacío = usa el precio del producto. Inventario vacío = sin límite. La foto se muestra al elegir la variante.</p>
+        <div id="p-variants" class="var-list"></div>
       </div>
       <fieldset class="restock-box">
         <legend><label class="check"><input type="checkbox" name="restock"> 🛒 Agregar a la lista de compras por hacer</label></legend>
@@ -421,6 +425,6 @@
   </dialog>
 
   <div class="toast" id="toast" hidden></div>
-  <script src="admin.js?v=20261128h"></script>
+  <script src="admin.js?v=20261128i"></script>
 </body>
 </html>

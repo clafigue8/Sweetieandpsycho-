@@ -266,7 +266,14 @@
       copy.status = "draft"; copy.createdAt = new Date().toISOString().slice(0, 10);
       data.products.splice(i + 1, 0, copy); toast("Duplicado como borrador");
     }
-    if (b.dataset.act === "soldout") { p.stock = 0; toast("Marcado como agotado"); }
+    if (b.dataset.act === "soldout") {
+      p.stock = 0;
+      if ((p.options || []).length && p.optionStock) p.optionStock = Object.fromEntries(p.options.map((o) => [o, 0]));
+      toast("Marcado como agotado");
+    }
+    if (b.dataset.act === "instock" && (p.options || []).length && p.optionStock) {
+      openProduct(i); toast("Escribe el inventario de cada variante y guarda"); return;
+    }
     if (b.dataset.act === "instock") {
       const n = prompt(`¿Cuántas piezas de “${p.name}” tienes ahora? (vacío = sin control de inventario)`, "");
       if (n == null) return;
@@ -300,7 +307,12 @@
     f.name.value = p.name; f.description.value = p.description || "";
     f.price.value = p.price; f.comparePrice.value = p.comparePrice || "";
     f.stock.value = p.stock ?? ""; f.optionName.value = p.optionName || "";
-    f.options.value = (p.options || []).join(", "); f.paymentLink.value = p.paymentLink || "";
+    f.paymentLink.value = p.paymentLink || "";
+    editing.variants = (p.options || []).map((o) => ({ name: o,
+      price: p.optionPrices && o in p.optionPrices ? p.optionPrices[o] : "",
+      stock: p.optionStock && o in p.optionStock ? p.optionStock[o] : "",
+      image: (p.optionImages && p.optionImages[o]) || "" }));
+    drawVariants();
     f.status.value = p.status; f.featured.checked = !!p.featured;
     f.restock.checked = !!p.restock; f.restockQty.value = p.restockQty ?? ""; f.restockNote.value = p.restockNote || "";
     f.trending.checked = !!p.trending; f.tags.value = (p.tags || []).join(", ");
@@ -336,6 +348,35 @@
   $("#p-collections").addEventListener("change", (e) => editing?.manual.add(e.target.value));
   $("#p-soldout").onclick = () => { $("#p-form").stock.value = 0; toast("Inventario en 0: se mostrará como Agotado al guardar"); };
 
+  // ---------- Variantes ----------
+  function drawVariants() {
+    const imgs = editing.images.filter((x) => !x.startsWith("uploading:"));
+    for (const v of editing.variants) if (v.image && !imgs.includes(v.image)) v.image = "";
+    const base = $("#p-form").price.value || "";
+    $("#p-variants").innerHTML = editing.variants.length ? `<div class="var-row var-head"><span>Variante</span><span>Precio</span><span>Inventario</span><span>Foto</span><span></span></div>` +
+      editing.variants.map((v, i) => `<div class="var-row" data-v="${i}">
+        <input data-vk="name" value="${esc(v.name)}" placeholder="Ej. Negro">
+        <input data-vk="price" type="number" min="0" step="0.01" value="${esc(v.price)}" placeholder="${esc(base) || "Precio"}">
+        <input data-vk="stock" type="number" min="0" step="1" value="${esc(v.stock)}" placeholder="∞">
+        <div class="vimg">${v.image ? `<img src="${esc(imgSrc(v.image))}" alt="">` : ""}
+          <select data-vk="image"><option value="">Sin foto</option>${imgs.map((src, k) => `<option value="${esc(src)}" ${src === v.image ? "selected" : ""}>Foto ${k + 1}</option>`).join("")}</select></div>
+        <span><button type="button" class="icon" data-vup="${i}" title="Subir" ${i ? "" : "disabled"}>↑</button><button type="button" class="icon" data-vdel="${i}" title="Quitar">✕</button></span>
+      </div>`).join("") : `<span class="muted" style="font-size:.85rem">Sin variantes. Agrega una si el producto viene en varios colores, tallas o diseños.</span>`;
+  }
+  $("#p-var-add").onclick = () => { editing.variants.push({ name: "", price: "", stock: "", image: "" }); drawVariants(); $("#p-variants .var-row:last-child input")?.focus(); };
+  $("#p-variants").addEventListener("input", (e) => {
+    const k = e.target.dataset.vk; if (!k) return;
+    editing.variants[Number(e.target.closest("[data-v]").dataset.v)][k] = e.target.value;
+    if (k === "image") drawVariants();
+  });
+  $("#p-variants").addEventListener("click", (e) => {
+    const up = e.target.closest("[data-vup]"), del = e.target.closest("[data-vdel]"), vs = editing.variants;
+    if (up) { const i = Number(up.dataset.vup); [vs[i - 1], vs[i]] = [vs[i], vs[i - 1]]; }
+    else if (del) vs.splice(Number(del.dataset.vdel), 1); else return;
+    drawVariants();
+  });
+  $("#p-form").price.addEventListener("input", () => editing && drawVariants());
+
   function drawImages() {
     $("#p-images").innerHTML = editing.images.map((src, i) =>
       `<div class="img-tile ${src.startsWith("uploading:") ? "uploading" : ""}">
@@ -346,6 +387,7 @@
           <button type="button" data-img="right" data-i="${i}" title="Mover a la derecha">▶</button>
         </div>
       </div>`).join("") || `<span class="muted">Sin fotos. La primera foto es la portada.</span>`;
+    if (editing.variants) drawVariants();
   }
 
   $("#p-images").addEventListener("click", (e) => {
@@ -552,7 +594,6 @@
       images: editing.images,
       collections: $$("#p-collections input:checked").map((x) => x.value),
       optionName: f.optionName.value.trim(),
-      options: f.options.value.split(",").map((s) => s.trim()).filter(Boolean),
       paymentLink: f.paymentLink.value.trim(),
       status: f.status.value,
       featured: f.featured.checked,
@@ -563,6 +604,16 @@
       tags: splitList(f.tags.value),
       createdAt: old?.createdAt || new Date().toISOString().slice(0, 10),
     };
+    // Variantes
+    const vs = editing.variants.map((v) => ({ ...v, name: String(v.name).trim() })).filter((v) => v.name);
+    p.options = vs.map((v) => v.name);
+    const pick = (k, conv) => { const o = {}; for (const v of vs) if (v[k] !== "" && v[k] != null) o[v.name] = conv(v[k]); return Object.keys(o).length ? o : null; };
+    const op = pick("price", Number), os = pick("stock", (x) => Math.max(0, Math.round(Number(x)))), oi = pick("image", String);
+    op ? (p.optionPrices = op) : delete p.optionPrices;
+    os ? (p.optionStock = os) : delete p.optionStock;
+    oi ? (p.optionImages = oi) : delete p.optionImages;
+    if (os && vs.length && vs.every((v) => v.stock !== "" && v.stock != null)) p.stock = Object.values(os).reduce((a, b) => a + b, 0);
+    if (!vs.length) p.optionName = p.optionName || "";
     if (old) data.products[editing.index] = p; else data.products.unshift(p);
     renderProducts(); renderRestock(); changed();
     toast("Guardado. Presiona “Publicar” para que se vea en la tienda.");
@@ -619,6 +670,9 @@
     if (act === "add") p.restock = true;
     if (act === "trend") p.trending = !p.trending;
     if (act === "remove") p.restock = false;
+    if (act === "arrived" && (p.options || []).length && p.optionStock) {
+      p.restock = false; openProduct(Number(b.dataset.i)); toast("Escribe cuántas piezas llegaron de cada variante y guarda"); renderRestock(); return;
+    }
     if (act === "arrived") {
       const n = prompt(`¿Cuántas piezas de “${p.name}” llegaron?`, p.restockQty || "");
       if (n == null) return;
