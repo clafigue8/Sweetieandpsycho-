@@ -154,6 +154,16 @@
     "subtitle": "Accesorios de hombre",
     "cta": "Ver más",
     "link": "#/coleccion/accesorios-de-hombre"
+   },
+   {
+    "layout": "clean",
+    "image": "assets/slides/anime-comics.webp",
+    "ratio": "1080 / 1790",
+    "dark": true,
+    "title": "Anime y Cómics ✨",
+    "subtitle": "Sanrio, Snoopy, Marvel, One Piece y más",
+    "cta": "Ver más",
+    "link": "#/coleccion/anime-comics"
    }
   ]
  },
@@ -205,6 +215,58 @@
     "match",
     "pareja"
    ]
+  },
+  {
+   "id": "anime-comics",
+   "name": "Anime y Cómics ✨",
+   "description": "Accesorios de tus animes, cómics y personajes favoritos: Sanrio, Snoopy, Marvel, One Piece y más.",
+   "image": "assets/collections/anime-comics.webp",
+   "visible": true,
+   "keywords": [
+    "anime",
+    "comic",
+    "manga",
+    "marvel",
+    "spiderman",
+    "spider man",
+    "batman",
+    "loki",
+    "one piece",
+    "naruto",
+    "sailor moon",
+    "chainsaw",
+    "shingeki",
+    "levi",
+    "nezuco",
+    "nezuko",
+    "dragon ball",
+    "esferas del dragon",
+    "esfera de dragon",
+    "berserk",
+    "ace",
+    "sanrio",
+    "hello kitty",
+    "kuromi",
+    "my melody",
+    "melody",
+    "cinnamoroll",
+    "pompompurin",
+    "snoopy",
+    "stitch",
+    "castillo ambulante",
+    "totoro",
+    "ghibli",
+    "pokemon",
+    "pikachu",
+    "jojo",
+    "demon slayer",
+    "gama chan",
+    "punisher",
+    "star wars",
+    "baby yoda",
+    "venom"
+   ],
+   "exclude": []
   },
   {
    "id": "accesorios",
@@ -365,7 +427,8 @@
    ],
    "collections": [
     "medias",
-    "accesorios-de-hombre"
+    "accesorios-de-hombre",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -388,7 +451,8 @@
    "collections": [
     "medias",
     "accesorios-de-hombre",
-    "psycho-girls"
+    "psycho-girls",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -457,7 +521,8 @@
     "assets/products/aretes-loki-1.webp"
    ],
    "collections": [
-    "aritos"
+    "aritos",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -515,7 +580,8 @@
     "assets/products/pines-sanrio-6.webp"
    ],
    "collections": [
-    "pines-metalicos"
+    "pines-metalicos",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -556,7 +622,8 @@
     "assets/products/pines-spiderman-4.webp"
    ],
    "collections": [
-    "pines-metalicos"
+    "pines-metalicos",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -621,7 +688,8 @@
    ],
    "collections": [
     "accesorios-de-hombre",
-    "pines-metalicos"
+    "pines-metalicos",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -664,7 +732,8 @@
    ],
    "collections": [
     "accesorios-de-hombre",
-    "pines-metalicos"
+    "pines-metalicos",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -730,7 +799,8 @@
    ],
    "collections": [
     "sweet-girls",
-    "collares"
+    "collares",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -886,7 +956,8 @@
     "assets/products/aritos-de-snoopy-mwuah3mf.png"
    ],
    "collections": [
-    "aritos"
+    "aritos",
+    "anime-comics"
    ],
    "optionName": "",
    "options": [],
@@ -939,7 +1010,8 @@
     "assets/products/snoopy-que-respira-mwuaehju.png"
    ],
    "collections": [
-    "sweet-girls"
+    "sweet-girls",
+    "anime-comics"
    ],
    "optionName": "",
    "options": [],
@@ -1029,7 +1101,8 @@
    ],
    "collections": [
     "accesorios",
-    "ofertas"
+    "ofertas",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -1059,7 +1132,8 @@
    ],
    "collections": [
     "accesorios",
-    "accesorios-match"
+    "accesorios-match",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -1088,7 +1162,8 @@
    ],
    "collections": [
     "accesorios",
-    "accesorios-match"
+    "accesorios-match",
+    "anime-comics"
    ],
    "status": "draft",
    "stock": "",
@@ -1310,7 +1385,8 @@
    ],
    "collections": [
     "sweet-girls",
-    "collares"
+    "collares",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -1369,7 +1445,8 @@
    ],
    "collections": [
     "psycho-girls",
-    "pines-metalicos"
+    "pines-metalicos",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -1399,7 +1476,8 @@
    ],
    "collections": [
     "accesorios",
-    "accesorios-match"
+    "accesorios-match",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -1534,7 +1612,8 @@
    ],
    "collections": [
     "accesorios",
-    "ofertas"
+    "ofertas",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -1934,7 +2013,8 @@
    ],
    "collections": [
     "accesorios",
-    "ofertas"
+    "ofertas",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -2049,7 +2129,8 @@
    ],
    "collections": [
     "accesorios",
-    "accesorios-match"
+    "accesorios-match",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -2077,7 +2158,8 @@
     "assets/products/pin-metalico-54-3.webp"
    ],
    "collections": [
-    "pines-metalicos"
+    "pines-metalicos",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -2109,7 +2191,8 @@
     "assets/products/hoodie-spiderman-talla-m-4.webp"
    ],
    "collections": [
-    "ropa"
+    "ropa",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -2183,7 +2266,9 @@
    "images": [
     "assets/products/set-de-spiderman-1.webp"
    ],
-   "collections": [],
+   "collections": [
+    "anime-comics"
+   ],
    "status": "active",
    "stock": "",
    "optionName": "",
@@ -2262,7 +2347,8 @@
    "collections": [
     "accesorios",
     "accesorios-de-hombre",
-    "collares"
+    "collares",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -2338,7 +2424,9 @@
     "assets/products/stitch-azul-que-respira-2.webp",
     "assets/products/stitch-azul-que-respira-3.webp"
    ],
-   "collections": [],
+   "collections": [
+    "anime-comics"
+   ],
    "status": "active",
    "stock": "",
    "optionName": "",
@@ -2552,7 +2640,8 @@
     "assets/products/pin-metalico-51-3.webp"
    ],
    "collections": [
-    "pines-metalicos"
+    "pines-metalicos",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -2604,7 +2693,8 @@
     "assets/products/set-pines-stitch-2.webp"
    ],
    "collections": [
-    "pines-metalicos"
+    "pines-metalicos",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -2813,7 +2903,9 @@
     "assets/products/stitch-rosado-que-respira-1.webp",
     "assets/products/stitch-rosado-que-respira-2.webp"
    ],
-   "collections": [],
+   "collections": [
+    "anime-comics"
+   ],
    "status": "active",
    "stock": "",
    "optionName": "",
@@ -2838,7 +2930,8 @@
    ],
    "collections": [
     "medias",
-    "psycho-girls"
+    "psycho-girls",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -3025,7 +3118,8 @@
     "assets/products/hoodie-talla-l-2.webp"
    ],
    "collections": [
-    "ropa"
+    "ropa",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -3153,7 +3247,8 @@
     "assets/products/pin-de-levi-ackerman-3.webp"
    ],
    "collections": [
-    "pines-metalicos"
+    "pines-metalicos",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -3233,7 +3328,8 @@
     "assets/products/sueter-sanrio-talla-s-4.webp"
    ],
    "collections": [
-    "ropa"
+    "ropa",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -3440,7 +3536,8 @@
     "assets/products/hoodie-hello-kitty-talla-s-queda-oversize-1.webp"
    ],
    "collections": [
-    "ropa"
+    "ropa",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -3544,7 +3641,8 @@
     "assets/products/pin-baby-yoda-3.webp"
    ],
    "collections": [
-    "pines-metalicos"
+    "pines-metalicos",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -3785,7 +3883,8 @@
     "assets/products/pin-de-nezuco-2.webp"
    ],
    "collections": [
-    "pines-metalicos"
+    "pines-metalicos",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -3812,7 +3911,8 @@
     "assets/products/set-de-pines-acrilicos-3.webp"
    ],
    "collections": [
-    "pines-metalicos"
+    "pines-metalicos",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -3838,7 +3938,8 @@
     "assets/products/aritos-18-2.webp"
    ],
    "collections": [
-    "aritos"
+    "aritos",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -3995,7 +4096,8 @@
     "assets/products/llavero-kuromi-3.webp"
    ],
    "collections": [
-    "ofertas"
+    "ofertas",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -4185,7 +4287,8 @@
    ],
    "collections": [
     "ofertas",
-    "carteras"
+    "carteras",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -4323,7 +4426,8 @@
     "assets/products/aritos-de-kuromi-1.webp"
    ],
    "collections": [
-    "aritos"
+    "aritos",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -4551,7 +4655,8 @@
     "assets/products/pulsera-hello-kitty-3.webp"
    ],
    "collections": [
-    "accesorios"
+    "accesorios",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -4640,7 +4745,8 @@
    "collections": [
     "accesorios",
     "anillos",
-    "accesorios-match"
+    "accesorios-match",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -5181,7 +5287,8 @@
    "collections": [
     "accesorios",
     "accesorios",
-    "accesorios-match"
+    "accesorios-match",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -5209,7 +5316,8 @@
    "collections": [
     "accesorios",
     "accesorios-de-hombre",
-    "collares"
+    "collares",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -5234,7 +5342,8 @@
     "assets/products/collar-batman-1.webp"
    ],
    "collections": [
-    "collares"
+    "collares",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -5262,7 +5371,8 @@
    ],
    "collections": [
     "accesorios",
-    "accesorios-match"
+    "accesorios-match",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -5380,7 +5490,9 @@
     "assets/products/stitch-para-colicos-3.webp",
     "assets/products/stitch-para-colicos-4.webp"
    ],
-   "collections": [],
+   "collections": [
+    "anime-comics"
+   ],
    "status": "active",
    "stock": "",
    "optionName": "",
@@ -5541,7 +5653,9 @@
     "assets/products/lampara-stitch-1.webp",
     "assets/products/lampara-stitch-2.webp"
    ],
-   "collections": [],
+   "collections": [
+    "anime-comics"
+   ],
    "status": "active",
    "stock": "",
    "optionName": "",
@@ -5978,7 +6092,8 @@
    ],
    "collections": [
     "accesorios",
-    "accesorios-match"
+    "accesorios-match",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -6492,7 +6607,8 @@
    ],
    "collections": [
     "accesorios",
-    "accesorios-match"
+    "accesorios-match",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -6774,7 +6890,9 @@
     "assets/products/coleccion-esferas-del-dragon-3.webp",
     "assets/products/coleccion-esferas-del-dragon-4.webp"
    ],
-   "collections": [],
+   "collections": [
+    "anime-comics"
+   ],
    "status": "archived",
    "stock": 0,
    "optionName": "",
@@ -6860,7 +6978,8 @@
    "collections": [
     "accesorios",
     "accesorios-de-hombre",
-    "collares"
+    "collares",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -7563,7 +7682,8 @@
     "assets/products/collar-de-stitch-2.webp"
    ],
    "collections": [
-    "collares"
+    "collares",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -7727,7 +7847,8 @@
    ],
    "collections": [
     "accesorios",
-    "accesorios-match"
+    "accesorios-match",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -8736,7 +8857,8 @@
     "assets/products/pulsera-de-shingeki-1-2.webp"
    ],
    "collections": [
-    "accesorios"
+    "accesorios",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -8790,7 +8912,8 @@
    "collections": [
     "accesorios",
     "collares",
-    "accesorios-de-plata-925"
+    "accesorios-de-plata-925",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -9272,7 +9395,8 @@
     "assets/products/llavero-de-ace-2.webp"
    ],
    "collections": [
-    "accesorios"
+    "accesorios",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -9609,7 +9733,8 @@
    "collections": [
     "accesorios",
     "accesorios",
-    "accesorios-match"
+    "accesorios-match",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -9909,7 +10034,8 @@
     "assets/products/collar-de-sailor-moon-2.webp"
    ],
    "collections": [
-    "collares"
+    "collares",
+    "anime-comics"
    ],
    "status": "active",
    "stock": "",
@@ -10720,7 +10846,8 @@
    ],
    "collections": [
     "accesorios-match",
-    "anillos"
+    "anillos",
+    "anime-comics"
    ],
    "status": "archived",
    "stock": 0,
@@ -10777,7 +10904,8 @@
    ],
    "collections": [
     "accesorios",
-    "accesorios-match"
+    "accesorios-match",
+    "anime-comics"
    ],
    "status": "active",
    "stock": 5,
@@ -10810,7 +10938,8 @@
    ],
    "collections": [
     "anillos",
-    "accesorios-de-plata-925"
+    "accesorios-de-plata-925",
+    "anime-comics"
    ],
    "status": "archived",
    "stock": 0,
@@ -10957,7 +11086,8 @@
    ],
    "collections": [
     "accesorios-de-hombre",
-    "collares"
+    "collares",
+    "anime-comics"
    ],
    "status": "archived",
    "stock": 0,
@@ -11169,7 +11299,8 @@
    ],
    "collections": [
     "accesorios-de-hombre",
-    "carteras"
+    "carteras",
+    "anime-comics"
    ],
    "status": "archived",
    "stock": 0,
