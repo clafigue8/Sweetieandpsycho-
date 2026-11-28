@@ -149,15 +149,17 @@
     // ¿Hay un borrador guardado de una sesión anterior?
     try {
       const d = JSON.parse(localStorage.getItem(DRAFT_KEY));
-      if (d && JSON.stringify(d.data) !== published) {
-        const sameBase = !cfg || (d.baseSha && d.baseSha === baseSha);
-        const ask = sameBase
-          ? "Encontramos cambios que no publicaste la última vez. ¿Quieres recuperarlos?"
-          : "Hay cambios sin publicar guardados en este dispositivo, pero la tienda se actualizó después de que los hiciste.\n\n" +
-            "Si los recuperas, al publicar se perderían las actualizaciones más nuevas.\n\n" +
-            "Recomendado: Cancelar (carga la versión publicada). ¿Recuperarlos de todos modos?";
-        if (confirm(ask)) { data = d.data; normalize(); }
-        else { try { localStorage.removeItem(DRAFT_KEY); } catch { /* */ } }
+      if (d && d.data && JSON.stringify(d.data) !== published) {
+        if (d.base) {
+          // Se recuperan solo los cambios que hiciste, encima de la versión publicada más nueva.
+          if (confirm("Encontramos cambios que no publicaste la última vez. ¿Quieres recuperarlos?\n\n(Se combinan con la versión más reciente de la tienda, sin borrar lo nuevo.)")) {
+            data = mergeChanges(JSON.parse(d.base), d.data, JSON.parse(published)); normalize();
+          } else { try { localStorage.removeItem(DRAFT_KEY); } catch { /* */ } }
+        } else {
+          // Borrador de una versión anterior del panel: no se puede combinar con seguridad.
+          try { localStorage.removeItem(DRAFT_KEY); } catch { /* */ }
+          setTimeout(() => toast("Se descartaron cambios viejos sin publicar de este dispositivo para no borrar lo nuevo."), 800);
+        }
       }
     } catch { /* */ }
     $("#login").hidden = true;
@@ -187,7 +189,7 @@
   function changed() {
     $("#dirty").hidden = !isDirty();
     $("#store-name").textContent = data.store.name || "Tienda";
-    if (isDirty()) { try { localStorage.setItem(DRAFT_KEY, JSON.stringify({ data, baseSha })); } catch { /* */ } }
+    if (isDirty()) { try { localStorage.setItem(DRAFT_KEY, JSON.stringify({ data, baseSha, base: published })); } catch { /* */ } }
   }
   window.addEventListener("beforeunload", (e) => { if (data && isDirty()) { e.preventDefault(); e.returnValue = ""; } });
 
