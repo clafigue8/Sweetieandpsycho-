@@ -10223,7 +10223,7 @@
         "ofertas"
       ],
       "status": "active",
-      "stock": 5,
+      "stock": 10,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -10233,7 +10233,7 @@
         "llavero",
         "Oferta"
       ],
-      "restock": true,
+      "restock": false,
       "restockQty": "",
       "restockNote": "",
       "trending": false
@@ -10336,8 +10336,8 @@
         "accesorios",
         "accesorios-match"
       ],
-      "status": "archived",
-      "stock": 0,
+      "status": "active",
+      "stock": 5,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -10350,7 +10350,9 @@
         "pulseras",
         "Spiderman"
       ],
-      "restock": true
+      "restock": false,
+      "restockQty": "",
+      "trending": false
     },
     {
       "id": "sin-nombre-1mar_18-40",
