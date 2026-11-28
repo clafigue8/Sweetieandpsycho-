@@ -355,6 +355,73 @@
  ],
  "products": [
   {
+   "id": "calcetines-spiderman-rojo",
+   "name": "Calcetines Spiderman rojo",
+   "description": "Calcetines largos de Spiderman, rojo y azul. Talla única.",
+   "price": 110,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/calcetines-spiderman-rojo-1.webp"
+   ],
+   "collections": [
+    "medias",
+    "accesorios-de-hombre"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": []
+  },
+  {
+   "id": "calcetines-spiderman-negro",
+   "name": "Calcetines Spiderman negro",
+   "description": "Calcetines largos de Spiderman, negro y rojo. Talla única.",
+   "price": 110,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/calcetines-spiderman-negro-1.webp"
+   ],
+   "collections": [
+    "medias",
+    "accesorios-de-hombre",
+    "psycho-girls"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": []
+  },
+  {
+   "id": "pulsera-charms-girasol",
+   "name": "Pulsera de charms girasol",
+   "description": "Pulsera ajustable de acero con charms: girasol, abejita, margarita, estrellas y corazón.",
+   "price": 220,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/pulsera-charms-girasol-1.webp"
+   ],
+   "collections": [
+    "accesorios",
+    "sweet-girls"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": []
+  },
+  {
    "id": "anillo-corazon-cristal",
    "name": "Anillo corazón de cristal",
    "description": "",
