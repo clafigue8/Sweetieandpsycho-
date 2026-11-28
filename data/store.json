@@ -3667,7 +3667,7 @@
       "collections": [
         "accesorios"
       ],
-      "status": "active",
+      "status": "archived",
       "stock": 0,
       "optionName": "",
       "options": [],
@@ -3677,7 +3677,8 @@
       "tags": [
         "llavero"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "restock": true
     },
     {
       "id": "collar-de-reno",
@@ -10212,8 +10213,8 @@
       "id": "llavero-de-lotso",
       "name": "Llavero de lotso",
       "description": "",
-      "price": 50.0,
-      "comparePrice": 90.0,
+      "price": 50,
+      "comparePrice": 90,
       "images": [
         "assets/products/llavero-de-lotso-1.webp"
       ],
@@ -10221,8 +10222,8 @@
         "accesorios",
         "ofertas"
       ],
-      "status": "archived",
-      "stock": 0,
+      "status": "active",
+      "stock": 5,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -10232,13 +10233,16 @@
         "llavero",
         "Oferta"
       ],
-      "restock": true
+      "restock": true,
+      "restockQty": "",
+      "restockNote": "",
+      "trending": false
     },
     {
       "id": "cartera-1",
       "name": "Cartera",
       "description": "",
-      "price": 280.0,
+      "price": 280,
       "comparePrice": 0,
       "images": [
         "assets/products/cartera-1-1.webp",
@@ -10247,8 +10251,8 @@
       "collections": [
         "carteras"
       ],
-      "status": "archived",
-      "stock": 0,
+      "status": "active",
+      "stock": 5,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -10257,13 +10261,15 @@
       "tags": [
         "cartera"
       ],
-      "restock": true
+      "restock": false,
+      "restockQty": "",
+      "trending": false
     },
     {
       "id": "anillos-match-el-castillo-ambulante",
       "name": "Anillos Match El castillo Ambulante",
       "description": "",
-      "price": 320.0,
+      "price": 320,
       "comparePrice": 0,
       "images": [
         "assets/products/anillos-match-el-castillo-ambulante-1.webp",
@@ -10291,7 +10297,7 @@
       "id": "collar-luna-y-sol",
       "name": "Collar luna y sol",
       "description": "Acero Inoxidable",
-      "price": 290.0,
+      "price": 290,
       "comparePrice": 0,
       "images": [
         "assets/products/collar-luna-y-sol-1.webp",
@@ -10300,8 +10306,8 @@
       "collections": [
         "collares"
       ],
-      "status": "archived",
-      "stock": 0,
+      "status": "active",
+      "stock": 5,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -10310,13 +10316,15 @@
       "tags": [
         "collar"
       ],
-      "restock": true
+      "restock": false,
+      "restockQty": "",
+      "trending": false
     },
     {
       "id": "sin-nombre-4mar_22-33",
       "name": "Pulsera match Spiderman",
       "description": "",
-      "price": 360.0,
+      "price": 360,
       "comparePrice": 0,
       "images": [
         "assets/products/sin-nombre-4mar_22-33-1.webp",
@@ -10348,7 +10356,7 @@
       "id": "sin-nombre-1mar_18-40",
       "name": "Anillos 3 en 1 de Loki",
       "description": "Material: Acero Inoxidable",
-      "price": 410.0,
+      "price": 410,
       "comparePrice": 0,
       "images": [
         "assets/products/sin-nombre-1mar_18-40-1.webp",
@@ -10377,8 +10385,8 @@
       "id": "collar-doble-luna-y-sol",
       "name": "Collar doble luna y sol",
       "description": "",
-      "price": 80.0,
-      "comparePrice": 140.0,
+      "price": 80,
+      "comparePrice": 140,
       "images": [
         "assets/products/collar-doble-luna-y-sol-1.webp",
         "assets/products/collar-doble-luna-y-sol-2.webp",
@@ -10405,7 +10413,7 @@
       "id": "girasol-eterno-que-gira",
       "name": "Girasol eterno que gira",
       "description": "Material: Acero Inoxidable",
-      "price": 250.0,
+      "price": 250,
       "comparePrice": 0,
       "images": [
         "assets/products/girasol-eterno-que-gira-1.webp",
@@ -10435,7 +10443,7 @@
       "id": "anillos-match-sol-y-luna",
       "name": "Anillos Match Sol y Luna",
       "description": "Material: Cobre",
-      "price": 240.0,
+      "price": 240,
       "comparePrice": 0,
       "images": [
         "assets/products/anillos-match-sol-y-luna-1.webp",
@@ -10447,8 +10455,8 @@
         "accesorios-match",
         "anillos"
       ],
-      "status": "archived",
-      "stock": 0,
+      "status": "active",
+      "stock": 4,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -10459,13 +10467,15 @@
         "Match",
         "universo"
       ],
-      "restock": true
+      "restock": false,
+      "restockQty": "",
+      "trending": false
     },
     {
       "id": "anillos-par",
       "name": "Anillos Match Alas",
       "description": "material: Aleación de zinc\n\nTalla Ajustable",
-      "price": 190.0,
+      "price": 190,
       "comparePrice": 0,
       "images": [
         "assets/products/anillos-par-1.webp",
@@ -10493,7 +10503,7 @@
       "id": "collar-de-one-piece-1",
       "name": "collar de one piece",
       "description": "Material: Aleación de zinc",
-      "price": 170.0,
+      "price": 170,
       "comparePrice": 0,
       "images": [
         "assets/products/collar-de-one-piece-1-1.webp",
@@ -10523,7 +10533,7 @@
       "id": "collar-luna-saturno-1",
       "name": "Collar luna saturno",
       "description": "Acero inoxidable",
-      "price": 280.0,
+      "price": 280,
       "comparePrice": 0,
       "images": [
         "assets/products/collar-luna-saturno-1-1.webp",
@@ -10551,7 +10561,7 @@
       "id": "anillos-match-ajustables",
       "name": "Anillos Match Luna",
       "description": "Material: Plata 925\n\nTalla Ajustable",
-      "price": 450.0,
+      "price": 450,
       "comparePrice": 0,
       "images": [
         "assets/products/anillos-match-ajustables-1.webp",
@@ -10581,7 +10591,7 @@
       "id": "par-de-collares-match",
       "name": "collares match corazon",
       "description": "",
-      "price": 240.0,
+      "price": 240,
       "comparePrice": 0,
       "images": [
         "assets/products/par-de-collares-match-1.webp",
@@ -10610,7 +10620,7 @@
       "id": "aritos-10",
       "name": "Aritos",
       "description": "",
-      "price": 180.0,
+      "price": 180,
       "comparePrice": 0,
       "images": [
         "assets/products/aritos-10-1.webp",
@@ -10620,8 +10630,8 @@
       "collections": [
         "aritos"
       ],
-      "status": "archived",
-      "stock": 0,
+      "status": "active",
+      "stock": 5,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -10631,14 +10641,16 @@
         "Aritos",
         "luna"
       ],
-      "restock": true
+      "restock": false,
+      "restockQty": "",
+      "trending": false
     },
     {
       "id": "brazalete-y-anillo-unisex",
       "name": "Brazalete y anillo unisex",
       "description": "Material : Aleación de zinc",
-      "price": 80.0,
-      "comparePrice": 250.0,
+      "price": 80,
+      "comparePrice": 250,
       "images": [
         "assets/products/brazalete-y-anillo-unisex-1.webp",
         "assets/products/brazalete-y-anillo-unisex-2.webp",
@@ -10670,8 +10682,8 @@
       "id": "soporte-para-celular",
       "name": "Soporte para celular",
       "description": "",
-      "price": 25.0,
-      "comparePrice": 75.0,
+      "price": 25,
+      "comparePrice": 75,
       "images": [
         "assets/products/soporte-para-celular-1.webp",
         "assets/products/soporte-para-celular-2.webp",
@@ -10683,8 +10695,8 @@
         "accesorios",
         "ofertas"
       ],
-      "status": "archived",
-      "stock": 0,
+      "status": "active",
+      "stock": 5,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -10695,13 +10707,15 @@
         "Aguacate",
         "Oferta"
       ],
-      "restock": true
+      "restock": false,
+      "restockQty": "",
+      "trending": false
     },
     {
       "id": "gama-chan-de-naruto",
       "name": "Gama Chan de naruto",
       "description": "",
-      "price": 230.0,
+      "price": 230,
       "comparePrice": 0,
       "images": [
         "assets/products/gama-chan-de-naruto-1.webp",
@@ -10732,7 +10746,7 @@
       "id": "earcuff-1",
       "name": "earcuff",
       "description": "",
-      "price": 160.0,
+      "price": 160,
       "comparePrice": 0,
       "images": [
         "assets/products/earcuff-1-1.webp",
