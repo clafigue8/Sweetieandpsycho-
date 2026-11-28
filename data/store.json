@@ -881,34 +881,6 @@
       "trending": false
     },
     {
-      "id": "collar-mariposa-i-love-you-1",
-      "name": "Collar Mariposa “I love You”",
-      "description": "",
-      "price": 70,
-      "comparePrice": 180,
-      "images": [
-        "assets/products/collar-mariposa-i-love-you-1-1.webp",
-        "assets/products/collar-mariposa-i-love-you-1-2.webp"
-      ],
-      "collections": [
-        "ofertas",
-        "collares"
-      ],
-      "status": "archived",
-      "stock": 0,
-      "optionName": "",
-      "options": [],
-      "paymentLink": "",
-      "featured": false,
-      "createdAt": "2026-11-11",
-      "tags": [
-        "collar",
-        "Oferta"
-      ],
-      "vendor": "Sweetie.and.psycho",
-      "restock": true
-    },
-    {
       "id": "pin-metalico-48",
       "name": "Pin Metálico",
       "description": "",
