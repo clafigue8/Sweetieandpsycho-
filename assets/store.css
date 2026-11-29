@@ -570,5 +570,5 @@ a.btn.block { text-align: center; }
 .opts button.out { opacity: .45; text-decoration: line-through; }
 
 /* Etiqueta Por encargo */
-.badge.preorder { background: var(--secondary); color: #fff; box-shadow: 0 1px 4px rgba(0,0,0,.18); }
+.badge.preorder { background: #ffd23f; color: #3b2a00; box-shadow: 0 1px 4px rgba(0,0,0,.18); }
 .badge.inline { position: static; display: inline-block; font-size: .75rem; }
