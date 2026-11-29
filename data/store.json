@@ -217,6 +217,17 @@
    ]
   },
   {
+   "id": "por-encargo",
+   "name": "Por Encargo 📦",
+   "description": "Productos que traemos por encargo, especialmente para ti.",
+   "image": "",
+   "visible": true,
+   "keywords": [
+    "por encargo"
+   ],
+   "exclude": []
+  },
+  {
    "id": "accesorios",
    "name": "Accesorios",
    "description": "",
@@ -420,7 +431,7 @@
    "id": "bolso-mezclilla-cuadros-estrellas",
    "name": "Bolso de mezclilla a cuadros con estrellas",
    "description": "Bolso de hombro de mezclilla desgastada en cuadros negro y gris, con correa rosa con ojillos, hebilla, estrellas rosadas y cadena plateada. Incluye correa larga. 🖤💗",
-   "price": 450,
+   "price": 520,
    "comparePrice": 0,
    "images": [
     "assets/products/bolso-mezclilla-cuadros-estrellas-1.webp",
@@ -428,7 +439,8 @@
    ],
    "collections": [
     "carteras",
-    "psycho-girls"
+    "psycho-girls",
+    "por-encargo"
    ],
    "status": "active",
    "stock": "",
@@ -439,14 +451,16 @@
    "createdAt": "2026-11-29",
    "tags": [
     "bolso",
-    "cartera"
-   ]
+    "cartera",
+    "por encargo"
+   ],
+   "preorder": true
   },
   {
    "id": "bolso-mezclilla-negro-estrellas",
    "name": "Bolso de mezclilla negro con estrellas",
    "description": "Bolso de hombro de mezclilla negra con estrellas bordadas, hebilla plateada, botones y cadena. Cierre de cremallera y correa larga. 🖤",
-   "price": 460,
+   "price": 530,
    "comparePrice": 0,
    "images": [
     "assets/products/bolso-mezclilla-negro-estrellas-1.webp",
@@ -454,7 +468,8 @@
    ],
    "collections": [
     "carteras",
-    "psycho-girls"
+    "psycho-girls",
+    "por-encargo"
    ],
    "status": "active",
    "stock": "",
@@ -465,14 +480,16 @@
    "createdAt": "2026-11-29",
    "tags": [
     "bolso",
-    "cartera"
-   ]
+    "cartera",
+    "por encargo"
+   ],
+   "preorder": true
   },
   {
    "id": "bolso-hello-kitty-y2k-negro",
    "name": "Bolso Hello Kitty Y2K negro con estrellas",
    "description": "Bolso de hombro Sanrio estilo Y2K: Hello Kitty, estrellas rosadas, hebilla plateada y cadena, con correa de tela. 💗",
-   "price": 540,
+   "price": 620,
    "comparePrice": 0,
    "images": [
     "assets/products/bolso-hello-kitty-y2k-negro-1.webp",
@@ -480,7 +497,8 @@
    ],
    "collections": [
     "carteras",
-    "anime-comics"
+    "anime-comics",
+    "por-encargo"
    ],
    "status": "active",
    "stock": "",
@@ -491,14 +509,16 @@
    "createdAt": "2026-11-29",
    "tags": [
     "bolso",
-    "cartera"
-   ]
+    "cartera",
+    "por encargo"
+   ],
+   "preorder": true
   },
   {
    "id": "bolso-mini-bucket-cerezas",
    "name": "Bolso mini bucket de cerezas",
    "description": "Mini bucket bag blanco con estampado de cerezas, asas con nudo y dije de cerezas, con correa larga para cruzar. 🍒",
-   "price": 580,
+   "price": 670,
    "comparePrice": 0,
    "images": [
     "assets/products/bolso-mini-bucket-cerezas-1.webp",
@@ -506,7 +526,8 @@
    ],
    "collections": [
     "carteras",
-    "sweet-girls"
+    "sweet-girls",
+    "por-encargo"
    ],
    "status": "active",
    "stock": "",
@@ -517,14 +538,16 @@
    "createdAt": "2026-11-29",
    "tags": [
     "bolso",
-    "cartera"
-   ]
+    "cartera",
+    "por encargo"
+   ],
+   "preorder": true
   },
   {
    "id": "bolso-gotico-calavera",
    "name": "Bolso gótico con calavera",
    "description": "Bolso cuadrado negro con calavera metálica, tachuelas, correa, dijes de corazón y cuerda. Asa y correa larga. 🖤💀",
-   "price": 910,
+   "price": 1040,
    "comparePrice": 0,
    "images": [
     "assets/products/bolso-gotico-calavera-1.webp",
@@ -533,7 +556,8 @@
    ],
    "collections": [
     "carteras",
-    "psycho-girls"
+    "psycho-girls",
+    "por-encargo"
    ],
    "status": "active",
    "stock": "",
@@ -544,14 +568,16 @@
    "createdAt": "2026-11-29",
    "tags": [
     "bolso",
-    "cartera"
-   ]
+    "cartera",
+    "por encargo"
+   ],
+   "preorder": true
   },
   {
    "id": "bolso-hogwarts-maletin",
    "name": "Bolso Hogwarts estilo maletín",
    "description": "Bolso tipo maletín con el escudo de Hogwarts en dorado, hebillas y correa larga. Estilo escolar vintage. ⚡",
-   "price": 680,
+   "price": 780,
    "comparePrice": 0,
    "images": [
     "assets/products/bolso-hogwarts-maletin-1.webp",
@@ -559,7 +585,8 @@
    ],
    "collections": [
     "carteras",
-    "anime-comics"
+    "anime-comics",
+    "por-encargo"
    ],
    "status": "active",
    "stock": "",
@@ -570,14 +597,16 @@
    "createdAt": "2026-11-29",
    "tags": [
     "bolso",
-    "cartera"
-   ]
+    "cartera",
+    "por encargo"
+   ],
+   "preorder": true
   },
   {
    "id": "bolso-hello-kitty-acolchado",
    "name": "Bolso acolchado Hello Kitty con moño",
    "description": "Bolso acolchado de Hello Kitty con moño 3D rosa y peluche colgante, con asa y correa larga. 🎀",
-   "price": 620,
+   "price": 710,
    "comparePrice": 0,
    "images": [
     "assets/products/bolso-hello-kitty-acolchado-1.webp",
@@ -586,7 +615,8 @@
    "collections": [
     "carteras",
     "anime-comics",
-    "sweet-girls"
+    "sweet-girls",
+    "por-encargo"
    ],
    "status": "active",
    "stock": "",
@@ -597,8 +627,10 @@
    "createdAt": "2026-11-29",
    "tags": [
     "bolso",
-    "cartera"
-   ]
+    "cartera",
+    "por encargo"
+   ],
+   "preorder": true
   },
   {
    "id": "collar-cisne-azul",

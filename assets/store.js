@@ -501,7 +501,8 @@
     const pct = sale ? Math.round((1 - minPrice(p) / p.comparePrice) * 100) : 0;
     const few = p.stock !== "" && p.stock != null && Number(p.stock) > 0 && Number(p.stock) <= 3;
     const badges = !inStock(p) ? `<span class="badge dark">Agotado</span>`
-      : (sale ? `<span class="badge">−${pct}%</span>` : NEWEST.has(p.id) ? `<span class="badge new">Nuevo</span>` : "") +
+      : (sale ? `<span class="badge">−${pct}%</span>` : "") +
+        (p.preorder ? `<span class="badge preorder">Por encargo</span>` : !sale && NEWEST.has(p.id) ? `<span class="badge new">Nuevo</span>` : "") +
         (few ? `<span class="badge warn">Últimas piezas</span>` : "");
     const alt = (p.images || [])[1];
     return `<a class="card reveal" href="#/producto/${encodeURIComponent(p.id)}">
@@ -548,6 +549,7 @@
         <h2>${esc(p.name)}</h2>
         ${rs ? `<a class="rating" href="#prod-reviews" data-jump>${starsHtml(rs.avg)} <small>${rs.avg.toFixed(1)} · ${rs.count} opinión${rs.count > 1 ? "es" : ""}</small></a>` : ""}
         <div class="price">${money(priceOf(p, opt))}${sale ? `<s>${money(p.comparePrice)}</s>` : ""}</div>
+        ${p.preorder ? `<div><span class="badge preorder inline">Por encargo</span></div>` : ""}
         ${p.description ? `<p class="desc">${esc(p.description)}</p>` : ""}
         ${(p.options || []).length ? `<div>
           <div class="opt-label">${esc(p.optionName || "Opción")}: ${esc(opt)}</div>

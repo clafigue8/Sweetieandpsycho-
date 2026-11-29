@@ -238,6 +238,7 @@
             <span>${money(p.price)}</span>
             ${isOut(p) ? `<span class="tag out">Agotado</span>` : `<span>Inventario: ${esc(stock)}</span>`}
             ${p.restock ? `<span class="tag">🛒 Por comprar${p.trending ? " 🔥" : ""}</span>` : ""}
+            ${p.preorder ? `<span class="tag">📦 Por encargo</span>` : ""}
             <span>${esc(p.collections.map(colName).join(", ") || "Sin colección")}</span>
           </div>
         </div>
@@ -313,7 +314,7 @@
       stock: p.optionStock && o in p.optionStock ? p.optionStock[o] : "",
       image: (p.optionImages && p.optionImages[o]) || "" }));
     drawVariants();
-    f.status.value = p.status; f.featured.checked = !!p.featured;
+    f.status.value = p.status; f.featured.checked = !!p.featured; f.preorder.checked = !!p.preorder;
     f.restock.checked = !!p.restock; f.restockQty.value = p.restockQty ?? ""; f.restockNote.value = p.restockNote || "";
     f.trending.checked = !!p.trending; f.tags.value = (p.tags || []).join(", ");
     $("#p-collections").innerHTML = data.collections.length ? data.collections.map((c) =>
@@ -597,6 +598,7 @@
       paymentLink: f.paymentLink.value.trim(),
       status: f.status.value,
       featured: f.featured.checked,
+      preorder: f.preorder.checked,
       restock: f.restock.checked,
       restockQty: f.restockQty.value === "" ? "" : Number(f.restockQty.value),
       restockNote: f.restockNote.value.trim(),
