@@ -3693,7 +3693,7 @@
       "id": "set-de-16-pares-de-aritos",
       "name": "Set de 16 pares de aritos",
       "description": "Material: Acero inoxidable",
-      "price": 510,
+      "price": 410,
       "comparePrice": 0,
       "images": [
         "assets/products/set-de-16-pares-de-aritos-1.webp",
@@ -3701,10 +3701,8 @@
       ],
       "collections": [
         "accesorios",
-        "accesorios",
         "accesorios-de-hombre",
-        "aritos",
-        "accesorios-de-plata-925"
+        "aritos"
       ],
       "status": "active",
       "stock": "",
@@ -3718,7 +3716,11 @@
         "acero inoxidable",
         "Aritos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "restock": false,
+      "restockQty": "",
+      "restockNote": "",
+      "trending": false
     },
     {
       "id": "llaverito-1",
@@ -4061,8 +4063,8 @@
         "aritos",
         "psycho-girls"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -4072,7 +4074,8 @@
         "Aritos",
         "goth"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "restock": true
     },
     {
       "id": "collar-hacha",
