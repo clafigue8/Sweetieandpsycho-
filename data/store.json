@@ -431,7 +431,7 @@
  "products": [
   {
    "id": "bolso-tote-romwe-cereza-fresa",
-   "name": "Bolso tote Romwe con fresa, cereza y llavero",
+   "name": "Bolso tote con fresa, cereza y llavero",
    "description": "Tote grunge negro de lona con ojillos, fresa de cuero, cruz roja, cadena y porta-tarjetas rojo. Incluye correa larga. 🍓🖤\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
    "price": 980,
    "comparePrice": 0,
@@ -457,7 +457,7 @@
   },
   {
    "id": "bolso-tote-romwe-rayas-negro",
-   "name": "Bolso tote Romwe de rayas negro con dijes",
+   "name": "Bolso tote de rayas negro con dijes",
    "description": "Tote de rayas negras con alitas, huesito de peluche, porta-tarjetas de piano, cadenas y chapitas. Incluye correa larga. 🖤\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
    "price": 1220,
    "comparePrice": 0,
@@ -514,7 +514,7 @@
    "id": "billetera-arana-hombre",
    "name": "Billetera de araña",
    "description": "Billetera delgada de PU con araña estampada, varios compartimentos para tarjetas y billetes. Elige tu color. 🕷️\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
-   "price": 280,
+   "price": 320,
    "comparePrice": 0,
    "images": [
     "assets/products/billetera-arana-hombre-1.webp",
@@ -553,7 +553,7 @@
    "id": "medias-fresas-cerezas-blancas",
    "name": "Medias blancas de fresas, cerezas y moños",
    "description": "Medias blancas con estampado de fresas, cerezas, tacita, moños y florecitas. Talla única. 🍓\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
-   "price": 210,
+   "price": 240,
    "comparePrice": 0,
    "images": [
     "assets/products/medias-fresas-cerezas-blancas-1.webp",
@@ -580,7 +580,7 @@
    "id": "medias-gatitos-peces",
    "name": "Medias blancas de gatitos y peces",
    "description": "Medias blancas de terciopelo con gatitos kawaii y peces. Talla única. 🐱\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
-   "price": 200,
+   "price": 230,
    "comparePrice": 0,
    "images": [
     "assets/products/medias-gatitos-peces-1.webp",
@@ -607,7 +607,7 @@
    "id": "medias-flores-libelula",
    "name": "Medias blancas de flores y libélula",
    "description": "Medias blancas de terciopelo con flores, libélula y saltamontes. Talla única. 🌸\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
-   "price": 190,
+   "price": 210,
    "comparePrice": 0,
    "images": [
     "assets/products/medias-flores-libelula-1.webp",
@@ -634,7 +634,7 @@
    "id": "anillos-fresas-hongos-set5",
    "name": "Set de 5 anillos de fresas, cerezas y hongo",
    "description": "Set de 5 anillos dorados esmaltados: fresas, cerezas, hongo y lazo. Ajustables. 🍓\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
-   "price": 140,
+   "price": 160,
    "comparePrice": 0,
    "images": [
     "assets/products/anillos-fresas-hongos-set5-1.webp",
@@ -661,7 +661,7 @@
    "id": "pulsera-charms-strawberry-shortcake",
    "name": "Pulsera de charms Strawberry Shortcake",
    "description": "Pulsera plateada con dijes de Strawberry Shortcake, fresas y corazones. 🍓\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
-   "price": 190,
+   "price": 220,
    "comparePrice": 0,
    "images": [
     "assets/products/pulsera-charms-strawberry-shortcake-1.webp"
@@ -688,7 +688,7 @@
    "id": "collar-fresa-perla-rosa",
    "name": "Collar de fresa rosa con perlas",
    "description": "Collar plateado con dijes de fresa rosa, perlas, flores y concha. 🍓\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
-   "price": 180,
+   "price": 200,
    "comparePrice": 0,
    "images": [
     "assets/products/collar-fresa-perla-rosa-1.webp"
@@ -714,7 +714,7 @@
    "id": "collar-gotico-dorado-rubies",
    "name": "Collar gótico dorado con rubíes",
    "description": "Collar dorado estilo gótico con luna, rubíes y cadena. 🖤\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
-   "price": 150,
+   "price": 170,
    "comparePrice": 0,
    "images": [
     "assets/products/collar-gotico-dorado-rubies-1.webp",
@@ -795,7 +795,7 @@
    "id": "medias-altas-calavera-espinas",
    "name": "Medias altas de calavera y espinas",
    "description": "Medias altas negras con calavera y espinas blancas. Talla única. 💀\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
-   "price": 170,
+   "price": 190,
    "comparePrice": 0,
    "images": [
     "assets/products/medias-altas-calavera-espinas-1.webp",
@@ -849,7 +849,7 @@
    "id": "medias-terciopelo-goticas",
    "name": "Medias de terciopelo estampadas góticas",
    "description": "Medias de terciopelo blanco con estampado gótico de rosas, reloj y cadenas. Talla única. 🖤\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
-   "price": 160,
+   "price": 180,
    "comparePrice": 0,
    "images": [
     "assets/products/medias-terciopelo-goticas-1.webp",
@@ -876,7 +876,7 @@
    "id": "cinturon-hello-kitty-estrellas",
    "name": "Cinturón rosa Hello Kitty con estrellas",
    "description": "Cinturón de PU color rosa con estampado de estrellas y hebilla metálica de Hello Kitty. 🎀\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
-   "price": 260,
+   "price": 290,
    "comparePrice": 0,
    "images": [
     "assets/products/cinturon-hello-kitty-estrellas-1.webp",
@@ -904,7 +904,7 @@
    "id": "billetera-batman",
    "name": "Billetera Batman",
    "description": "Billetera delgada de Batman con porta credenciales integrado, varios compartimentos y cierre de bolsillo para monedas. Elige tu diseño. 🦇\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
-   "price": 440,
+   "price": 500,
    "comparePrice": 0,
    "images": [
     "assets/products/billetera-batman-1.webp",
@@ -1005,7 +1005,7 @@
    "id": "top-strawberry-shortcake",
    "name": "Top tubo Strawberry Shortcake",
    "description": "Top tubo rojo con volantes de cuadros y estampado de Strawberry Shortcake. Mezcla de algodón. Mira la tabla de tallas en la última foto. 🍓\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
-   "price": 310,
+   "price": 350,
    "comparePrice": 0,
    "images": [
     "assets/products/top-strawberry-shortcake-1.webp",
@@ -1142,7 +1142,7 @@
    "id": "cinturones-punk-estrellas",
    "name": "Set de 2 cinturones punk con estrellas (negro y blanco)",
    "description": "Set de 2 cinturones estilo punk, uno negro y uno blanco, con hebilla doble, ojillos y estrellas metálicas. Se usan con jeans. ⭐\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
-   "price": 350,
+   "price": 400,
    "comparePrice": 0,
    "images": [
     "assets/products/cinturones-punk-estrellas-1.webp",
@@ -10938,7 +10938,8 @@
    "paymentLink": "",
    "featured": false,
    "createdAt": "2022-10-27",
-   "vendor": "Sweetie.and.psycho"
+   "vendor": "Sweetie.and.psycho",
+   "tags": []
   },
   {
    "id": "lentes-de-sol-5",
@@ -11261,7 +11262,8 @@
    "paymentLink": "",
    "featured": false,
    "createdAt": "2022-10-04",
-   "vendor": "Sweetie.and.psycho"
+   "vendor": "Sweetie.and.psycho",
+   "tags": []
   },
   {
    "id": "lentes-de-proteccion-azul-24",
@@ -11330,7 +11332,8 @@
    "paymentLink": "",
    "featured": false,
    "createdAt": "2022-10-04",
-   "vendor": "Sweetie.and.psycho"
+   "vendor": "Sweetie.and.psycho",
+   "tags": []
   },
   {
    "id": "lentes-transparentes-para-proteccion-azul",
