@@ -478,7 +478,10 @@
     "assets/products/pin-corazon-de-van-gogh-1.webp",
     "assets/products/pin-metalico-2-1.webp",
     "assets/products/pin-metalico-26-1.webp",
-    "assets/products/pin-metalico-de-it-1.webp"
+    "assets/products/pin-metalico-de-it-1.webp",
+    "assets/products/pin-sailor-moon-cuadro.webp",
+    "assets/products/pin-sailor-moon-corazon.webp",
+    "assets/products/pin-sailor-moon-corazon-2.webp"
    ],
    "collections": [
     "accesorios",
@@ -519,7 +522,9 @@
     "Corazón Van Gogh",
     "Templo japonés",
     "Nevermore",
-    "It (Pennywise)"
+    "It (Pennywise)",
+    "Sailor Moon (cuadro)",
+    "Sailor Moon (corazón)"
    ],
    "optionImages": {
     "Gatitos": "assets/products/pin-metalico-48-1.webp",
@@ -551,7 +556,9 @@
     "Corazón Van Gogh": "assets/products/pin-corazon-de-van-gogh-1.webp",
     "Templo japonés": "assets/products/pin-metalico-2-1.webp",
     "Nevermore": "assets/products/pin-metalico-26-1.webp",
-    "It (Pennywise)": "assets/products/pin-metalico-de-it-1.webp"
+    "It (Pennywise)": "assets/products/pin-metalico-de-it-1.webp",
+    "Sailor Moon (cuadro)": "assets/products/pin-sailor-moon-cuadro.webp",
+    "Sailor Moon (corazón)": "assets/products/pin-sailor-moon-corazon.webp"
    },
    "paymentLink": "",
    "featured": true,
