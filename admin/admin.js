@@ -1178,12 +1178,17 @@
           ${data.store.shippingOptions.filter((sh) => sh.name).map((sh) => `<label><input type="checkbox" data-ship="${esc(sh.name)}"
             ${!(o.ships || []).length || o.ships.includes(sh.name) ? "checked" : ""}> ${esc(sh.name)}</label>`).join("")}
         </div>
+        <label class="check" style="flex-basis:100%"><input type="checkbox" data-pre ${o.preorderOk ? "checked" : ""}> Sirve para pedidos por encargo (si el carrito trae uno, solo se ofrecen estas)</label>
         <div class="actions">
           <button type="button" class="btn ghost sm" data-mv="-1" data-i2="${i}" ${i === 0 ? "disabled" : ""}>↑</button>
           <button type="button" class="btn ghost sm danger" data-del="${i}">Borrar</button>
         </div>
       </div>`).join("") || `<p class="empty">Sin formas de pago: no se le preguntará a la clienta.</p>`;
   }
+  $("#pay-list").addEventListener("change", (e) => {
+    if (!e.target.hasAttribute("data-pre")) return;
+    data.store.paymentOptions[Number(e.target.closest("[data-i]").dataset.i)].preorderOk = e.target.checked; changed();
+  });
   $("#pay-list").addEventListener("change", (e) => {
     if (e.target.dataset.ship == null) return;
     const row = e.target.closest("[data-i]");

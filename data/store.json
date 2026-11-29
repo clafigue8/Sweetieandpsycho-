@@ -47,7 +47,8 @@
     "ships": [
      "Envío en Tegucigalpa",
      "Envío nacional"
-    ]
+    ],
+    "preorderOk": true
    },
    {
     "name": "Tarjeta de crédito o débito",
@@ -80,7 +81,8 @@
   "siteUrl": "https://clafigue8.github.io/Sweetieandpsycho-/",
   "seoTitle": "Sweetie & Psycho | Accesorios, anillos y collares en Honduras",
   "seoDescription": "Accesorios lindos y psycho: anillos, collares, aretes, lentes, chokers y más. Envíos a todo Honduras desde Tegucigalpa.",
-  "city": "Tegucigalpa"
+  "city": "Tegucigalpa",
+  "preorderNote": "Tu pedido incluye productos por encargo: tardan de 20 a 25 días en llegar y se encargan depositando la mitad del precio."
  },
  "theme": {
   "primary": "#a855c9",
@@ -12099,6 +12101,12 @@
     "type": "new",
     "title": "Lo nuevo ✨",
     "collection": "",
+    "visible": true
+   },
+   {
+    "type": "collection",
+    "title": "Por encargo 📦",
+    "collection": "por-encargo",
     "visible": true
    },
    {

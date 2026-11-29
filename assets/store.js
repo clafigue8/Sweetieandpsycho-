@@ -172,7 +172,7 @@
   // ---------- Listas de productos ----------
   const byNew = (a, b) => String(b.createdAt).localeCompare(String(a.createdAt));
   const saleProducts = () => activeProducts().filter((p) => p.comparePrice > p.price);
-  const newestIds = () => new Set([...activeProducts()].sort(byNew).slice(0, 12).map((p) => p.id));
+  const newestIds = () => new Set([...activeProducts()].filter((p) => !p.preorder).sort(byNew).slice(0, 12).map((p) => p.id));
 
   let listing = {};
   let sortMode = "featured";
@@ -184,6 +184,7 @@
     let list = activeProducts();
     if (listing.collection) list = list.filter((p) => (p.collections || []).includes(listing.collection));
     if (listing.special === "sale") list = list.filter((p) => p.comparePrice > p.price);
+    if (listing.special === "new") list = list.filter((p) => !p.preorder);
     if (query) {
       const q = query.toLowerCase();
       list = list.filter((p) => (p.name + " " + (p.description || "") + " " + (p.tags || []).join(" ")).toLowerCase().includes(q));
@@ -304,7 +305,7 @@
 
   function sectionHtml(sec) {
     let list = [], link = "#/todo";
-    if (sec.type === "new") { list = [...activeProducts()].sort(byNew); link = "#/nuevo"; }
+    if (sec.type === "new") { list = [...activeProducts()].filter((p) => !p.preorder).sort(byNew); link = "#/nuevo"; }
     else if (sec.type === "sale") { list = saleProducts(); link = "#/descuentos"; }
     else if (sec.type === "featured") { list = activeProducts().filter((p) => p.featured); }
     else if (sec.type === "collection") {
@@ -658,9 +659,15 @@
   }
 
   // Formas de pago según la entrega elegida (campo "ships": nombres de entregas; vacío = todas)
+  const hasPreorder = () => cart.some((l) => findProduct(l.id)?.preorder);
+  const orderHasPreorder = (o) => (o.it || []).some(([id]) => findProduct(id)?.preorder);
+  const preorderText = () => DATA.store.preorderNote || "Tu pedido incluye productos por encargo: tardan de 20 a 25 días en llegar y se encargan depositando la mitad del precio.";
+  const preorderNotice = () => (hasPreorder() ? `<div class="preorder-box">📦 ${esc(preorderText())}</div>` : "");
   const payOptions = () => {
-    const ship = currentShip().name;
-    return (DATA.store.paymentOptions || []).filter((x) => x.name && (!(x.ships || []).length || x.ships.includes(ship)));
+    const ship = currentShip().name, all = (DATA.store.paymentOptions || []).filter((x) => x.name);
+    // Con productos por encargo solo se ofrecen las formas de pago marcadas para eso (depósito o transferencia).
+    if (hasPreorder()) { const ok = all.filter((x) => x.preorderOk); if (ok.length) return ok; }
+    return all.filter((x) => !(x.ships || []).length || x.ships.includes(ship));
   };
   function payPicker() {
     const o = payOptions();
@@ -701,6 +708,7 @@
           <label>Nombre<input name="name" required autocomplete="name"></label>
           <label>Teléfono<input name="phone" type="tel" required autocomplete="tel"></label>
           ${t.opt.address === false ? "" : `<label>Dirección de envío<textarea name="address" rows="3" required autocomplete="street-address"></textarea></label>`}
+          ${preorderNotice()}
           ${payPicker()}
           <label>Notas (opcional)<textarea name="notes" rows="2"></textarea></label>
           <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
@@ -715,7 +723,7 @@
       return;
     }
 
-    body.innerHTML = cart.map((l, i) => {
+    body.innerHTML = preorderNotice() + cart.map((l, i) => {
       const p = findProduct(l.id);
       return `<div class="line">
         <div class="line-img">${(() => { const vi = p.optionImages && p.optionImages[l.opt] ? (p.images || []).indexOf(p.optionImages[l.opt]) : -1; return media(p, vi > 0 ? vi : 0); })()}</div>
@@ -866,6 +874,7 @@
       $("#cart-body").innerHTML = `<div class="done rc-done"><div class="done-icon">💜</div><h3>¡Pedido agendado!</h3>
           <p>Tu número de pedido es</p><div class="rc-num">${esc(num)}</div>
           ${wa ? `<p>Escríbenos por WhatsApp al <a href="${esc(wa)}" target="_blank" rel="noopener"><b>${esc(prettyPhone(s.whatsapp))}</b></a> para confirmar y recibir tu link de pago o los datos para pagar.</p>` : ""}
+          ${orderHasPreorder(order) ? `<div class="preorder-box">📦 ${esc(preorderText())}</div>` : ""}
         </div>${receiptHtml(order, true)}`;
       $("#cart-foot").innerHTML = (wa ? `<a class="btn block wa-btn" href="${esc(wa)}" target="_blank" rel="noopener">Confirmar por WhatsApp</a>` : "") +
         `<a class="btn ghost block" href="${esc(receiptUrl(order))}" data-close="cart">Ver mi factura</a>
@@ -899,12 +908,13 @@
     const s = DATA.store, t = totals();
     const lines = cart.map((l) => {
       const p = findProduct(l.id);
-      return `• ${l.qty} × ${p.name}${l.opt ? ` (${p.optionName || "Opción"}: ${l.opt})` : ""} — ${money(priceOf(p, l.opt) * l.qty)}`;
+      return `• ${l.qty} × ${p.name}${l.opt ? ` (${p.optionName || "Opción"}: ${l.opt})` : ""} — ${money(priceOf(p, l.opt) * l.qty)}${p.preorder ? " [POR ENCARGO]" : ""}`;
     });
     const msg = [
       `¡Hola ${s.name}! Quiero hacer este pedido:`, "", ...lines, "",
       `Subtotal: ${money(t.sub)}`, ...(t.disc ? [`${t.promo.label} (−${t.promo.percent}%): −${money(t.disc)}`] : []), `Entrega: ${t.opt.name}${t.opt.note ? ` (${t.opt.note})` : ""} — ${t.free ? "Gratis" : money(t.ship)}`, `Total: ${money(t.total)}`, "",
       f.pay != null && payOptions()[f.pay] ? `Pago: ${payOptions()[f.pay].name}` : "",
+      hasPreorder() ? "📦 Incluye productos POR ENCARGO: pedir el depósito del 50%." : "",
       `Nombre: ${f.name}`, `Teléfono: ${f.phone}`, f.address ? `Dirección: ${f.address}` : "",
       f.notes ? `Notas: ${f.notes}` : "",
     ].filter((x, i, a) => !(x === "" && a[i - 1] === "")).join("\n");

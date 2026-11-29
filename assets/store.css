@@ -572,3 +572,7 @@ a.btn.block { text-align: center; }
 /* Etiqueta Por encargo */
 .badge.preorder { background: #ffd23f; color: #3b2a00; box-shadow: 0 1px 4px rgba(0,0,0,.18); }
 .badge.inline { position: static; display: inline-block; font-size: .75rem; }
+
+/* Aviso de productos por encargo */
+.preorder-box { background: #fff6cc; border: 1px solid #ffd23f; color: #3b2a00; border-radius: var(--radius); padding: .7rem .9rem; font-size: .88rem; line-height: 1.4; margin: .8rem 0; text-align: left; }
+.drawer-body > .preorder-box:first-child { margin: 0 0 .5rem; font-size: .82rem; padding: .55rem .75rem; }
