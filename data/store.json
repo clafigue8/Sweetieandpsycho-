@@ -430,6 +430,203 @@
  ],
  "products": [
   {
+   "id": "cinturon-cadena-perlas-flores",
+   "name": "Cadena de cintura de perlas con flores y borlas",
+   "description": "Cadena de cintura de varias capas con perlas, flores blancas y borlas colgantes. Estilo francés elegante para usar sobre jeans o vestidos. 🤍\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 290,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/cinturon-cadena-perlas-flores-1.webp",
+    "assets/products/cinturon-cadena-perlas-flores-2.webp"
+   ],
+   "collections": [
+    "accesorios",
+    "sweet-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "choker-alas-murcielago-cruz",
+   "name": "Choker gótico con alas de murciélago y cruz",
+   "description": "Choker de cuero negro con alas de murciélago, cadenas y dije de cruz con alas. Cierre ajustable con ojillos. 🦇🖤\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 130,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/choker-alas-murcielago-cruz-1.webp"
+   ],
+   "collections": [
+    "collares",
+    "psycho-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "camisa-corbata-anime-gotico",
+   "name": "Camisa blanca con corbata y estampado gótico",
+   "description": "Camisa blanca de manga corta con corbata negra y estampado de dibujo gótico con arañas, telaraña y rostro. Mira la tabla de tallas en la última foto. 🕷️🖤\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 550,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/camisa-corbata-anime-gotico-1.webp",
+    "assets/products/camisa-corbata-anime-gotico-2.webp",
+    "assets/products/camisa-corbata-anime-gotico-3.webp"
+   ],
+   "collections": [
+    "ropa",
+    "anime-comics",
+    "accesorios-de-hombre",
+    "psycho-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "Talla",
+   "options": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "bolso-lazo-blanco",
+   "name": "Bolso blanco con lazo plateado",
+   "description": "Bolso de hombro blanco estilo nube con solapa y lazo metálico plateado. Cierre de cremallera y correa larga. 🎀🤍\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 400,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/bolso-lazo-blanco-1.webp",
+    "assets/products/bolso-lazo-blanco-2.webp"
+   ],
+   "collections": [
+    "carteras",
+    "sweet-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "pulsera-girasol-morado",
+   "name": "Pulsera de sol con cristales morados",
+   "description": "Pulsera dorada con sol de circonias brillantes y florecitas moradas, cierre ajustable. Inspirada en Enredados. ☀️💜\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 160,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/pulsera-girasol-morado-1.webp"
+   ],
+   "collections": [
+    "accesorios",
+    "sweet-girls",
+    "anime-comics",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "collar-fresa-perlas-corazones",
+   "name": "Collar de fresa con perlas y corazones",
+   "description": "Collar de perlas y cuentas rojas y rosadas con corazones plateados y una fresa grande. Kawaii. 🍓💗\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 170,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/collar-fresa-perlas-corazones-1.webp"
+   ],
+   "collections": [
+    "collares",
+    "sweet-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "llavero-teclado-gatitos",
+   "name": "Llavero teclado antiestrés de gatitos",
+   "description": "Llavero con 9 teclas de gatitos para hacer clic y relajarte. Puedes cambiar las teclas de lugar. El diseño se envía al azar. 🐱\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 160,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/llavero-teclado-gatitos-1.webp",
+    "assets/products/llavero-teclado-gatitos-2.webp",
+    "assets/products/llavero-teclado-gatitos-3.webp",
+    "assets/products/llavero-teclado-gatitos-4.webp"
+   ],
+   "collections": [
+    "accesorios",
+    "sweet-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
    "id": "bolso-tote-romwe-cereza-fresa",
    "name": "Bolso tote con fresa, cereza y llavero",
    "description": "Tote grunge negro de lona con ojillos, fresa de cuero, cruz roja, cadena y porta-tarjetas rojo. Incluye correa larga. 🍓🖤\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
