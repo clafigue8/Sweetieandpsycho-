@@ -650,15 +650,14 @@
    "tags": []
   },
   {
-   "id": "pulseras-spiderman-arana-y-telarana",
-   "name": "Pulseras Spiderman araña y telaraña",
-   "description": "Pulseras de Spiderman con dije de araña y de telaraña. Pulsera de hilo L 260 · pulsera de metal L 380.",
+   "id": "pulseras-spiderman-hilo",
+   "name": "Pulseras Spiderman de hilo (araña y telaraña)",
+   "description": "Par de pulseras de hilo con dije de araña y de telaraña, ajustables. 💗",
    "price": 260,
    "comparePrice": 0,
    "images": [
     "assets/products/pulseras-spiderman-arana-y-telarana-1.webp",
-    "assets/products/pulseras-spiderman-arana-y-telarana-2.webp",
-    "assets/products/pulseras-spiderman-arana-y-telarana-3.webp"
+    "assets/products/pulseras-spiderman-arana-y-telarana-2.webp"
    ],
    "collections": [
     "accesorios",
@@ -667,23 +666,35 @@
    ],
    "status": "active",
    "stock": "",
-   "optionName": "Tipo",
-   "options": [
-    "Pulsera de hilo",
-    "Pulsera de metal"
-   ],
+   "optionName": "",
+   "options": [],
    "paymentLink": "",
    "featured": false,
    "createdAt": "2026-11-29",
-   "tags": [],
-   "optionPrices": {
-    "Pulsera de hilo": 260,
-    "Pulsera de metal": 380
-   },
-   "optionImages": {
-    "Pulsera de hilo": "assets/products/pulseras-spiderman-arana-y-telarana-1.webp",
-    "Pulsera de metal": "assets/products/pulseras-spiderman-arana-y-telarana-3.webp"
-   }
+   "tags": []
+  },
+  {
+   "id": "pulseras-spiderman-metal",
+   "name": "Pulseras Spiderman de metal (araña y telaraña)",
+   "description": "Par de pulseras de cadena de acero con dije de araña y de telaraña. 💗",
+   "price": 380,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/pulseras-spiderman-metal-1.webp"
+   ],
+   "collections": [
+    "accesorios",
+    "accesorios-match",
+    "anime-comics"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": []
   },
   {
    "id": "anillo-snoopy-talla-7",
