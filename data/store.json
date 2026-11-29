@@ -1583,14 +1583,12 @@
   },
   {
    "id": "par-de-pines",
-   "name": "Pines Corpse Bride",
-   "description": "Elige tu diseño: cada pin L 90.",
-   "price": 90,
-   "comparePrice": 0,
+   "name": "Par de Pines",
+   "description": "",
+   "price": 80,
+   "comparePrice": 170,
    "images": [
-    "assets/products/par-de-pines-1.webp",
-    "assets/products/par-de-pines-v1.webp",
-    "assets/products/par-de-pines-v2.webp"
+    "assets/products/par-de-pines-1.webp"
    ],
    "collections": [
     "accesorios",
@@ -1600,11 +1598,8 @@
    ],
    "status": "active",
    "stock": 1,
-   "optionName": "Diseño",
-   "options": [
-    "Emily",
-    "Victor"
-   ],
+   "optionName": "",
+   "options": [],
    "paymentLink": "",
    "featured": false,
    "createdAt": "2026-08-18",
@@ -1613,15 +1608,7 @@
     "Oferta",
     "pines metálicos"
    ],
-   "vendor": "Sweetie.and.psycho",
-   "optionImages": {
-    "Emily": "assets/products/par-de-pines-v1.webp",
-    "Victor": "assets/products/par-de-pines-v2.webp"
-   },
-   "optionStock": {
-    "Emily": 1,
-    "Victor": 1
-   }
+   "vendor": "Sweetie.and.psycho"
   },
   {
    "id": "collar-arana",
@@ -2530,54 +2517,27 @@
   },
   {
    "id": "set-de-pines-para-crocs",
-   "name": "Pines Batman para crocs",
-   "description": "Elige tu diseño: cada pin L 90.",
-   "price": 90,
+   "name": "Set de pines para crocs",
+   "description": "",
+   "price": 120,
    "comparePrice": 0,
    "images": [
-    "assets/products/set-de-pines-para-crocs-1.webp",
-    "assets/products/set-de-pines-para-crocs-v1.webp",
-    "assets/products/set-de-pines-para-crocs-v2.webp",
-    "assets/products/set-de-pines-para-crocs-v3.webp",
-    "assets/products/set-de-pines-para-crocs-v4.webp",
-    "assets/products/set-de-pines-para-crocs-v5.webp",
-    "assets/products/set-de-pines-para-crocs-v6.webp",
-    "assets/products/set-de-pines-para-crocs-v7.webp",
-    "assets/products/set-de-pines-para-crocs-v8.webp"
+    "assets/products/set-de-pines-para-crocs-1.webp"
    ],
    "collections": [
     "pines-metalicos"
    ],
    "status": "active",
    "stock": "",
-   "optionName": "Diseño",
-   "options": [
-    "Batman abrazo",
-    "Batman volando",
-    "Batman clásico",
-    "Batman chibi",
-    "Batman con gancho",
-    "Batman cargando a Robin",
-    "Logo Batman",
-    "Batman brazos cruzados"
-   ],
+   "optionName": "",
+   "options": [],
    "paymentLink": "",
    "featured": false,
    "createdAt": "2026-07-05",
    "tags": [
     "pines metálicos"
    ],
-   "vendor": "Sweetie.and.psycho",
-   "optionImages": {
-    "Batman abrazo": "assets/products/set-de-pines-para-crocs-v1.webp",
-    "Batman volando": "assets/products/set-de-pines-para-crocs-v2.webp",
-    "Batman clásico": "assets/products/set-de-pines-para-crocs-v3.webp",
-    "Batman chibi": "assets/products/set-de-pines-para-crocs-v4.webp",
-    "Batman con gancho": "assets/products/set-de-pines-para-crocs-v5.webp",
-    "Batman cargando a Robin": "assets/products/set-de-pines-para-crocs-v6.webp",
-    "Logo Batman": "assets/products/set-de-pines-para-crocs-v7.webp",
-    "Batman brazos cruzados": "assets/products/set-de-pines-para-crocs-v8.webp"
-   }
+   "vendor": "Sweetie.and.psycho"
   },
   {
    "id": "sueter-talla-s",
@@ -3610,18 +3570,14 @@
   },
   {
    "id": "set-de-pines-acrilicos",
-   "name": "Pines NANA acrílicos",
-   "description": "Elige tu diseño: cada pin L 90.",
-   "price": 90,
+   "name": "Set de 4 pines Acrílicos",
+   "description": "",
+   "price": 180,
    "comparePrice": 0,
    "images": [
     "assets/products/set-de-pines-acrilicos-1.webp",
     "assets/products/set-de-pines-acrilicos-2.webp",
-    "assets/products/set-de-pines-acrilicos-3.webp",
-    "assets/products/set-de-pines-acrilicos-v1.webp",
-    "assets/products/set-de-pines-acrilicos-v2.webp",
-    "assets/products/set-de-pines-acrilicos-v3.webp",
-    "assets/products/set-de-pines-acrilicos-v4.webp"
+    "assets/products/set-de-pines-acrilicos-3.webp"
    ],
    "collections": [
     "pines-metalicos",
@@ -3629,13 +3585,8 @@
    ],
    "status": "active",
    "stock": "",
-   "optionName": "Diseño",
-   "options": [
-    "Hachi (cuadro)",
-    "Nana y Hachi (corazón)",
-    "Hachi (cuadro 2)",
-    "Nana Osaki (cuadro)"
-   ],
+   "optionName": "",
+   "options": [],
    "paymentLink": "",
    "featured": false,
    "createdAt": "2026-06-18",
@@ -3643,13 +3594,7 @@
     "anime",
     "pines metálicos"
    ],
-   "vendor": "Sweetie.and.psycho",
-   "optionImages": {
-    "Hachi (cuadro)": "assets/products/set-de-pines-acrilicos-v1.webp",
-    "Nana y Hachi (corazón)": "assets/products/set-de-pines-acrilicos-v2.webp",
-    "Hachi (cuadro 2)": "assets/products/set-de-pines-acrilicos-v3.webp",
-    "Nana Osaki (cuadro)": "assets/products/set-de-pines-acrilicos-v4.webp"
-   }
+   "vendor": "Sweetie.and.psycho"
   },
   {
    "id": "aritos-18",
