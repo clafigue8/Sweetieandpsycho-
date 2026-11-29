@@ -430,6 +430,207 @@
  ],
  "products": [
   {
+   "id": "bolso-tote-romwe-cereza-fresa",
+   "name": "Bolso tote Romwe con fresa, cereza y llavero",
+   "description": "Tote grunge negro de lona con ojillos, fresa de cuero, cruz roja, cadena y porta-tarjetas rojo. Incluye correa larga. 🍓🖤\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 980,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/bolso-tote-romwe-cereza-fresa-1.webp"
+   ],
+   "collections": [
+    "carteras",
+    "psycho-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "bolso-tote-romwe-rayas-negro",
+   "name": "Bolso tote Romwe de rayas negro con dijes",
+   "description": "Tote de rayas negras con alitas, huesito de peluche, porta-tarjetas de piano, cadenas y chapitas. Incluye correa larga. 🖤\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 1220,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/bolso-tote-romwe-rayas-negro-1.webp",
+    "assets/products/bolso-tote-romwe-rayas-negro-2.webp"
+   ],
+   "collections": [
+    "carteras",
+    "psycho-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "calentadores-peluche-rosa-neon",
+   "name": "Calentadores de peluche rosa neón con estrellas",
+   "description": "Calentadores de piel sintética rosa neón con estrellas de pedrería. Talla única. 💗\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 510,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/calentadores-peluche-rosa-neon-1.webp",
+    "assets/products/calentadores-peluche-rosa-neon-2.webp",
+    "assets/products/calentadores-peluche-rosa-neon-3.webp"
+   ],
+   "collections": [
+    "medias",
+    "psycho-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "billetera-arana-hombre",
+   "name": "Billetera de araña",
+   "description": "Billetera delgada de PU con araña estampada, varios compartimentos para tarjetas y billetes. Elige tu color. 🕷️\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 280,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/billetera-arana-hombre-1.webp",
+    "assets/products/billetera-arana-hombre-2.webp",
+    "assets/products/billetera-arana-hombre-3.webp",
+    "assets/products/billetera-arana-hombre-4.webp"
+   ],
+   "collections": [
+    "carteras",
+    "accesorios-de-hombre",
+    "anime-comics",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "Color",
+   "options": [
+    "Negro",
+    "Verde",
+    "Azul"
+   ],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true,
+   "optionImages": {
+    "Negro": "assets/products/billetera-arana-hombre-1.webp",
+    "Verde": "assets/products/billetera-arana-hombre-2.webp",
+    "Azul": "assets/products/billetera-arana-hombre-3.webp"
+   }
+  },
+  {
+   "id": "medias-fresas-cerezas-blancas",
+   "name": "Medias blancas de fresas, cerezas y moños",
+   "description": "Medias blancas con estampado de fresas, cerezas, tacita, moños y florecitas. Talla única. 🍓\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 210,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/medias-fresas-cerezas-blancas-1.webp",
+    "assets/products/medias-fresas-cerezas-blancas-2.webp"
+   ],
+   "collections": [
+    "medias",
+    "sweet-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "medias-gatitos-peces",
+   "name": "Medias blancas de gatitos y peces",
+   "description": "Medias blancas de terciopelo con gatitos kawaii y peces. Talla única. 🐱\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 200,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/medias-gatitos-peces-1.webp",
+    "assets/products/medias-gatitos-peces-2.webp"
+   ],
+   "collections": [
+    "medias",
+    "sweet-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "medias-flores-libelula",
+   "name": "Medias blancas de flores y libélula",
+   "description": "Medias blancas de terciopelo con flores, libélula y saltamontes. Talla única. 🌸\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 190,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/medias-flores-libelula-1.webp",
+    "assets/products/medias-flores-libelula-2.webp"
+   ],
+   "collections": [
+    "medias",
+    "sweet-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
    "id": "anillos-fresas-hongos-set5",
    "name": "Set de 5 anillos de fresas, cerezas y hongo",
    "description": "Set de 5 anillos dorados esmaltados: fresas, cerezas, hongo y lazo. Ajustables. 🍓\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
