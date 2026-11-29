@@ -417,6 +417,32 @@
  ],
  "products": [
   {
+   "id": "collar-cisne-azul",
+   "name": "Collar de cisne azul",
+   "description": "Collar de acero inoxidable con dije de cisne con brillantes y piedra azul. 💙",
+   "price": 270,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/collar-cisne-azul-1.webp",
+    "assets/products/collar-cisne-azul-2.webp"
+   ],
+   "collections": [
+    "collares",
+    "sweet-girls"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": [
+    "acero inoxidable",
+    "cisne"
+   ]
+  },
+  {
    "id": "pines-metalicos-individuales",
    "name": "Pines metálicos",
    "description": "Pines metálicos esmaltados. Elige tu diseño: cada uno L 90. ✨\nPerfectos para mochilas, chaquetas y gorras.",
