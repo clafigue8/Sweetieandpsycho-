@@ -417,6 +417,219 @@
  ],
  "products": [
   {
+   "id": "camisa-avatar-talla-s",
+   "name": "Camisa de Avatar Talla S",
+   "description": "Camisa crop con nudo de Avatar: La leyenda de Aang, con Aang, Katara, Sokka, Toph, Zuko y Appa. Talla S. Nueva con etiqueta.",
+   "price": 270,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/camisa-avatar-talla-s-1.webp",
+    "assets/products/camisa-avatar-talla-s-2.webp"
+   ],
+   "collections": [
+    "ropa",
+    "anime-comics"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": []
+  },
+  {
+   "id": "harness-murcielago",
+   "name": "Harness de murciélago",
+   "description": "Liga para pierna con alas de murciélago y orejitas de gato, ajustable, con clip. 🦇🖤",
+   "price": 210,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/harness-murcielago-1.webp",
+    "assets/products/harness-murcielago-2.webp"
+   ],
+   "collections": [
+    "psycho-girls",
+    "accesorios"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": []
+  },
+  {
+   "id": "collar-de-lunita",
+   "name": "Collar de Lunita",
+   "description": "Collar con dije de luna llena en cristal. 💗",
+   "price": 190,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/collar-de-lunita-1.webp"
+   ],
+   "collections": [
+    "collares"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": []
+  },
+  {
+   "id": "set-anillos-goticos-cruz",
+   "name": "Set de anillos góticos (cruz y corazones)",
+   "description": "Set de 5 anillos plateados con detalles negros: cruz, corazones y espinas. Ajustables. ✨",
+   "price": 210,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/set-anillos-goticos-cruz-1.webp",
+    "assets/products/set-anillos-goticos-cruz-2.webp"
+   ],
+   "collections": [
+    "anillos",
+    "psycho-girls"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": []
+  },
+  {
+   "id": "collar-de-hilo-flor",
+   "name": "Collar de hilo con flor",
+   "description": "Collar de hilo con piedritas y flor rosa colgante. 💗",
+   "price": 160,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/collar-de-hilo-flor-1.webp",
+    "assets/products/collar-de-hilo-flor-2.webp"
+   ],
+   "collections": [
+    "collares",
+    "sweet-girls"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": []
+  },
+  {
+   "id": "chain-pant-mariposas-colores",
+   "name": "Chain pant mariposas de colores",
+   "description": "Cadena para pantalón con mariposas de colores e imperdibles. 💕",
+   "price": 140,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/chain-pant-mariposas-colores-1.webp"
+   ],
+   "collections": [
+    "accesorios",
+    "psycho-girls"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": []
+  },
+  {
+   "id": "hoodie-nasa-rosa-talla-l",
+   "name": "Hoodie NASA rosa Talla L",
+   "description": "Hoodie rosa con logo de la NASA. Talla L.",
+   "price": 360,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/hoodie-nasa-rosa-talla-l-1.webp",
+    "assets/products/hoodie-nasa-rosa-talla-l-2.webp"
+   ],
+   "collections": [
+    "ropa"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": []
+  },
+  {
+   "id": "anillos-giratorios-antiestres-talla-7",
+   "name": "Anillos giratorios antiestrés Talla 7",
+   "description": "Anillos giratorios antiestrés de acero. Talla 7. Precio por anillo. 💗",
+   "price": 160,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/anillos-giratorios-antiestres-talla-7-1.webp"
+   ],
+   "collections": [
+    "anillos"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "Diseño",
+   "options": [
+    "Flores negras",
+    "Margaritas",
+    "Bolitas"
+   ],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": []
+  },
+  {
+   "id": "pulseras-spiderman-arana-y-telarana",
+   "name": "Pulseras Spiderman araña y telaraña",
+   "description": "Pulseras de Spiderman con dije de araña y de telaraña. Pulsera de hilo L 260 · pulsera de metal L 380.",
+   "price": 260,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/pulseras-spiderman-arana-y-telarana-1.webp",
+    "assets/products/pulseras-spiderman-arana-y-telarana-2.webp"
+   ],
+   "collections": [
+    "accesorios",
+    "accesorios-match",
+    "anime-comics"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "Tipo",
+   "options": [
+    "Pulsera de hilo",
+    "Pulsera de metal"
+   ],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": [],
+   "optionPrices": {
+    "Pulsera de hilo": 260,
+    "Pulsera de metal": 380
+   }
+  },
+  {
    "id": "anillo-snoopy-talla-7",
    "name": "Anillo Snoopy Talla 7",
    "description": "Anillo de Snoopy con brillantes y corazón rojo. Talla 7. 💗",
