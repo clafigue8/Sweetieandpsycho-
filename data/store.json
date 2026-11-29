@@ -1104,14 +1104,19 @@
   },
   {
    "id": "set-de-5-pines-sanrio",
-   "name": "Set de 5 pines Sanrio",
-   "description": "",
-   "price": 290,
+   "name": "Pines Sanrio góticos",
+   "description": "Elige tu diseño: cada pin L 90.",
+   "price": 90,
    "comparePrice": 0,
    "images": [
     "assets/products/set-de-5-pines-sanrio-1.webp",
     "assets/products/set-de-5-pines-sanrio-2.webp",
-    "assets/products/set-de-5-pines-sanrio-3.webp"
+    "assets/products/set-de-5-pines-sanrio-3.webp",
+    "assets/products/set-de-5-pines-sanrio-v1.webp",
+    "assets/products/set-de-5-pines-sanrio-v2.webp",
+    "assets/products/set-de-5-pines-sanrio-v3.webp",
+    "assets/products/set-de-5-pines-sanrio-v4.webp",
+    "assets/products/set-de-5-pines-sanrio-v5.webp"
    ],
    "collections": [
     "psycho-girls",
@@ -1120,8 +1125,14 @@
    ],
    "status": "active",
    "stock": "",
-   "optionName": "",
-   "options": [],
+   "optionName": "Diseño",
+   "options": [
+    "Kuromi pirata",
+    "Hello Kitty",
+    "My Melody",
+    "Cinnamoroll",
+    "Kuromi payaso"
+   ],
    "paymentLink": "",
    "featured": false,
    "createdAt": "2026-10-21",
@@ -1132,7 +1143,14 @@
    "restock": false,
    "restockQty": "",
    "restockNote": "",
-   "trending": true
+   "trending": true,
+   "optionImages": {
+    "Kuromi pirata": "assets/products/set-de-5-pines-sanrio-v1.webp",
+    "Hello Kitty": "assets/products/set-de-5-pines-sanrio-v2.webp",
+    "My Melody": "assets/products/set-de-5-pines-sanrio-v3.webp",
+    "Cinnamoroll": "assets/products/set-de-5-pines-sanrio-v4.webp",
+    "Kuromi payaso": "assets/products/set-de-5-pines-sanrio-v5.webp"
+   }
   },
   {
    "id": "anillos-match-batman",
@@ -1565,12 +1583,14 @@
   },
   {
    "id": "par-de-pines",
-   "name": "Par de Pines",
-   "description": "",
-   "price": 80,
-   "comparePrice": 170,
+   "name": "Pines Corpse Bride",
+   "description": "Elige tu diseño: cada pin L 90.",
+   "price": 90,
+   "comparePrice": 0,
    "images": [
-    "assets/products/par-de-pines-1.webp"
+    "assets/products/par-de-pines-1.webp",
+    "assets/products/par-de-pines-v1.webp",
+    "assets/products/par-de-pines-v2.webp"
    ],
    "collections": [
     "accesorios",
@@ -1580,8 +1600,11 @@
    ],
    "status": "active",
    "stock": 1,
-   "optionName": "",
-   "options": [],
+   "optionName": "Diseño",
+   "options": [
+    "Emily",
+    "Victor"
+   ],
    "paymentLink": "",
    "featured": false,
    "createdAt": "2026-08-18",
@@ -1590,7 +1613,15 @@
     "Oferta",
     "pines metálicos"
    ],
-   "vendor": "Sweetie.and.psycho"
+   "vendor": "Sweetie.and.psycho",
+   "optionImages": {
+    "Emily": "assets/products/par-de-pines-v1.webp",
+    "Victor": "assets/products/par-de-pines-v2.webp"
+   },
+   "optionStock": {
+    "Emily": 1,
+    "Victor": 1
+   }
   },
   {
    "id": "collar-arana",
@@ -2354,13 +2385,20 @@
   },
   {
    "id": "set-pines-stitch",
-   "name": "Set Pines Stitch",
-   "description": "",
-   "price": 210,
+   "name": "Pines Stitch",
+   "description": "Elige tu diseño: cada pin L 90.",
+   "price": 90,
    "comparePrice": 0,
    "images": [
     "assets/products/set-pines-stitch-1.webp",
-    "assets/products/set-pines-stitch-2.webp"
+    "assets/products/set-pines-stitch-2.webp",
+    "assets/products/set-pines-stitch-v1.webp",
+    "assets/products/set-pines-stitch-v2.webp",
+    "assets/products/set-pines-stitch-v3.webp",
+    "assets/products/set-pines-stitch-v4.webp",
+    "assets/products/set-pines-stitch-v5.webp",
+    "assets/products/set-pines-stitch-v6.webp",
+    "assets/products/set-pines-stitch-v7.webp"
    ],
    "collections": [
     "pines-metalicos",
@@ -2368,8 +2406,16 @@
    ],
    "status": "active",
    "stock": "",
-   "optionName": "",
-   "options": [],
+   "optionName": "Diseño",
+   "options": [
+    "Stitch saludando",
+    "Stitch riendo",
+    "Stitch llorando",
+    "Stitch ojos de estrella",
+    "Stitch lengua",
+    "Stitch brazos abiertos",
+    "Stitch tapándose"
+   ],
    "paymentLink": "",
    "featured": false,
    "createdAt": "2026-07-08",
@@ -2378,7 +2424,16 @@
     "Set completo",
     "stitch"
    ],
-   "vendor": "Sweetie.and.psycho"
+   "vendor": "Sweetie.and.psycho",
+   "optionImages": {
+    "Stitch saludando": "assets/products/set-pines-stitch-v1.webp",
+    "Stitch riendo": "assets/products/set-pines-stitch-v2.webp",
+    "Stitch llorando": "assets/products/set-pines-stitch-v3.webp",
+    "Stitch ojos de estrella": "assets/products/set-pines-stitch-v4.webp",
+    "Stitch lengua": "assets/products/set-pines-stitch-v5.webp",
+    "Stitch brazos abiertos": "assets/products/set-pines-stitch-v6.webp",
+    "Stitch tapándose": "assets/products/set-pines-stitch-v7.webp"
+   }
   },
   {
    "id": "pin-metalico-5",
@@ -2407,22 +2462,29 @@
   },
   {
    "id": "set-de-3-pines-2",
-   "name": "Set de 3 pines",
-   "description": "",
-   "price": 150,
+   "name": "Pines de arte con gatitos",
+   "description": "Elige tu diseño: cada pin L 90.",
+   "price": 90,
    "comparePrice": 0,
    "images": [
     "assets/products/set-de-3-pines-2-1.webp",
     "assets/products/set-de-3-pines-2-2.webp",
-    "assets/products/set-de-3-pines-2-3.webp"
+    "assets/products/set-de-3-pines-2-3.webp",
+    "assets/products/set-de-3-pines-2-v1.webp",
+    "assets/products/set-de-3-pines-2-v2.webp",
+    "assets/products/set-de-3-pines-2-v3.webp"
    ],
    "collections": [
     "pines-metalicos"
    ],
    "status": "active",
    "stock": "",
-   "optionName": "",
-   "options": [],
+   "optionName": "Diseño",
+   "options": [
+    "La noche estrellada",
+    "El grito",
+    "Los girasoles"
+   ],
    "paymentLink": "",
    "featured": false,
    "createdAt": "2026-07-08",
@@ -2432,7 +2494,12 @@
     "Set completo",
     "Van Gogh"
    ],
-   "vendor": "Sweetie.and.psycho"
+   "vendor": "Sweetie.and.psycho",
+   "optionImages": {
+    "La noche estrellada": "assets/products/set-de-3-pines-2-v1.webp",
+    "El grito": "assets/products/set-de-3-pines-2-v2.webp",
+    "Los girasoles": "assets/products/set-de-3-pines-2-v3.webp"
+   }
   },
   {
    "id": "chaqueta-shein-talla-m",
@@ -2463,27 +2530,54 @@
   },
   {
    "id": "set-de-pines-para-crocs",
-   "name": "Set de pines para crocs",
-   "description": "",
-   "price": 120,
+   "name": "Pines Batman para crocs",
+   "description": "Elige tu diseño: cada pin L 90.",
+   "price": 90,
    "comparePrice": 0,
    "images": [
-    "assets/products/set-de-pines-para-crocs-1.webp"
+    "assets/products/set-de-pines-para-crocs-1.webp",
+    "assets/products/set-de-pines-para-crocs-v1.webp",
+    "assets/products/set-de-pines-para-crocs-v2.webp",
+    "assets/products/set-de-pines-para-crocs-v3.webp",
+    "assets/products/set-de-pines-para-crocs-v4.webp",
+    "assets/products/set-de-pines-para-crocs-v5.webp",
+    "assets/products/set-de-pines-para-crocs-v6.webp",
+    "assets/products/set-de-pines-para-crocs-v7.webp",
+    "assets/products/set-de-pines-para-crocs-v8.webp"
    ],
    "collections": [
     "pines-metalicos"
    ],
    "status": "active",
    "stock": "",
-   "optionName": "",
-   "options": [],
+   "optionName": "Diseño",
+   "options": [
+    "Batman abrazo",
+    "Batman volando",
+    "Batman clásico",
+    "Batman chibi",
+    "Batman con gancho",
+    "Batman cargando a Robin",
+    "Logo Batman",
+    "Batman brazos cruzados"
+   ],
    "paymentLink": "",
    "featured": false,
    "createdAt": "2026-07-05",
    "tags": [
     "pines metálicos"
    ],
-   "vendor": "Sweetie.and.psycho"
+   "vendor": "Sweetie.and.psycho",
+   "optionImages": {
+    "Batman abrazo": "assets/products/set-de-pines-para-crocs-v1.webp",
+    "Batman volando": "assets/products/set-de-pines-para-crocs-v2.webp",
+    "Batman clásico": "assets/products/set-de-pines-para-crocs-v3.webp",
+    "Batman chibi": "assets/products/set-de-pines-para-crocs-v4.webp",
+    "Batman con gancho": "assets/products/set-de-pines-para-crocs-v5.webp",
+    "Batman cargando a Robin": "assets/products/set-de-pines-para-crocs-v6.webp",
+    "Logo Batman": "assets/products/set-de-pines-para-crocs-v7.webp",
+    "Batman brazos cruzados": "assets/products/set-de-pines-para-crocs-v8.webp"
+   }
   },
   {
    "id": "sueter-talla-s",
@@ -3516,14 +3610,18 @@
   },
   {
    "id": "set-de-pines-acrilicos",
-   "name": "Set de 4 pines Acrílicos",
-   "description": "",
-   "price": 180,
+   "name": "Pines NANA acrílicos",
+   "description": "Elige tu diseño: cada pin L 90.",
+   "price": 90,
    "comparePrice": 0,
    "images": [
     "assets/products/set-de-pines-acrilicos-1.webp",
     "assets/products/set-de-pines-acrilicos-2.webp",
-    "assets/products/set-de-pines-acrilicos-3.webp"
+    "assets/products/set-de-pines-acrilicos-3.webp",
+    "assets/products/set-de-pines-acrilicos-v1.webp",
+    "assets/products/set-de-pines-acrilicos-v2.webp",
+    "assets/products/set-de-pines-acrilicos-v3.webp",
+    "assets/products/set-de-pines-acrilicos-v4.webp"
    ],
    "collections": [
     "pines-metalicos",
@@ -3531,8 +3629,13 @@
    ],
    "status": "active",
    "stock": "",
-   "optionName": "",
-   "options": [],
+   "optionName": "Diseño",
+   "options": [
+    "Hachi (cuadro)",
+    "Nana y Hachi (corazón)",
+    "Hachi (cuadro 2)",
+    "Nana Osaki (cuadro)"
+   ],
    "paymentLink": "",
    "featured": false,
    "createdAt": "2026-06-18",
@@ -3540,7 +3643,13 @@
     "anime",
     "pines metálicos"
    ],
-   "vendor": "Sweetie.and.psycho"
+   "vendor": "Sweetie.and.psycho",
+   "optionImages": {
+    "Hachi (cuadro)": "assets/products/set-de-pines-acrilicos-v1.webp",
+    "Nana y Hachi (corazón)": "assets/products/set-de-pines-acrilicos-v2.webp",
+    "Hachi (cuadro 2)": "assets/products/set-de-pines-acrilicos-v3.webp",
+    "Nana Osaki (cuadro)": "assets/products/set-de-pines-acrilicos-v4.webp"
+   }
   },
   {
    "id": "aritos-18",
