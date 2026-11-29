@@ -430,6 +430,248 @@
  ],
  "products": [
   {
+   "id": "anillos-fresas-hongos-set5",
+   "name": "Set de 5 anillos de fresas, cerezas y hongo",
+   "description": "Set de 5 anillos dorados esmaltados: fresas, cerezas, hongo y lazo. Ajustables. 🍓\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 140,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/anillos-fresas-hongos-set5-1.webp",
+    "assets/products/anillos-fresas-hongos-set5-2.webp"
+   ],
+   "collections": [
+    "anillos",
+    "sweet-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "pulsera-charms-strawberry-shortcake",
+   "name": "Pulsera de charms Strawberry Shortcake",
+   "description": "Pulsera plateada con dijes de Strawberry Shortcake, fresas y corazones. 🍓\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 190,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/pulsera-charms-strawberry-shortcake-1.webp"
+   ],
+   "collections": [
+    "accesorios",
+    "sweet-girls",
+    "anime-comics",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "collar-fresa-perla-rosa",
+   "name": "Collar de fresa rosa con perlas",
+   "description": "Collar plateado con dijes de fresa rosa, perlas, flores y concha. 🍓\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 180,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/collar-fresa-perla-rosa-1.webp"
+   ],
+   "collections": [
+    "collares",
+    "sweet-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "collar-gotico-dorado-rubies",
+   "name": "Collar gótico dorado con rubíes",
+   "description": "Collar dorado estilo gótico con luna, rubíes y cadena. 🖤\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 150,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/collar-gotico-dorado-rubies-1.webp",
+    "assets/products/collar-gotico-dorado-rubies-2.webp"
+   ],
+   "collections": [
+    "collares",
+    "psycho-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "calcetas-cruz-telarana",
+   "name": "Calentadores negros con cruz y telaraña",
+   "description": "Calentadores de punto negros con cruz blanca y telaraña. Talla única. 🖤\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 230,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/calcetas-cruz-telarana-1.webp",
+    "assets/products/calcetas-cruz-telarana-2.webp"
+   ],
+   "collections": [
+    "medias",
+    "psycho-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "calentadores-gatos-estrellas",
+   "name": "Calentadores negros con gatitos y estrellas",
+   "description": "Calentadores de punto negros con gatitos blancos y estrellas. Talla única. 🐾\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 270,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/calentadores-gatos-estrellas-1.webp",
+    "assets/products/calentadores-gatos-estrellas-2.webp"
+   ],
+   "collections": [
+    "medias",
+    "anime-comics",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "medias-altas-calavera-espinas",
+   "name": "Medias altas de calavera y espinas",
+   "description": "Medias altas negras con calavera y espinas blancas. Talla única. 💀\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 170,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/medias-altas-calavera-espinas-1.webp",
+    "assets/products/medias-altas-calavera-espinas-2.webp"
+   ],
+   "collections": [
+    "medias",
+    "psycho-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "calentadores-peluche-blancos",
+   "name": "Calentadores de peluche blancos con orejas",
+   "description": "Calentadores de peluche suave blancos con orejas de gatito. Talla única. ☁️\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 320,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/calentadores-peluche-blancos-1.webp",
+    "assets/products/calentadores-peluche-blancos-2.webp"
+   ],
+   "collections": [
+    "medias",
+    "sweet-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "medias-terciopelo-goticas",
+   "name": "Medias de terciopelo estampadas góticas",
+   "description": "Medias de terciopelo blanco con estampado gótico de rosas, reloj y cadenas. Talla única. 🖤\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 160,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/medias-terciopelo-goticas-1.webp",
+    "assets/products/medias-terciopelo-goticas-2.webp"
+   ],
+   "collections": [
+    "medias",
+    "psycho-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
    "id": "cinturon-hello-kitty-estrellas",
    "name": "Cinturón rosa Hello Kitty con estrellas",
    "description": "Cinturón de PU color rosa con estampado de estrellas y hebilla metálica de Hello Kitty. 🎀\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
