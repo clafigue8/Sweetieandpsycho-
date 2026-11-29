@@ -654,7 +654,9 @@
     const free = Number(opt.price) === 0 || (Number(s.freeShippingOver) > 0 && sub >= Number(s.freeShippingOver));
     const ship = cart.length && !free ? Number(opt.price) || 0 : 0;
     const pr = promo();
-    const disc = pr ? Math.round(sub * pr.percent) / 100 : 0;
+    // El descuento no aplica a productos por encargo.
+    const subDisc = cart.reduce((n, l) => { const p = findProduct(l.id); return n + (p && !p.preorder ? priceOf(p, l.opt) * l.qty : 0); }, 0);
+    const disc = pr ? Math.round(subDisc * pr.percent) / 100 : 0;
     return { sub, ship, disc, promo: pr, total: sub - disc + ship, free, opt };
   }
 

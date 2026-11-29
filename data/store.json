@@ -430,6 +430,294 @@
  ],
  "products": [
   {
+   "id": "cinturon-hello-kitty-estrellas",
+   "name": "Cinturón rosa Hello Kitty con estrellas",
+   "description": "Cinturón de PU color rosa con estampado de estrellas y hebilla metálica de Hello Kitty. 🎀\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 260,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/cinturon-hello-kitty-estrellas-1.webp",
+    "assets/products/cinturon-hello-kitty-estrellas-2.webp"
+   ],
+   "collections": [
+    "accesorios",
+    "anime-comics",
+    "sweet-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "billetera-batman",
+   "name": "Billetera Batman",
+   "description": "Billetera delgada de Batman con porta credenciales integrado, varios compartimentos y cierre de bolsillo para monedas. Elige tu diseño. 🦇\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 440,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/billetera-batman-1.webp",
+    "assets/products/billetera-batman-2.webp",
+    "assets/products/billetera-batman-3.webp",
+    "assets/products/billetera-batman-4.webp",
+    "assets/products/billetera-batman-5.webp"
+   ],
+   "collections": [
+    "carteras",
+    "anime-comics",
+    "accesorios-de-hombre",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "Diseño",
+   "options": [
+    "Murciélago gris",
+    "Murciélago beige",
+    "Murciélago blanco roto",
+    "Gotham azul"
+   ],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true,
+   "optionImages": {
+    "Murciélago gris": "assets/products/billetera-batman-2.webp",
+    "Murciélago beige": "assets/products/billetera-batman-3.webp",
+    "Murciélago blanco roto": "assets/products/billetera-batman-4.webp",
+    "Gotham azul": "assets/products/billetera-batman-5.webp"
+   }
+  },
+  {
+   "id": "bolso-estrellas-doradas",
+   "name": "Bolso de terciopelo con estrellas doradas",
+   "description": "Bolso rectangular de terciopelo negro con constelaciones bordadas en dorado, esquinas metálicas y cadena dorada. Estilo místico. ✨🌙\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 630,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/bolso-estrellas-doradas-1.webp",
+    "assets/products/bolso-estrellas-doradas-2.webp"
+   ],
+   "collections": [
+    "carteras",
+    "psycho-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "vestido-noche-estrellada",
+   "name": "Vestido de La noche estrellada",
+   "description": "Vestido corto de organza con estampado de La noche estrellada, tirantes con lazo, escote con cordón y falda de dos capas. 💙\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 640,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/vestido-noche-estrellada-1.webp",
+    "assets/products/vestido-noche-estrellada-2.webp"
+   ],
+   "collections": [
+    "ropa",
+    "sweet-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "top-strawberry-shortcake",
+   "name": "Top tubo Strawberry Shortcake",
+   "description": "Top tubo rojo con volantes de cuadros y estampado de Strawberry Shortcake. Mezcla de algodón. Mira la tabla de tallas en la última foto. 🍓\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 310,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/top-strawberry-shortcake-1.webp",
+    "assets/products/top-strawberry-shortcake-2.webp"
+   ],
+   "collections": [
+    "ropa",
+    "anime-comics",
+    "sweet-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "Talla",
+   "options": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "calentadores-fresas-rosa",
+   "name": "Calentadores de fresas rosa y blanco",
+   "description": "Calentadores de punto en rosa y blanco con trenza, moño con florecita y fresas colgantes. 🍓💗\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 310,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/calentadores-fresas-rosa-1.webp"
+   ],
+   "collections": [
+    "medias",
+    "sweet-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "gorra-cuero-mano-esqueleto",
+   "name": "Gorra de cuero con mano de esqueleto",
+   "description": "Gorra militar de cuero negro con mano de esqueleto metálica, calavera, tachuelas y cadena. Talla única. 💀🖤\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 560,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/gorra-cuero-mano-esqueleto-1.webp"
+   ],
+   "collections": [
+    "psycho-girls",
+    "accesorios",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "gorra-cuero-picos-hebilla",
+   "name": "Gorra de cuero con picos y hebilla",
+   "description": "Gorra militar de cuero negro con picos metálicos, remaches, ojillos y correa con hebilla. Talla única. 🖤\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 510,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/gorra-cuero-picos-hebilla-1.webp"
+   ],
+   "collections": [
+    "psycho-girls",
+    "accesorios",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "gorra-cuero-picos-goticos",
+   "name": "Gorra de cuero con picos góticos",
+   "description": "Gorra militar de cuero negro cubierta de picos metálicos en la visera y la correa, con hebilla. Talla única. 🖤\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 530,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/gorra-cuero-picos-goticos-1.webp"
+   ],
+   "collections": [
+    "psycho-girls",
+    "accesorios",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "cinturones-punk-estrellas",
+   "name": "Set de 2 cinturones punk con estrellas (negro y blanco)",
+   "description": "Set de 2 cinturones estilo punk, uno negro y uno blanco, con hebilla doble, ojillos y estrellas metálicas. Se usan con jeans. ⭐\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 350,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/cinturones-punk-estrellas-1.webp",
+    "assets/products/cinturones-punk-estrellas-2.webp"
+   ],
+   "collections": [
+    "accesorios",
+    "psycho-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-30",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
    "id": "bolso-mezclilla-cuadros-estrellas",
    "name": "Bolso de mezclilla a cuadros con estrellas",
    "description": "Bolso de hombro de mezclilla desgastada en cuadros negro y gris, con correa rosa con ojillos, hebilla, estrellas rosadas y cadena plateada. Incluye correa larga. 🖤💗\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
