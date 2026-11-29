@@ -219,7 +219,7 @@
   {
    "id": "por-encargo",
    "name": "Por Encargo 📦",
-   "description": "Productos que traemos por encargo, especialmente para ti.",
+   "description": "Productos que traemos por encargo, especialmente para ti. Tardan de 20 a 25 días en llegar y se encargan depositando la mitad del precio.",
    "image": "",
    "visible": true,
    "keywords": [
@@ -430,7 +430,7 @@
   {
    "id": "bolso-mezclilla-cuadros-estrellas",
    "name": "Bolso de mezclilla a cuadros con estrellas",
-   "description": "Bolso de hombro de mezclilla desgastada en cuadros negro y gris, con correa rosa con ojillos, hebilla, estrellas rosadas y cadena plateada. Incluye correa larga. 🖤💗",
+   "description": "Bolso de hombro de mezclilla desgastada en cuadros negro y gris, con correa rosa con ojillos, hebilla, estrellas rosadas y cadena plateada. Incluye correa larga. 🖤💗\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
    "price": 450,
    "comparePrice": 0,
    "images": [
@@ -459,7 +459,7 @@
   {
    "id": "bolso-mezclilla-negro-estrellas",
    "name": "Bolso de mezclilla negro con estrellas",
-   "description": "Bolso de hombro de mezclilla negra con estrellas bordadas, hebilla plateada, botones y cadena. Cierre de cremallera y correa larga. 🖤",
+   "description": "Bolso de hombro de mezclilla negra con estrellas bordadas, hebilla plateada, botones y cadena. Cierre de cremallera y correa larga. 🖤\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
    "price": 470,
    "comparePrice": 0,
    "images": [
@@ -488,7 +488,7 @@
   {
    "id": "bolso-hello-kitty-y2k-negro",
    "name": "Bolso Hello Kitty Y2K negro con estrellas",
-   "description": "Bolso de hombro Sanrio estilo Y2K: Hello Kitty, estrellas rosadas, hebilla plateada y cadena, con correa de tela. 💗",
+   "description": "Bolso de hombro Sanrio estilo Y2K: Hello Kitty, estrellas rosadas, hebilla plateada y cadena, con correa de tela. 💗\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
    "price": 540,
    "comparePrice": 0,
    "images": [
@@ -517,7 +517,7 @@
   {
    "id": "bolso-mini-bucket-cerezas",
    "name": "Bolso mini bucket de cerezas",
-   "description": "Mini bucket bag blanco con estampado de cerezas, asas con nudo y dije de cerezas, con correa larga para cruzar. 🍒",
+   "description": "Mini bucket bag blanco con estampado de cerezas, asas con nudo y dije de cerezas, con correa larga para cruzar. 🍒\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
    "price": 580,
    "comparePrice": 0,
    "images": [
@@ -546,7 +546,7 @@
   {
    "id": "bolso-gotico-calavera",
    "name": "Bolso gótico con calavera",
-   "description": "Bolso cuadrado negro con calavera metálica, tachuelas, correa, dijes de corazón y cuerda. Asa y correa larga. 🖤💀",
+   "description": "Bolso cuadrado negro con calavera metálica, tachuelas, correa, dijes de corazón y cuerda. Asa y correa larga. 🖤💀\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
    "price": 910,
    "comparePrice": 0,
    "images": [
@@ -576,7 +576,7 @@
   {
    "id": "bolso-hogwarts-maletin",
    "name": "Bolso Hogwarts estilo maletín",
-   "description": "Bolso tipo maletín con el escudo de Hogwarts en dorado, hebillas y correa larga. Estilo escolar vintage. ⚡",
+   "description": "Bolso tipo maletín con el escudo de Hogwarts en dorado, hebillas y correa larga. Estilo escolar vintage. ⚡\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
    "price": 690,
    "comparePrice": 0,
    "images": [
@@ -605,7 +605,7 @@
   {
    "id": "bolso-hello-kitty-acolchado",
    "name": "Bolso acolchado Hello Kitty con moño",
-   "description": "Bolso acolchado de Hello Kitty con moño 3D rosa y peluche colgante, con asa y correa larga. 🎀",
+   "description": "Bolso acolchado de Hello Kitty con moño 3D rosa y peluche colgante, con asa y correa larga. 🎀\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
    "price": 630,
    "comparePrice": 0,
    "images": [
