@@ -626,6 +626,218 @@
     $("#p-dialog").close(); renderProducts(); changed();
   };
 
+  // ---------- Pedidos y clientes (historial cifrado) ----------
+  // data/orders.json guarda { v, salt, iv, data } cifrado con AES-GCM; la clave sale
+  // de la contraseña de la dueña (PBKDF2). Sin ella, el archivo público no se puede leer.
+  const ORD_PATH = "data/orders.json", ORD_SS = "sp-orders-pass";
+  const ORD_ST = { nuevo: "Nuevo", confirmado: "Confirmado", pagado: "Pagado", enviado: "Enviado", entregado: "Entregado", cancelado: "Cancelado" };
+  let ord = { list: null, sha: null, key: null, salt: null, view: "orders" };
+  const u8 = (b64) => Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
+  const b64u8 = (a) => { let s = ""; a.forEach((x) => (s += String.fromCharCode(x))); return btoa(s); };
+  async function deriveKey(pass, salt) {
+    const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pass), "PBKDF2", false, ["deriveKey"]);
+    return crypto.subtle.deriveKey({ name: "PBKDF2", salt, iterations: 250000, hash: "SHA-256" }, base, { name: "AES-GCM", length: 256 }, false, ["encrypt", "decrypt"]);
+  }
+  async function ordSave(msg) {
+    if (!cfg) { toast("Conecta el panel a GitHub para guardar pedidos", true); return false; }
+    const iv = crypto.getRandomValues(new Uint8Array(12));
+    const ct = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-GCM", iv }, ord.key, new TextEncoder().encode(JSON.stringify(ord.list))));
+    const body = JSON.stringify({ v: 1, salt: b64u8(ord.salt), iv: b64u8(iv), data: b64u8(ct) }) + "\n";
+    try {
+      const res = await putFile(ORD_PATH, b64encodeText(body), msg || "Actualizar historial de pedidos", ord.sha || undefined);
+      ord.sha = res.content.sha; return true;
+    } catch (err) {
+      if (err.status === 409 || err.status === 422) toast("El historial cambió en otro dispositivo. Recarga la página e inténtalo de nuevo.", true);
+      else toast(explain(err), true);
+      return false;
+    }
+  }
+  async function ordOpenTab() {
+    if (ord.list) return renderOrders();
+    $("#ord-main").hidden = true; $("#ord-lock").hidden = false;
+    if (!cfg) { $("#ord-lock-msg").textContent = "El historial de pedidos solo funciona con el panel conectado a GitHub."; $("#ord-unlock").disabled = true; return; }
+    let file = null;
+    try { file = await getFile(ORD_PATH); } catch (err) { if (err.status !== 404) { toast(explain(err), true); return; } }
+    ord.file = file; ord.sha = file ? file.sha : null;
+    const isNew = !file;
+    $("#ord-lock-title").textContent = isNew ? "Crear historial de pedidos" : "Historial de pedidos";
+    $("#ord-lock-msg").textContent = isNew ? "Elige una contraseña para proteger los datos de tus clientes. Guárdala bien." : "Escribe la contraseña del historial.";
+    $("#ord-pass2-row").hidden = !isNew;
+    $("#ord-unlock").textContent = isNew ? "Crear historial" : "Abrir historial";
+    let ss = null; try { ss = sessionStorage.getItem(ORD_SS); } catch { /* */ }
+    if (ss && !isNew) { $("#ord-pass").value = ss; $("#ord-unlock").click(); }
+  }
+  $("#ord-unlock").onclick = async () => {
+    const pass = $("#ord-pass").value;
+    if (pass.length < 6) { toast("La contraseña debe tener al menos 6 caracteres", true); return; }
+    const btn = $("#ord-unlock"); btn.disabled = true;
+    try {
+      if (!ord.file) {
+        if (pass !== $("#ord-pass2").value) { toast("Las contraseñas no coinciden", true); return; }
+        ord.salt = crypto.getRandomValues(new Uint8Array(16)); ord.key = await deriveKey(pass, ord.salt); ord.list = [];
+        if (!(await ordSave("Crear historial de pedidos (cifrado)"))) { ord.list = null; return; }
+      } else {
+        const j = JSON.parse(b64decodeText(ord.file.content));
+        ord.salt = u8(j.salt); ord.key = await deriveKey(pass, ord.salt);
+        try {
+          const pt = await crypto.subtle.decrypt({ name: "AES-GCM", iv: u8(j.iv) }, ord.key, u8(j.data));
+          ord.list = JSON.parse(new TextDecoder().decode(pt));
+        } catch { toast("Contraseña incorrecta", true); ord.key = null; return; }
+      }
+      try { if ($("#ord-remember").checked) sessionStorage.setItem(ORD_SS, pass); } catch { /* */ }
+      $("#ord-pass").value = $("#ord-pass2").value = "";
+      $("#ord-lock").hidden = true; $("#ord-main").hidden = false; renderOrders();
+    } finally { btn.disabled = false; }
+  };
+  $("#tabs").addEventListener("click", (e) => { if (e.target.closest('[data-tab="orders"]')) ordOpenTab(); });
+
+  const normPhone = (p) => { const d = String(p || "").replace(/\D/g, ""); return d.length === 8 ? "504" + d : d; };
+  const fmtDate = (iso) => { try { return new Date(iso).toLocaleString("es-HN", { dateStyle: "medium", timeStyle: "short" }); } catch { return iso || ""; } };
+  const productImg = (id) => { const p = data.products.find((x) => x.id === id); return p && p.images[0] ? imgSrc(p.images[0]) : ""; };
+  function parseOrderCode(text) {
+    const m = String(text).match(/#\/pedido\/([A-Za-z0-9_-]+)/) || String(text).trim().match(/^([A-Za-z0-9_-]{40,})$/);
+    if (!m) return null;
+    try { return JSON.parse(decodeURIComponent(escape(atob(m[1].replace(/-/g, "+").replace(/_/g, "/"))))); } catch { return null; }
+  }
+  $("#ord-add").onclick = async () => {
+    const t = prompt("Pega el enlace “Ver pedido con fotos” del correo del pedido:");
+    if (!t) return;
+    const o = parseOrderCode(t);
+    if (!o || !Array.isArray(o.it)) { toast("Ese enlace no es un pedido válido. Copia el enlace completo del correo.", true); return; }
+    if (ord.list.some((x) => x.n === o.n && x.d === o.d)) { toast(`El pedido ${o.n} ya está registrado`); return; }
+    ord.list.unshift({ ...o, status: "nuevo", note: "", log: [{ at: new Date().toISOString(), s: "nuevo" }] });
+    if (await ordSave(`Registrar pedido ${o.n}`)) { toast(`Pedido ${o.n} registrado`); renderOrders(); }
+    else ord.list.shift();
+  };
+  $("#ord-view").onclick = (e) => { const b = e.target.closest("[data-v]"); if (!b) return; ord.view = b.dataset.v;
+    $$("#ord-view button").forEach((x) => x.classList.toggle("active", x === b)); $("#ord-filter").hidden = ord.view !== "orders"; renderOrders(); };
+  $("#ord-search").oninput = () => renderOrders();
+  $("#ord-filter").onchange = () => renderOrders();
+
+  function clients() {
+    const map = new Map();
+    for (const o of ord.list) {
+      const k = normPhone(o.p) || o.c;
+      const c = map.get(k) || { key: k, name: o.c, phone: o.p, orders: [], spent: 0, addresses: new Set(), last: "" };
+      c.orders.push(o); if (o.status !== "cancelado") c.spent += Number(o.tot) || 0;
+      if (o.a) c.addresses.add(o.a); if (!c.last || o.d > c.last) { c.last = o.d; c.name = o.c; }
+      map.set(k, c);
+    }
+    return [...map.values()].sort((a, b) => String(b.last).localeCompare(String(a.last)));
+  }
+  function renderOrders() {
+    if (!ord.list) return;
+    const q = norm($("#ord-search").value.trim());
+    $("#orders-count").textContent = ord.list.filter((o) => o.status === "nuevo").length || "";
+    if (ord.view === "clients") {
+      const cs = clients().filter((c) => !q || norm(c.name + " " + c.phone).includes(q));
+      $("#ord-list").innerHTML = cs.length ? cs.map((c) => `<div class="item no-thumb">
+        <div><h3>${esc(c.name)}</h3>
+          <div class="meta"><span>${esc(c.phone)}</span><span>${c.orders.length} pedido${c.orders.length > 1 ? "s" : ""}</span><span>Total: ${money(c.spent)}</span><span>Último: ${esc(fmtDate(c.last))}</span></div>
+          ${c.addresses.size ? `<p class="muted" style="font-size:.85rem;margin-top:.3rem">${esc([...c.addresses].join(" · "))}</p>` : ""}
+          <p style="font-size:.85rem;margin-top:.3rem">${c.orders.map((o) => `<a href="#" data-ord="${esc(o.n)}|${esc(o.d)}">${esc(o.n)}</a> <span class="st ${o.status}">${ORD_ST[o.status]}</span>`).join(" &nbsp; ")}</p></div>
+        <div class="actions"><a class="btn ghost sm" target="_blank" rel="noopener" href="https://wa.me/${normPhone(c.phone)}">WhatsApp</a></div>
+      </div>`).join("") : `<p class="empty">Aún no hay clientes registrados.</p>`;
+      return;
+    }
+    if (ord.view === "stats") {
+      const ok = ord.list.filter((o) => o.status !== "cancelado" && o.status !== "nuevo");
+      const now = new Date(), ym = (d) => String(d).slice(0, 7), thisM = now.toISOString().slice(0, 7);
+      const month = ok.filter((o) => ym(o.d) === thisM);
+      const sum = (l) => l.reduce((a, o) => a + (Number(o.tot) || 0), 0);
+      const top = {}; for (const o of ok) for (const [id, name, , qty] of o.it) top[name] = (top[name] || 0) + qty;
+      const best = Object.entries(top).sort((a, b) => b[1] - a[1]).slice(0, 8);
+      const byShip = {}; for (const o of ok) byShip[o.s] = (byShip[o.s] || 0) + 1;
+      $("#ord-list").innerHTML = `<div class="stat-grid">
+        <div class="stat"><b>${money(sum(month))}</b><span>Ventas de este mes (${month.length} pedidos)</span></div>
+        <div class="stat"><b>${money(sum(ok))}</b><span>Ventas totales (${ok.length} pedidos)</span></div>
+        <div class="stat"><b>${money(ok.length ? sum(ok) / ok.length : 0)}</b><span>Ticket promedio</span></div>
+        <div class="stat"><b>${clients().length}</b><span>Clientes</span></div>
+        <div class="stat"><b>${ord.list.filter((o) => o.status === "nuevo").length}</b><span>Pedidos nuevos por confirmar</span></div>
+      </div>
+      <div class="card" style="margin-top:1rem"><h2>Más vendidos</h2>${best.length ? `<ol>${best.map(([n, q]) => `<li>${esc(n)} — ${q} pz</li>`).join("")}</ol>` : `<p class="muted">Aún no hay ventas confirmadas.</p>`}</div>
+      <div class="card" style="margin-top:1rem"><h2>Por entrega</h2>${Object.keys(byShip).length ? `<ul>${Object.entries(byShip).map(([k, v]) => `<li>${esc(k)}: ${v}</li>`).join("")}</ul>` : `<p class="muted">—</p>`}</div>
+      <p class="muted" style="font-size:.8rem;margin-top:.6rem">Cuentan los pedidos confirmados, pagados, enviados y entregados.</p>`;
+      return;
+    }
+    const st = $("#ord-filter").value;
+    const list = ord.list.filter((o) => (!st || o.status === st) && (!q || norm(`${o.n} ${o.c} ${o.p}`).includes(q)));
+    $("#ord-list").innerHTML = list.length ? list.map((o) => `<div class="item no-thumb">
+      <div><h3>${esc(o.n)} · ${esc(o.c)} <span class="st ${o.status}">${ORD_ST[o.status]}</span></h3>
+        <div class="meta"><span>${esc(fmtDate(o.d))}</span><span><b>${money(o.tot)}</b></span><span>${esc(o.s)}</span>${o.pay ? `<span>${esc(o.pay)}</span>` : ""}<span>${o.it.reduce((a, x) => a + x[3], 0)} pz</span></div>
+        <div class="ord-thumbs">${o.it.slice(0, 8).map(([id, name]) => { const s = productImg(id); return s ? `<img src="${esc(s)}" alt="${esc(name)}" title="${esc(name)}" loading="lazy">` : ""; }).join("")}</div></div>
+      <div class="actions"><button class="btn ghost sm" data-ord="${esc(o.n)}|${esc(o.d)}">Ver detalle</button></div>
+    </div>`).join("") : `<p class="empty">${ord.list.length ? "No hay pedidos con ese filtro." : "Aún no hay pedidos. Toca “+ Registrar pedido” y pega el enlace “Ver pedido con fotos” del correo."}</p>`;
+  }
+  $("#ord-list").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-ord]"); if (!b) return; e.preventDefault();
+    const [n, d] = b.dataset.ord.split("|"); openOrder(ord.list.find((o) => o.n === n && o.d === d));
+  });
+
+  let curOrder = null;
+  function openOrder(o) {
+    if (!o) return; curOrder = o;
+    const wa = `https://wa.me/${normPhone(o.p)}?text=${encodeURIComponent(`¡Hola ${String(o.c).split(" ")[0]}! Te escribimos de ${data.store.name} por tu pedido ${o.n} 💜`)}`;
+    $("#ord-detail").innerHTML = `
+      <div class="dlg-head"><h2>${esc(o.n)}</h2><button class="icon" type="button" data-oclose>✕</button></div>
+      <p class="muted" style="margin:0">${esc(fmtDate(o.d))}</p>
+      <div class="row" style="align-items:end">
+        <label style="max-width:220px">Estado<select id="od-status">${Object.entries(ORD_ST).map(([k, v]) => `<option value="${k}" ${k === o.status ? "selected" : ""}>${v}</option>`).join("")}</select></label>
+        <a class="btn ghost" href="${esc(wa)}" target="_blank" rel="noopener">WhatsApp de la clienta</a>
+      </div>
+      <div class="ord-items">${o.it.map(([id, name, opt, qty, price]) => { const s = productImg(id); return `<div class="it">${s ? `<img src="${esc(s)}" alt="">` : "<span></span>"}<span><b>${esc(name)}</b>${opt ? `<br><small class="muted">${esc(opt)}</small>` : ""}<br><small>${qty} × ${money(price)}</small></span><b>${money(qty * price)}</b></div>`; }).join("")}</div>
+      <dl class="ord-kv">
+        <dt>Subtotal</dt><dd>${money(o.sub)}</dd>
+        ${o.disc ? `<dt>${esc(o.dl || "Descuento")}</dt><dd>−${money(o.disc)}</dd>` : ""}
+        <dt>Envío</dt><dd>${esc(o.s)} · ${o.sp ? money(o.sp) : "Gratis"}</dd>
+        <dt><b>Total</b></dt><dd><b>${money(o.tot)}</b></dd>
+        <dt>Pago</dt><dd>${esc(o.pay || "—")}</dd>
+        <dt>Cliente</dt><dd>${esc(o.c)}</dd>
+        <dt>Teléfono</dt><dd>${esc(o.p)}</dd>
+        ${o.a ? `<dt>Dirección</dt><dd>${esc(o.a)}</dd>` : ""}
+        ${o.no ? `<dt>Notas de la clienta</dt><dd>${esc(o.no)}</dd>` : ""}
+        <dt>Historial</dt><dd>${(o.log || []).map((l) => `${esc(ORD_ST[l.s] || l.s)} · ${esc(fmtDate(l.at))}`).join("\n")}</dd>
+      </dl>
+      <label>Notas internas (solo tú las ves)<textarea id="od-note" rows="2">${esc(o.note || "")}</textarea></label>
+      ${o.stockDone ? `<p class="muted" style="font-size:.85rem">✓ El inventario ya se descontó por este pedido.</p>` : `<label class="check"><input type="checkbox" id="od-stock" checked> Descontar del inventario al marcarlo como Pagado</label>`}
+      <div class="dlg-foot">
+        <button class="btn ghost danger" type="button" id="od-del">Borrar</button><span class="grow"></span>
+        <button class="btn ghost" type="button" data-oclose>Cerrar</button><button class="btn" type="button" id="od-save">Guardar</button>
+      </div>`;
+    $("#ord-dialog").showModal();
+  }
+  function discountStock(o) {
+    let n = 0;
+    for (const [id, , opt, qty] of o.it) {
+      const p = data.products.find((x) => x.id === id); if (!p) continue;
+      const v = String(opt || "").split(": ").slice(1).join(": ");
+      if (v && p.optionStock && v in p.optionStock) { p.optionStock[v] = Math.max(0, Number(p.optionStock[v]) - qty); n++; }
+      if (p.stock !== "" && p.stock != null) { p.stock = Math.max(0, Number(p.stock) - qty); n++; }
+    }
+    return n;
+  }
+  $("#ord-detail").addEventListener("click", async (e) => {
+    if (e.target.closest("[data-oclose]")) return $("#ord-dialog").close();
+    const o = curOrder; if (!o) return;
+    if (e.target.id === "od-del") {
+      if (!confirm(`¿Borrar el pedido ${o.n} del historial?`)) return;
+      const i = ord.list.indexOf(o); ord.list.splice(i, 1);
+      if (await ordSave(`Borrar pedido ${o.n}`)) { $("#ord-dialog").close(); renderOrders(); } else ord.list.splice(i, 0, o);
+    }
+    if (e.target.id === "od-save") {
+      const ns = $("#od-status").value, before = JSON.stringify(o);
+      if (ns !== o.status) { o.status = ns; (o.log ||= []).push({ at: new Date().toISOString(), s: ns }); }
+      o.note = $("#od-note").value.trim();
+      let stockMsg = "";
+      if (ns === "pagado" && !o.stockDone && $("#od-stock")?.checked) {
+        const n = discountStock(o); o.stockDone = true;
+        if (n) { renderProducts(); renderRestock(); changed(); stockMsg = " Se descontó el inventario: presiona Publicar para actualizar la tienda."; }
+      }
+      if (await ordSave(`Pedido ${o.n}: ${ORD_ST[o.status]}`)) { $("#ord-dialog").close(); renderOrders(); toast("Pedido guardado." + stockMsg); }
+      else Object.assign(o, JSON.parse(before));
+    }
+  });
+
   // ---------- Lista de compras ----------
   function restockSorted() {
     return data.products.filter((p) => p.restock)

@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Administrar tienda</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
-  <link rel="stylesheet" href="admin.css?v=20261128i">
+  <link rel="stylesheet" href="admin.css?v=20261129a">
 </head>
 <body>
 
@@ -51,6 +51,7 @@
 
     <nav class="tabs" id="tabs">
       <button data-tab="products" class="active">Productos</button>
+      <button data-tab="orders">Pedidos <span class="count" id="orders-count"></span></button>
       <button data-tab="restock">Por comprar <span class="count" id="restock-count"></span></button>
       <button data-tab="collections">Colecciones</button>
       <button data-tab="reviews">Opiniones</button>
@@ -90,6 +91,32 @@
           <label class="grow" style="max-width:360px">Título de la sección<input id="rv-title" placeholder="Lo que dicen de nosotras 💬"></label>
         </div>
         <div id="rv-list" class="list"></div>
+      </div>
+
+      <!-- Pedidos y clientes -->
+      <div class="tab" id="tab-orders" hidden>
+        <div id="ord-lock" class="card form narrow">
+          <h2 id="ord-lock-title">Historial de pedidos</h2>
+          <p class="muted" id="ord-lock-msg"></p>
+          <label>Contraseña del historial<input type="password" id="ord-pass" autocomplete="off"></label>
+          <label id="ord-pass2-row" hidden>Repite la contraseña<input type="password" id="ord-pass2" autocomplete="off"></label>
+          <label class="check"><input type="checkbox" id="ord-remember"> Recordar mientras esta pestaña esté abierta</label>
+          <button class="btn" type="button" id="ord-unlock">Abrir historial</button>
+          <p class="muted" style="font-size:.8rem">Los pedidos se guardan cifrados: sin esta contraseña nadie puede leer nombres, teléfonos ni direcciones. Si la olvidas, no se puede recuperar.</p>
+        </div>
+        <div id="ord-main" hidden>
+          <div class="toolbar">
+            <div class="seg" id="ord-view"><button data-v="orders" class="active">Pedidos</button><button data-v="clients">Clientes</button><button data-v="stats">Resumen</button></div>
+            <input type="search" id="ord-search" placeholder="Buscar por número, nombre o teléfono…">
+            <select id="ord-filter">
+              <option value="">Todos los estados</option>
+              <option value="nuevo">Nuevos</option><option value="confirmado">Confirmados</option><option value="pagado">Pagados</option>
+              <option value="enviado">Enviados</option><option value="entregado">Entregados</option><option value="cancelado">Cancelados</option>
+            </select>
+            <button class="btn" type="button" id="ord-add">+ Registrar pedido</button>
+          </div>
+          <div id="ord-list" class="list"></div>
+        </div>
       </div>
 
       <!-- Lista de compras -->
@@ -367,6 +394,11 @@
     </div>
   </dialog>
 
+  <!-- Detalle de pedido -->
+  <dialog id="ord-dialog">
+    <div class="form" style="padding:1.1rem 1.3rem" id="ord-detail"></div>
+  </dialog>
+
   <!-- Editor de opinión -->
   <dialog id="rv-dialog">
     <form method="dialog" class="form" id="rv-form">
@@ -425,6 +457,6 @@
   </dialog>
 
   <div class="toast" id="toast" hidden></div>
-  <script src="admin.js?v=20261128i"></script>
+  <script src="admin.js?v=20261129a"></script>
 </body>
 </html>
