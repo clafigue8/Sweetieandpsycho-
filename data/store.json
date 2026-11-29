@@ -417,6 +417,57 @@
  ],
  "products": [
   {
+   "id": "set-lip-rings-orejitas",
+   "name": "Set de Lip Rings (orejitas, picos y doble aro)",
+   "description": "Set de lip rings falsos, no necesitan perforación: con orejitas de gato, con picos, sencillos y de doble aro. 💗",
+   "price": 280,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/set-lip-rings-orejitas-1.webp"
+   ],
+   "collections": [
+    "psycho-girls",
+    "aritos"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": [
+    "piercing",
+    "septum"
+   ]
+  },
+  {
+   "id": "collar-arcane",
+   "name": "Collar Arcane (rosa giratoria)",
+   "description": "Collar de Arcane (League of Legends) con dije giratorio de rosa azul por un lado y plateada por el otro, cordón negro. ✨",
+   "price": 140,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/collar-arcane-1.webp",
+    "assets/products/collar-arcane-2.webp"
+   ],
+   "collections": [
+    "collares",
+    "anime-comics",
+    "accesorios-de-hombre"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-11-29",
+   "tags": [
+    "arcane"
+   ]
+  },
+  {
    "id": "camisa-avatar-talla-s",
    "name": "Camisa de Avatar Talla S",
    "description": "Camisa crop con nudo de Avatar: La leyenda de Aang, con Aang, Katara, Sokka, Toph, Zuko y Appa. Talla S. Nueva con etiqueta.",
@@ -606,7 +657,8 @@
    "comparePrice": 0,
    "images": [
     "assets/products/pulseras-spiderman-arana-y-telarana-1.webp",
-    "assets/products/pulseras-spiderman-arana-y-telarana-2.webp"
+    "assets/products/pulseras-spiderman-arana-y-telarana-2.webp",
+    "assets/products/pulseras-spiderman-arana-y-telarana-3.webp"
    ],
    "collections": [
     "accesorios",
@@ -627,6 +679,10 @@
    "optionPrices": {
     "Pulsera de hilo": 260,
     "Pulsera de metal": 380
+   },
+   "optionImages": {
+    "Pulsera de hilo": "assets/products/pulseras-spiderman-arana-y-telarana-1.webp",
+    "Pulsera de metal": "assets/products/pulseras-spiderman-arana-y-telarana-3.webp"
    }
   },
   {
