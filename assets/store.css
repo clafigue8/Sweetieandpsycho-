@@ -576,3 +576,6 @@ a.btn.block { text-align: center; }
 /* Aviso de productos por encargo */
 .preorder-box { background: #fff6cc; border: 1px solid #ffd23f; color: #3b2a00; border-radius: var(--radius); padding: .7rem .9rem; font-size: .88rem; line-height: 1.4; margin: .8rem 0; text-align: left; }
 .drawer-body > .preorder-box:first-child { margin: 0 0 .5rem; font-size: .82rem; padding: .55rem .75rem; }
+
+/* Texto para buscadores: no se ve mientras carga la tienda */
+.seo-static { visibility: hidden; height: 60vh; overflow: hidden; }
