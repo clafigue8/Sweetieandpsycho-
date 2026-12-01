@@ -4,9 +4,10 @@
 (() => {
   "use strict";
 
-  const CFG_KEY = "sp-admin-config";
-  const DRAFT_KEY = "sp-admin-draft";
-  const PREVIEW_KEY = "sp-preview";
+  const NS = "sp-" + ((location.pathname.split("/")[1] || "site").toLowerCase().replace(/[^a-z0-9]/g, "")) + "-"; // cada tienda guarda lo suyo (comparten dominio)
+  const CFG_KEY = NS + "admin-config";
+  const DRAFT_KEY = NS + "admin-draft";
+  const PREVIEW_KEY = NS + "preview";
   const DATA_PATH = "data/store.json";
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -631,7 +632,7 @@
   // ---------- Pedidos y clientes (historial cifrado) ----------
   // data/orders.json guarda { v, salt, iv, data } cifrado con AES-GCM; la clave sale
   // de la contraseña de la dueña (PBKDF2). Sin ella, el archivo público no se puede leer.
-  const ORD_PATH = "data/orders.json", ORD_SS = "sp-orders-pass";
+  const ORD_PATH = "data/orders.json", ORD_SS = NS + "orders-pass";
   const ORD_ST = { nuevo: "Nuevo", confirmado: "Confirmado", pagado: "Pagado", enviado: "Enviado", entregado: "Entregado", cancelado: "Cancelado" };
   let ord = { list: null, sha: null, key: null, salt: null, view: "orders" };
   const u8 = (b64) => Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));

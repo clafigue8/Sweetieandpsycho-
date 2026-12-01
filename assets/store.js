@@ -4,8 +4,9 @@
 (() => {
   "use strict";
 
-  const CART_KEY = "sp-cart";
-  const PREVIEW_KEY = "sp-preview";
+  const NS = "sp-" + ((location.pathname.split("/")[1] || "site").toLowerCase().replace(/[^a-z0-9]/g, "")) + "-"; // cada tienda guarda lo suyo (comparten dominio)
+  const CART_KEY = NS + "cart";
+  const PREVIEW_KEY = NS + "preview";
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 
@@ -625,7 +626,7 @@
   }
 
   // Formas de entrega (si no hay, se usa un costo de envío único)
-  const SHIP_KEY = "sp-ship";
+  const SHIP_KEY = NS + "ship";
   function shipOptions() {
     const o = (DATA.store.shippingOptions || []).filter((x) => x.name);
     return o.length ? o : [{ name: "Envío", price: Number(DATA.store.shippingCost) || 0, address: true }];
@@ -639,7 +640,7 @@
 
   // Promoción (ej. 20% en la primera compra en línea). "Primera compra" se
   // reconoce por dispositivo: después de agendar un pedido ya no se aplica.
-  const ORDERED_KEY = "sp-ordered";
+  const ORDERED_KEY = NS + "ordered";
   function promo() {
     const p = DATA.store.promo || {};
     if (!p.enabled || !(Number(p.percent) > 0)) return null;
