@@ -48,7 +48,7 @@ en WhatsApp (o en su correo) listo para enviártelo.
 
 3. En **Settings → Pages → Custom domain** escribe `www.sweetieandpsycho.com` y guarda
    (esto crea el archivo `CNAME`; por ahora no existe porque la tienda se publica en
-   `https://clafigue8.github.io/Sweetieandpsycho-/` mientras se prepara). Cuando GitHub verifique el DNS, activa **Enforce HTTPS**.
+   `https://sweetieandpsycho.shop/` mientras se prepara). Cuando GitHub verifique el DNS, activa **Enforce HTTPS**.
    La propagación puede tardar desde minutos hasta 24 h.
 4. Recomendado: en **Settings (tu perfil) → Pages → Add a domain** verifica el dominio para
    que nadie más pueda usarlo en GitHub.
