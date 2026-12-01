@@ -430,6 +430,97 @@
  ],
  "products": [
   {
+   "id": "calentadores-rana-verde",
+   "name": "Calentadores de rana verde a rayas",
+   "description": "Calentadores de punto a rayas en dos tonos de verde con carita de rana bordada y corazones rosa. 🐸💚\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 270,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/calentadores-rana-verde-1.webp"
+   ],
+   "collections": [
+    "medias",
+    "sweet-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-12-01",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "guantes-patita-gato",
+   "name": "Guantes de patita de gato",
+   "description": "Guantes sin dedos de peluche suave con almohadillas de patita de gato. Elige tu color. 🐾\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 210,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/guantes-patita-gato-1.webp",
+    "assets/products/guantes-patita-gato-2.webp",
+    "assets/products/guantes-patita-gato-3.webp",
+    "assets/products/guantes-patita-gato-4.webp"
+   ],
+   "collections": [
+    "accesorios",
+    "sweet-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "Color",
+   "options": [
+    "Blanco",
+    "Café",
+    "Rosa claro"
+   ],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-12-01",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true,
+   "optionImages": {
+    "Blanco": "assets/products/guantes-patita-gato-2.webp",
+    "Café": "assets/products/guantes-patita-gato-3.webp",
+    "Rosa claro": "assets/products/guantes-patita-gato-4.webp"
+   }
+  },
+  {
+   "id": "cinturon-holografico-corazon",
+   "name": "Cinturón holográfico con hebilla de corazón",
+   "description": "Cinturón transparente holográfico con ojillos metálicos y hebilla plateada en forma de corazón. 💖\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 200,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/cinturon-holografico-corazon-1.webp",
+    "assets/products/cinturon-holografico-corazon-2.webp"
+   ],
+   "collections": [
+    "accesorios",
+    "sweet-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-12-01",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
    "id": "cinturon-cadena-perlas-flores",
    "name": "Cadena de cintura de perlas con flores y borlas",
    "description": "Cadena de cintura de varias capas con perlas, flores blancas y borlas colgantes. Estilo francés elegante para usar sobre jeans o vestidos. 🤍\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
