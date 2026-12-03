@@ -88,6 +88,8 @@
   }
 
   const onlyDigits = (s) => String(s || "").replace(/\D/g, "");
+  // WhatsApp (sobre todo desde el navegador de Instagram) muestra "�" con los emojis de 4 bytes: se cambian por texto simple.
+  const waText = (t) => String(t).replace(/💗/gu, "♥").replace(/[\u{1F000}-\u{1FFFF}\uFE0F]/gu, "").replace(/ +\n/g, "\n");
 
   // ---------- Datos ----------
   const activeProducts = () => DATA.products.filter((p) => p.status === "active");
@@ -856,7 +858,7 @@
       ${receiptHtml(o)}
       <div class="rc-actions">
         ${shop ? `<a class="btn block wa-btn" href="${esc(waLink(o.p))}?text=${encodeURIComponent(`¡Hola ${o.c.split(" ")[0]}! Te escribimos de ${s.name} por tu pedido ${o.n} 💜`)}" target="_blank" rel="noopener">Escribir a la clienta por WhatsApp</a>`
-               : (s.whatsapp ? `<a class="btn block wa-btn" href="${esc(waLink(s.whatsapp))}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Confirmar por WhatsApp</a>` : "")}
+               : (s.whatsapp ? `<a class="btn block wa-btn" href="${esc(waLink(s.whatsapp))}?text=${encodeURIComponent(waText(msg))}" target="_blank" rel="noopener">Confirmar por WhatsApp</a>` : "")}
         <button class="btn ghost block" onclick="window.print()">Imprimir o guardar PDF</button>
         <a class="btn ghost block" href="#/">Seguir comprando</a>
       </div>
@@ -873,7 +875,7 @@
   function doneScreen(num, ok, msg, order) {
     const s = DATA.store;
     if (ok && order) {
-      const wa = s.whatsapp ? `${waLink(s.whatsapp)}?text=${encodeURIComponent(msg)}` : "";
+      const wa = s.whatsapp ? `${waLink(s.whatsapp)}?text=${encodeURIComponent(waText(msg))}` : "";
       $("#cart-body").innerHTML = `<div class="done rc-done"><div class="done-icon">💜</div><h3>¡Pedido agendado!</h3>
           <p>Tu número de pedido es</p><div class="rc-num">${esc(num)}</div>
           ${wa ? `<p>Escríbenos por WhatsApp al <a href="${esc(wa)}" target="_blank" rel="noopener"><b>${esc(prettyPhone(s.whatsapp))}</b></a> para confirmar y recibir tu link de pago o los datos para pagar.</p>` : ""}
@@ -885,7 +887,7 @@
       $("#cart-body").scrollTop = 0;
       return;
     }
-    const wa = s.whatsapp ? `https://wa.me/${onlyDigits(s.whatsapp)}?text=${encodeURIComponent(msg)}` : "";
+    const wa = s.whatsapp ? `https://wa.me/${onlyDigits(s.whatsapp)}?text=${encodeURIComponent(waText(msg))}` : "";
     const phone = prettyPhone(s.whatsapp);
     $("#cart-body").innerHTML = ok
       ? `<div class="done"><div class="done-icon">💜</div><h3>¡Pedido agendado!</h3>
@@ -955,7 +957,7 @@
       return;
     }
     const url = via === "wa"
-      ? `https://wa.me/${onlyDigits(s.whatsapp)}?text=${encodeURIComponent(msg)}`
+      ? `https://wa.me/${onlyDigits(s.whatsapp)}?text=${encodeURIComponent(waText(msg))}`
       : `mailto:${s.email}?subject=${encodeURIComponent("Pedido — " + f.name)}&body=${encodeURIComponent(msg)}`;
     window.open(url, "_blank");
     cart = []; save(CART_KEY, cart); save(ORDERED_KEY, true); updateCartCount();
