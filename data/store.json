@@ -430,6 +430,209 @@
  ],
  "products": [
   {
+   "id": "collar-flor-sol-circonias",
+   "name": "Collar de flor o sol con circonias",
+   "description": "Collar dorado con circonias brillantes. Elige tu diseño: flor rosa con hojas, sol morado o sol rosa. 🌸☀️\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 220,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/collar-flor-sol-circonias-1.webp",
+    "assets/products/collar-flor-sol-circonias-3.webp",
+    "assets/products/collar-flor-sol-circonias-4.webp"
+   ],
+   "collections": [
+    "collares",
+    "sweet-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "Diseño",
+   "options": [
+    "Flor rosa con hojas",
+    "Sol morado",
+    "Sol rosa"
+   ],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-12-04",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true,
+   "optionPrices": {
+    "Flor rosa con hojas": 220,
+    "Sol morado": 220,
+    "Sol rosa": 230
+   },
+   "optionImages": {
+    "Flor rosa con hojas": "assets/products/collar-flor-sol-circonias-1.webp",
+    "Sol morado": "assets/products/collar-flor-sol-circonias-3.webp",
+    "Sol rosa": "assets/products/collar-flor-sol-circonias-4.webp"
+   }
+  },
+  {
+   "id": "calentadores-negros-cruz-telarana",
+   "name": "Calentadores negros con cruz y telaraña",
+   "description": "Calentadores de punto negros con puño blanco, uno con cruz y el otro con telaraña. Talla única. 🕷️🖤\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 240,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/calentadores-negros-cruz-telarana-1.webp",
+    "assets/products/calentadores-negros-cruz-telarana-2.webp"
+   ],
+   "collections": [
+    "medias",
+    "psycho-girls",
+    "anime-comics",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-12-04",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "gorro-gato-ramen",
+   "name": "Gorro de orejas de gato con gatito ramen",
+   "description": "Gorro tejido con orejas de gato y parche de gatito comiendo ramen. Unisex. Elige tu color. 🐱🍜\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 320,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/gorro-gato-ramen-1.webp"
+   ],
+   "collections": [
+    "accesorios",
+    "anime-comics",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "Color",
+   "options": [
+    "Negro",
+    "Gris",
+    "Verde",
+    "Beige",
+    "Azul marino",
+    "Rosa"
+   ],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-12-04",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true,
+   "optionPrices": {
+    "Negro": 320,
+    "Gris": 320,
+    "Verde": 320,
+    "Beige": 320,
+    "Azul marino": 320,
+    "Rosa": 320
+   },
+   "optionImages": {}
+  },
+  {
+   "id": "guantes-sin-dedos-conejo",
+   "name": "Guantes sin dedos de conejo",
+   "description": "Guantes largos sin dedos de punto con conejito. Elige tu color. 🐰\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 220,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/guantes-sin-dedos-conejo-1.webp",
+    "assets/products/guantes-sin-dedos-conejo-3.webp"
+   ],
+   "collections": [
+    "accesorios",
+    "sweet-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "Color",
+   "options": [
+    "Café con beige",
+    "Blanco con negro"
+   ],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-12-04",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true,
+   "optionPrices": {
+    "Café con beige": 220,
+    "Blanco con negro": 220
+   },
+   "optionImages": {
+    "Café con beige": "assets/products/guantes-sin-dedos-conejo-1.webp",
+    "Blanco con negro": "assets/products/guantes-sin-dedos-conejo-3.webp"
+   }
+  },
+  {
+   "id": "bolso-leopardo-cadenas-estrellas",
+   "name": "Bolso leopardo con cadenas y estrellas",
+   "description": "Bolso de hombro estampado de leopardo con hebilla, tachuelas y estrellas metálicas, cadenas plateadas y correa negra. Estilo Y2K. 🐆⭐\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 590,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/bolso-leopardo-cadenas-estrellas-1.webp"
+   ],
+   "collections": [
+    "carteras",
+    "psycho-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-12-04",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
+   "id": "peluche-oveja-vestido-azul",
+   "name": "Peluche de oveja con vestido azul",
+   "description": "Peluche suave de oveja llorona de 25 cm con moños y vestido de encaje azul. 🐑💙\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+   "price": 650,
+   "comparePrice": 0,
+   "images": [
+    "assets/products/peluche-oveja-vestido-azul-1.webp",
+    "assets/products/peluche-oveja-vestido-azul-2.webp"
+   ],
+   "collections": [
+    "accesorios",
+    "sweet-girls",
+    "por-encargo"
+   ],
+   "status": "active",
+   "stock": "",
+   "optionName": "",
+   "options": [],
+   "paymentLink": "",
+   "featured": false,
+   "createdAt": "2026-12-04",
+   "tags": [
+    "por encargo"
+   ],
+   "preorder": true
+  },
+  {
    "id": "calentadores-rana-verde",
    "name": "Calentadores de rana verde a rayas",
    "description": "Calentadores de punto a rayas en dos tonos de verde con carita de rana bordada y corazones rosa. 🐸💚\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
