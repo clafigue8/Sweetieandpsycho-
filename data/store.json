@@ -4704,32 +4704,6 @@
    "vendor": "Sweetie.and.psycho"
   },
   {
-   "id": "hoodie-hello-kitty-talla-s-queda-oversize",
-   "name": "Hoodie Hello Kitty Talla S Largo",
-   "description": "",
-   "price": 380,
-   "comparePrice": 0,
-   "images": [
-    "assets/products/hoodie-hello-kitty-talla-s-queda-oversize-1.webp"
-   ],
-   "collections": [
-    "ropa",
-    "anime-comics"
-   ],
-   "status": "active",
-   "stock": "",
-   "optionName": "",
-   "options": [],
-   "paymentLink": "",
-   "featured": false,
-   "createdAt": "2026-06-23",
-   "tags": [
-    "hello kitty",
-    "Ropa"
-   ],
-   "vendor": "Sweetie.and.psycho"
-  },
-  {
    "id": "set-de-3-ramitas",
    "name": "Rama para decoración",
    "description": "Mide 2mts",
@@ -11950,8 +11924,8 @@
    "collections": [
     "carteras"
    ],
-   "status": "active",
-   "stock": 5,
+   "status": "archived",
+   "stock": 0,
    "optionName": "",
    "options": [],
    "paymentLink": "",
@@ -11960,7 +11934,7 @@
    "tags": [
     "cartera"
    ],
-   "restock": false,
+   "restock": true,
    "restockQty": "",
    "trending": false
   },
@@ -13047,28 +13021,6 @@
    "collections": [
     "accesorios",
     "psycho-girls"
-   ],
-   "status": "active",
-   "stock": "",
-   "optionName": "",
-   "options": [],
-   "paymentLink": "",
-   "featured": false,
-   "createdAt": "2026-11-29",
-   "tags": []
-  },
-  {
-   "id": "hoodie-nasa-rosa-talla-l",
-   "name": "Hoodie NASA rosa Talla L",
-   "description": "Hoodie rosa con logo de la NASA. Talla L.",
-   "price": 360,
-   "comparePrice": 0,
-   "images": [
-    "assets/products/hoodie-nasa-rosa-talla-l-1.webp",
-    "assets/products/hoodie-nasa-rosa-talla-l-2.webp"
-   ],
-   "collections": [
-    "ropa"
    ],
    "status": "active",
    "stock": "",
