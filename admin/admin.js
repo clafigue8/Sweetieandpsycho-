@@ -728,6 +728,59 @@
     ord.list.unshift({ ...o, status: "nuevo", note: "", log: [{ at: new Date().toISOString(), s: "nuevo" }] });
     if (await ordSave(`Anotar pedido ${o.n}`)) { toast(`Pedido ${o.n} anotado`); renderOrders(); } else ord.list.shift();
   };
+  // Importar el CSV de pedidos exportado de Shopify (se lee aquí mismo; no sale de tu dispositivo).
+  function parseCsv(t) {
+    const rows = []; let r = [], c = "", q = false;
+    for (let i = 0; i < t.length; i++) {
+      const ch = t[i];
+      if (q) { if (ch === '"') { if (t[i + 1] === '"') { c += '"'; i++; } else q = false; } else c += ch; }
+      else if (ch === '"') q = true;
+      else if (ch === ",") { r.push(c); c = ""; }
+      else if (ch === "\n") { r.push(c); rows.push(r); r = []; c = ""; }
+      else if (ch !== "\r") c += ch;
+    }
+    if (c || r.length) { r.push(c); rows.push(r); }
+    return rows;
+  }
+  function shopifyOrders(text) {
+    const rows = parseCsv(text.replace(/^\uFEFF/, "")); if (rows.length < 2) return [];
+    const H = rows[0].map((h) => h.trim()), ix = (n) => H.indexOf(n), g = (r, n) => (ix(n) >= 0 ? (r[ix(n)] || "").trim() : "");
+    const map = new Map();
+    for (const r of rows.slice(1)) {
+      const name = g(r, "Name"); if (!name) continue;
+      let o = map.get(name);
+      if (!o) {
+        const created = g(r, "Created at") || g(r, "Paid at");
+        const addr = [g(r, "Shipping Address1") || g(r, "Shipping Street"), g(r, "Shipping Address2"), g(r, "Shipping City"), g(r, "Shipping Province")].filter(Boolean).join(", ");
+        const fin = g(r, "Financial Status").toLowerCase(), ful = g(r, "Fulfillment Status").toLowerCase();
+        const status = g(r, "Cancelled at") || fin === "voided" ? "cancelado" : ful === "fulfilled" ? "entregado" : fin === "paid" ? "pagado" : "nuevo";
+        const num = (n) => Number(String(g(r, n)).replace(/[^\d.-]/g, "")) || 0;
+        o = { n: name, d: created ? new Date(created.replace(" ", "T").replace(/ ([+-]\d\d)(\d\d)$/, "$1:$2")).toISOString() : new Date().toISOString(),
+          c: g(r, "Shipping Name") || g(r, "Billing Name") || g(r, "Email") || "Cliente", p: g(r, "Shipping Phone") || g(r, "Phone") || g(r, "Billing Phone"),
+          a: addr, no: g(r, "Notes"), s: g(r, "Shipping Method"), sp: num("Shipping"), pay: g(r, "Payment Method"), it: [],
+          sub: num("Subtotal"), disc: num("Discount Amount"), dl: g(r, "Discount Code"), tot: num("Total"), status, shopify: true };
+        if (isNaN(new Date(o.d))) o.d = new Date().toISOString();
+        map.set(name, o);
+      }
+      const li = g(r, "Lineitem name"); if (!li) continue;
+      const prod = data.products.find((p) => p.name.toLowerCase() === li.toLowerCase() || li.toLowerCase().startsWith(p.name.toLowerCase() + " - "));
+      const opt = prod && li.length > prod.name.length ? li.slice(prod.name.length + 3) : "";
+      o.it.push([prod ? prod.id : "", prod ? prod.name : li, opt ? `${prod.optionName || "Opción"}: ${opt}` : "", Number(g(r, "Lineitem quantity")) || 1, Number(String(g(r, "Lineitem price")).replace(/[^\d.]/g, "")) || 0]);
+    }
+    return [...map.values()].filter((o) => o.it.length);
+  }
+  $("#ord-shopify").onchange = async (e) => {
+    const f = e.target.files[0]; e.target.value = ""; if (!f) return;
+    let list; try { list = shopifyOrders(await f.text()); } catch { list = []; }
+    if (!list.length) { toast("No encontré pedidos en ese archivo. Debe ser el CSV de Pedidos exportado de Shopify.", true); return; }
+    const have = new Set(ord.list.map((x) => x.n + "|" + x.d));
+    const fresh = list.filter((o) => !have.has(o.n + "|" + o.d));
+    if (!fresh.length) { toast("Esos pedidos ya estaban importados."); return; }
+    if (!confirm(`Encontré ${fresh.length} pedidos de Shopify (${list.length - fresh.length} ya estaban). ¿Los importo al historial?`)) return;
+    const before = ord.list;
+    ord.list = [...before, ...fresh.map((o) => ({ ...o, note: "", log: [{ at: o.d, s: o.status }] }))].sort((a, b) => String(b.d).localeCompare(String(a.d)));
+    if (await ordSave(`Importar ${fresh.length} pedidos de Shopify`)) { toast(`${fresh.length} pedidos importados`); renderOrders(); } else ord.list = before;
+  };
   $("#ord-view").onclick = (e) => { const b = e.target.closest("[data-v]"); if (!b) return; ord.view = b.dataset.v;
     $$("#ord-view button").forEach((x) => x.classList.toggle("active", x === b)); $("#ord-filter").hidden = ord.view !== "orders"; renderOrders(); };
   $("#ord-search").oninput = () => renderOrders();
