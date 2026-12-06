@@ -189,8 +189,12 @@
     if (listing.special === "sale") list = list.filter((p) => p.comparePrice > p.price);
     if (listing.special === "new") list = list.filter((p) => !p.preorder);
     if (query) {
-      const q = query.toLowerCase();
-      list = list.filter((p) => (p.name + " " + (p.description || "") + " " + (p.tags || []).join(" ")).toLowerCase().includes(q));
+      // Sin tildes ni mayúsculas, y cada palabra por separado ("collar luna" encuentra "Collar luna y sol"; "pulcera" encuentra "pulsera").
+      const words = fold(query).split(/\s+/).filter(Boolean).map((w) => (w.length > 3 && w.endsWith("s") ? w.slice(0, -1) : w));
+      list = list.filter((p) => {
+        const hay = fold(p.name + " " + (p.description || "") + " " + (p.tags || []).join(" "));
+        return words.every((w) => hay.includes(w) || (w.length > 4 && hay.includes(w.slice(0, -1))) || (w.length > 4 && [...Array(w.length)].some((_, i) => hay.includes(w.slice(0, i) + w.slice(i + 1)) || new RegExp(w.slice(0, i).replace(/\W/g, "") + "." + w.slice(i + 1).replace(/\W/g, "")).test(hay))));
+      });
     }
     list = [...list];
     const mode = listing.special === "new" && sortMode === "featured" ? "new" : sortMode;
@@ -498,6 +502,16 @@
     e.preventDefault(); openReviewForm(b.dataset.review || "");
   });
 
+  const fold = (t) => String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  // "También te puede gustar": productos de las mismas colecciones.
+  function relatedHtml(p) {
+    const mine = (p.collections || []).filter((c) => c !== "por-encargo");
+    const scored = activeProducts().filter((x) => x.id !== p.id && inStock(x))
+      .map((x, i) => ({ x, i, n: (x.collections || []).filter((c) => mine.includes(c)).length })).filter((r) => r.n > 0)
+      .sort((a, b) => b.n - a.n || ((a.i * 7 + p.id.length) % 13) - ((b.i * 7 + p.id.length) % 13)).slice(0, 4);
+    return scored.length ? `<div class="related"><h3>También te puede gustar</h3><div class="grid">${scored.map((r) => card(r.x)).join("")}</div></div>` : "";
+  }
+
   let NEWEST = null;
   function card(p) {
     NEWEST ??= newestIds();
@@ -566,6 +580,7 @@
         </div>
         <button class="btn block" id="add-to-cart" ${avail ? "" : "disabled"}>${avail ? "Agregar al carrito" : "Agotado"}</button>
         ${p.paymentLink && avail ? `<a class="btn ghost block" href="${esc(p.paymentLink)}" target="_blank" rel="noopener">Comprar ahora</a>` : ""}
+        ${relatedHtml(p)}
         <div class="prod-reviews" id="prod-reviews">
           <h3>Opiniones</h3>
           ${prs.length ? prs.slice(0, 6).map((r) => reviewCard(r, false)).join("") : `<p class="hint">Aún no hay opiniones de este producto.</p>`}

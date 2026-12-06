@@ -712,6 +712,22 @@
     if (await ordSave(`Registrar pedido ${o.n}`)) { toast(`Pedido ${o.n} registrado`); renderOrders(); }
     else ord.list.shift();
   };
+  // Para pedidos que solo llegaron por WhatsApp (sin enlace de correo).
+  $("#ord-manual").onclick = async () => {
+    const num = prompt("Número del pedido (el que salió en WhatsApp, por ejemplo S&P♥20003):"); if (!num) return;
+    const c = prompt("Nombre de la clienta:"); if (!c) return;
+    const p = prompt("Teléfono:") || "";
+    const a = prompt("Dirección (opcional):") || "";
+    const desc = prompt("Productos (por ejemplo: 1 × Cartera, 2 × Collar luna):"); if (!desc) return;
+    const tot = Number(String(prompt("Total del pedido en lempiras:") || "").replace(/[^\d.]/g, ""));
+    if (!tot) { toast("Falta el total.", true); return; }
+    const sh = prompt("Entrega y pago (opcional, por ejemplo: Tegucigalpa, efectivo):") || "";
+    const o = { n: num.trim(), d: new Date().toISOString(), c: c.trim(), p: p.trim(), a: a.trim(), no: "", s: sh.trim(), sp: 0, pay: "",
+      it: [["", desc.trim(), "", 1, tot]], sub: tot, disc: 0, dl: "", tot };
+    if (ord.list.some((x) => x.n === o.n)) { toast(`El pedido ${o.n} ya está registrado`); return; }
+    ord.list.unshift({ ...o, status: "nuevo", note: "", log: [{ at: new Date().toISOString(), s: "nuevo" }] });
+    if (await ordSave(`Anotar pedido ${o.n}`)) { toast(`Pedido ${o.n} anotado`); renderOrders(); } else ord.list.shift();
+  };
   $("#ord-view").onclick = (e) => { const b = e.target.closest("[data-v]"); if (!b) return; ord.view = b.dataset.v;
     $$("#ord-view button").forEach((x) => x.classList.toggle("active", x === b)); $("#ord-filter").hidden = ord.view !== "orders"; renderOrders(); };
   $("#ord-search").oninput = () => renderOrders();
@@ -1485,7 +1501,14 @@
     a.download = name; a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   }
-  $("#export-btn").onclick = () => download(JSON.stringify(data, null, 2), `respaldo-tienda-${new Date().toISOString().slice(0, 10)}.json`);
+  const BK_KEY = NS + "last-backup";
+  setTimeout(() => {
+    try {
+      const last = Number(localStorage.getItem(BK_KEY)) || 0, days = Math.floor((Date.now() - last) / 864e5);
+      if (!last || days >= 30) toast(last ? `Hace ${days} días que no descargas un respaldo. Ve a Ajustes → Descargar respaldo.` : "Aún no descargas ningún respaldo. Ve a Ajustes → Descargar respaldo.");
+    } catch { /* sin almacenamiento */ }
+  }, 4000);
+  $("#export-btn").onclick = () => { try { localStorage.setItem(BK_KEY, String(Date.now())); } catch { /* */ } download(JSON.stringify(data, null, 2), `respaldo-tienda-${new Date().toISOString().slice(0, 10)}.json`); };
   $("#import-file").onchange = async (e) => {
     const file = e.target.files[0]; e.target.value = ""; if (!file) return;
     try {

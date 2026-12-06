@@ -579,3 +579,8 @@ a.btn.block { text-align: center; }
 
 /* Texto para buscadores: no se ve mientras carga la tienda */
 .seo-static { visibility: hidden; height: 60vh; overflow: hidden; }
+
+/* También te puede gustar */
+.related { margin-top: 1.4rem; }
+.related h3 { margin: 0 0 .6rem; }
+.related .grid { grid-template-columns: repeat(2, 1fr); gap: .7rem; }
