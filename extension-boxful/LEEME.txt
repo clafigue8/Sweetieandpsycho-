@@ -1,0 +1,9 @@
+Instalar (Chrome o Edge, en la computadora):
+1. Descarga la carpeta extension-boxful (o el ZIP).
+2. Abre chrome://extensions y activa "Modo desarrollador".
+3. Pulsa "Cargar descomprimida" y elige la carpeta.
+Usar:
+1. En el panel, abre el pedido de envío nacional y pulsa "Copiar para Boxful".
+2. En Boxful abre "Nuevo envío".
+3. Pulsa el icono de la extensión > "Llenar con el pedido copiado".
+Lo que no encuentre queda en un cuadro rosa en la página: toca cada dato para copiarlo.

@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Llenar Boxful con mi pedido",
+  "version": "1.0",
+  "description": "Llena el formulario de envío de Boxful con los datos que copiaste desde el panel de tu tienda.",
+  "permissions": ["clipboardRead", "activeTab", "scripting"],
+  "host_permissions": ["https://*.goboxful.com/*"],
+  "action": { "default_popup": "popup.html", "default_title": "Llenar Boxful" },
+  "content_scripts": [{ "matches": ["https://*.goboxful.com/*"], "js": ["fill.js"], "all_frames": true }]
+}
