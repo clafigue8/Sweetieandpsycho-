@@ -856,7 +856,7 @@
       <div class="row" style="align-items:end">
         <label style="max-width:220px">Estado<select id="od-status">${Object.entries(ORD_ST).map(([k, v]) => `<option value="${k}" ${k === o.status ? "selected" : ""}>${v}</option>`).join("")}</select></label>
         <a class="btn ghost" href="${esc(wa)}" target="_blank" rel="noopener">WhatsApp de la clienta</a>
-        <button class="btn ghost" type="button" id="od-boxful">Copiar para Boxful</button>
+        ${/nacional/i.test(o.s || "") ? `<button class="btn ghost" type="button" id="od-boxful">${/^https?:\/\//i.test(data.store.boxfulUrl || "") ? "Copiar y abrir Boxful" : "Copiar para Boxful"}</button>` : ""}
       </div>
       <div class="ord-items">${o.it.map(([id, name, opt, qty, price]) => { const s = productImg(id); return `<div class="it">${s ? `<img src="${esc(s)}" alt="">` : "<span></span>"}<span><b>${esc(name)}</b>${opt ? `<br><small class="muted">${esc(opt)}</small>` : ""}<br><small>${qty} × ${money(price)}</small></span><b>${money(qty * price)}</b></div>`; }).join("")}</div>
       <dl class="ord-kv">
@@ -903,8 +903,9 @@
         `Referencia: Pedido ${String(o.n).replace(/[^\x20-\u00FF]/g, "♥")}`,
         o.no ? `Notas: ${o.no}` : "",
       ].filter(Boolean).join("\n");
-      try { await navigator.clipboard.writeText(txt); toast("Copiado. Pégalo en Boxful."); }
-      catch { const t = document.createElement("textarea"); t.value = txt; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove(); toast("Copiado. Pégalo en Boxful."); }
+      const bx = String(data.store.boxfulUrl || "").trim(), go = /^https?:\/\//i.test(bx);
+      try { const cp = navigator.clipboard.writeText(txt); if (go) window.open(bx, "_blank", "noopener"); await cp; toast(go ? "Copiado. Se abrió Boxful: pégalo ahí." : "Copiado. Pégalo en Boxful."); }
+      catch { const t = document.createElement("textarea"); t.value = txt; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove(); if (go) window.open(bx, "_blank", "noopener"); toast(go ? "Copiado. Se abrió Boxful: pégalo ahí." : "Copiado. Pégalo en Boxful."); }
       return;
     }
     if (e.target.id === "od-del") {
