@@ -1571,6 +1571,32 @@
     a.download = name; a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   }
+  // Prueba de conexión con la API de Boxful (solo lectura: inicia sesión, lista direcciones y ciudades).
+  $("#bx-go").onclick = async () => {
+    const base = $("#bx-env").value, out = $("#bx-out"), email = $("#bx-mail").value.trim(), password = $("#bx-pass").value;
+    if (!email || !password) { out.textContent = "Escribe el correo y la contraseña de Boxful."; return; }
+    const show = (m) => { out.textContent += m + "\n"; }; out.textContent = "";
+    const call = async (path, opt = {}) => {
+      const r = await fetch(base + path, { ...opt, headers: { "Content-Type": "application/json", ...(opt.headers || {}) } });
+      const body = await r.json().catch(() => ({})); return { ok: r.ok, status: r.status, body };
+    };
+    const brief = (x) => JSON.stringify(x).slice(0, 260);
+    try {
+      const lg = await call("/auth/v2/client", { method: "POST", body: JSON.stringify({ email, password }) });
+      if (!lg.ok || !lg.body.accessToken) { show(`✗ Inicio de sesión falló (${lg.status}). Revisa correo, contraseña y el entorno.`); return; }
+      show("✓ Inicio de sesión correcto (el navegador sí puede hablar con Boxful).");
+      const au = { headers: { Authorization: "Bearer " + lg.body.accessToken } };
+      const ad = await call("/addresses", au);
+      const al = Array.isArray(ad.body) ? ad.body : (ad.body.data || ad.body.addresses || []);
+      show(ad.ok ? `✓ Direcciones de recolección guardadas: ${al.length}${al[0] ? " · ejemplo: " + brief(al[0]) : ""}` : `✗ No pude leer las direcciones (${ad.status}).`);
+      const st = await call("/states", au);
+      const sl = Array.isArray(st.body) ? st.body : (st.body.data || st.body.states || []);
+      const names = sl.map((s) => s.name || s.state || s.label).filter(Boolean);
+      show(st.ok ? `✓ Departamentos/estados disponibles: ${sl.length}${names.length ? " → " + names.slice(0, 25).join(", ") : " · " + brief(st.body)}` : `✗ No pude leer los departamentos (${st.status}).`);
+    } catch (err) {
+      show("✗ El navegador no pudo comunicarse con Boxful: " + err.message + ". Si dice “Failed to fetch”, probablemente Boxful bloquea llamadas desde esta página.");
+    }
+  };
   const BK_KEY = NS + "last-backup";
   setTimeout(() => {
     try {

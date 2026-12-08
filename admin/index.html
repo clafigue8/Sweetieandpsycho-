@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Administrar tienda</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
-  <link rel="stylesheet" href="admin.css?v=20261208b">
+  <link rel="stylesheet" href="admin.css?v=20261209a">
 </head>
 <body>
 
@@ -288,6 +288,15 @@
           </div>
           <label>Mensaje al finalizar compra<textarea name="store.checkoutNote" rows="3"></textarea></label>
           <label>Enlace de Boxful (se abre al pulsar “Copiar y abrir Boxful” en pedidos de envío nacional)<input name="store.boxfulUrl" type="url" placeholder="https://…"></label>
+          <div class="card form narrow" id="bx-test" style="margin-top:1rem">
+            <h3 style="margin:0">Prueba de conexión con Boxful</h3>
+            <p class="muted" style="font-size:.85rem;margin:.2rem 0 .6rem">Los datos se usan solo aquí, en tu navegador: no se guardan ni se publican. No crea envíos.</p>
+            <label>Entorno<select id="bx-env"><option value="https://devapi.goboxful.com">Pruebas (devapi)</option><option value="https://api.goboxful.com">Producción (api)</option></select></label>
+            <label>Correo de la cuenta Boxful<input id="bx-mail" type="email" autocomplete="off"></label>
+            <label>Contraseña<input id="bx-pass" type="password" autocomplete="off"></label>
+            <button class="btn" type="button" id="bx-go">Probar conexión</button>
+            <pre id="bx-out" class="muted" style="white-space:pre-wrap;font-size:.8rem;margin:.6rem 0 0"></pre>
+          </div>
           <label>Aviso en el carrito para productos por encargo<textarea name="store.preorderNote" rows="2"></textarea></label>
         </form>
       </div>
@@ -462,6 +471,6 @@
   </dialog>
 
   <div class="toast" id="toast" hidden></div>
-  <script src="admin.js?v=20261208b"></script>
+  <script src="admin.js?v=20261209a"></script>
 </body>
 </html>
