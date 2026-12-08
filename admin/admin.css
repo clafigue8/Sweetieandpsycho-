@@ -208,3 +208,9 @@ dialog form { padding: 1.2rem 1.4rem; }
 .stat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: .7rem; }
 .stat { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: .9rem 1rem; }
 .stat b { display: block; font-size: 1.4rem; } .stat span { color: var(--muted); font-size: .85rem; }
+
+.od-link { border: 1px dashed var(--line, #ccc); border-radius: 10px; padding: 10px; margin: 10px 0; }
+.od-link input { width: 100%; margin: 6px 0; box-sizing: border-box; }
+.od-hit { display: flex; gap: 8px; align-items: center; width: 100%; text-align: left; padding: 6px; margin: 3px 0; border: 1px solid var(--line, #ddd); border-radius: 8px; background: transparent; color: inherit; cursor: pointer; font: inherit; }
+.od-hit img { width: 40px; height: 40px; object-fit: cover; border-radius: 6px; }
+.od-sum { display: grid; gap: 4px; margin-top: 8px; font-size: .9rem; }

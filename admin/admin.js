@@ -731,7 +731,7 @@
         it: [["", desc, "", 1, tot]], sub: tot, disc: 0, dl: "", tot };
       if (ord.list.some((x) => x.n === o.n)) { toast(`El pedido ${o.n} ya está registrado`); return; }
       ord.list.unshift({ ...o, status: "nuevo", note: "", log: [{ at: new Date().toISOString(), s: "nuevo" }] });
-      if (await ordSave(`Anotar pedido ${o.n}`)) { w.remove(); toast(`Pedido ${o.n} anotado`); renderOrders(); } else ord.list.shift();
+      if (await ordSave(`Anotar pedido ${o.n}`)) { w.remove(); toast(`Pedido ${o.n} anotado: busca ahora los productos comprados`); renderOrders(); openOrder(ord.list[0]); } else ord.list.shift();
     };
   };
   // Importar el CSV de pedidos exportado de Shopify (se lee aquí mismo; no sale de tu dispositivo).
@@ -878,6 +878,9 @@
         <dt>Historial</dt><dd>${(o.log || []).map((l) => `${esc(ORD_ST[l.s] || l.s)} · ${esc(fmtDate(l.at))}`).join("\n")}</dd>
       </dl>
       <label>Notas internas (solo tú las ves)<textarea id="od-note" rows="2">${esc(o.note || "")}</textarea></label>
+      ${o.stockDone ? "" : `<div id="od-link" class="od-link"><b>Productos comprados</b> <small class="muted">Búscalos para descontar bien el inventario${o.it.some((x) => !x[0]) ? " (ahora el pedido solo tiene texto libre)" : ""}.</small>
+        <input type="search" id="od-q" placeholder="Buscar producto por nombre…" autocomplete="off"><div id="od-res"></div>
+        ${o.it.some((x) => x[0]) ? `<div class="od-sum">${o.it.map(([id, name, opt, qty], i) => id ? `<span>${qty} × ${esc(name)}${opt ? ` (${esc(opt)})` : ""} <button type="button" class="btn ghost sm" data-odrm="${i}">Quitar</button></span>` : "").join("")}<small class="muted">Suma de productos: ${money(o.it.reduce((s, x) => s + (x[0] ? x[3] * x[4] : 0), 0))} · Total del pedido: ${money(o.tot)}</small></div>` : ""}</div>`}
       ${o.stockDone ? `<p class="muted" style="font-size:.85rem">✓ El inventario ya se descontó por este pedido.</p>` : `<label class="check"><input type="checkbox" id="od-stock" checked> Descontar del inventario al marcarlo como Pagado</label>`}
       <div class="dlg-foot">
         <button class="btn ghost danger" type="button" id="od-del">Borrar</button><span class="grow"></span>
@@ -895,9 +898,38 @@
     }
     return n;
   }
+  // Buscar productos del catálogo para vincularlos a un pedido anotado a mano.
+  const foldQ = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  $("#ord-detail").addEventListener("input", (e) => {
+    if (e.target.id !== "od-q") return;
+    const q = foldQ(e.target.value).trim(), box = $("#od-res");
+    if (q.length < 2) { box.innerHTML = ""; return; }
+    const ws = q.split(/\s+/), hits = data.products.filter((p) => p.status !== "archived" && ws.every((w) => foldQ(p.name + " " + (p.tags || []).join(" ")).includes(w))).slice(0, 8);
+    box.innerHTML = hits.length ? hits.map((p) => `<button type="button" class="od-hit" data-odadd="${esc(p.id)}">${productImg(p.id) ? `<img src="${esc(productImg(p.id))}" alt="">` : "<span></span>"}<span>${esc(p.name)}<br><small class="muted">${money(p.price)} · inventario ${p.stock === "" || p.stock == null ? "∞" : esc(p.stock)}</small></span></button>`).join("") : `<small class="muted">Sin resultados.</small>`;
+  });
   $("#ord-detail").addEventListener("click", async (e) => {
     if (e.target.closest("[data-oclose]")) return $("#ord-dialog").close();
     const o = curOrder; if (!o) return;
+    if (e.target.closest("[data-odadd]") || e.target.closest("[data-odrm]")) {
+      const rm = e.target.closest("[data-odrm]");
+      if (rm) o.it.splice(Number(rm.dataset.odrm), 1);
+      else {
+        const pr = data.products.find((x) => x.id === e.target.closest("[data-odadd]").dataset.odadd); if (!pr) return;
+        let opt = "", price = Number(pr.price) || 0;
+        if ((pr.options || []).length) {
+          const k = prompt("¿Cuál opción?\n" + pr.options.map((v, i) => `${i + 1}. ${v}`).join("\n"), "1"); if (k === null) return;
+          const v = pr.options[Number(k) - 1]; if (!v) { toast("Opción no válida.", true); return; }
+          opt = `${pr.optionName || "Opción"}: ${v}`; if (pr.optionPrices && pr.optionPrices[v]) price = Number(pr.optionPrices[v]);
+        }
+        if (o.it.every((x) => !x[0])) o.it = [];
+        o.it = o.it.filter((x) => x[0] || false);
+        const ex = o.it.find((x) => x[0] === pr.id && x[2] === opt);
+        if (ex) ex[3] += 1; else o.it.push([pr.id, pr.name, opt, 1, price]);
+      }
+      if (!o.it.length) o.it = [["", "(sin productos)", "", 1, o.tot]];
+      o.sub = o.it.reduce((s, x) => s + x[3] * x[4], 0);
+      openOrder(o); return;
+    }
     if (e.target.id === "od-boxful") {
       const cod = /efectivo|contra|entrega|recib/i.test(o.pay || "") || !o.pay;
       const txt = [
