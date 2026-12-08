@@ -713,20 +713,26 @@
     else ord.list.shift();
   };
   // Para pedidos que solo llegaron por WhatsApp (sin enlace de correo).
-  $("#ord-manual").onclick = async () => {
-    const num = prompt("Número del pedido (el que salió en WhatsApp, por ejemplo S&P♥20003):"); if (!num) return;
-    const c = prompt("Nombre de la clienta:"); if (!c) return;
-    const p = prompt("Teléfono:") || "";
-    const a = prompt("Dirección (opcional):") || "";
-    const desc = prompt("Productos (por ejemplo: 1 × Cartera, 2 × Collar luna):"); if (!desc) return;
-    const tot = Number(String(prompt("Total del pedido en lempiras:") || "").replace(/[^\d.]/g, ""));
-    if (!tot) { toast("Falta el total.", true); return; }
-    const sh = prompt("Entrega y pago (opcional, por ejemplo: Tegucigalpa, efectivo):") || "";
-    const o = { n: num.trim(), d: new Date().toISOString(), c: c.trim(), p: p.trim(), a: a.trim(), no: "", s: sh.trim(), sp: 0, pay: "",
-      it: [["", desc.trim(), "", 1, tot]], sub: tot, disc: 0, dl: "", tot };
-    if (ord.list.some((x) => x.n === o.n)) { toast(`El pedido ${o.n} ya está registrado`); return; }
-    ord.list.unshift({ ...o, status: "nuevo", note: "", log: [{ at: new Date().toISOString(), s: "nuevo" }] });
-    if (await ordSave(`Anotar pedido ${o.n}`)) { toast(`Pedido ${o.n} anotado`); renderOrders(); } else ord.list.shift();
+  $("#ord-manual").onclick = () => {
+    const plant = "Cliente: \nTeléfono: \nDirección: \nProductos: \nTotal: \nEntrega y pago: \nPedido: ";
+    const w = document.createElement("div");
+    w.style.cssText = "position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:9999;display:flex;align-items:center;justify-content:center;padding:16px";
+    w.innerHTML = `<div style="background:#fff;color:#222;border-radius:12px;padding:16px;max-width:520px;width:100%"><b>Anotar pedido</b><p style="margin:6px 0;font-size:13px">Pega o escribe los datos, uno por línea (Cliente, Teléfono, Dirección, Productos, Total, Entrega y pago, Pedido). El número de pedido es opcional.</p><textarea style="width:100%;height:210px;font:inherit;padding:8px;box-sizing:border-box"></textarea><div style="display:flex;gap:8px;justify-content:flex-end;margin-top:8px"><button class="btn ghost" data-x>Cancelar</button><button class="btn" data-ok>Guardar pedido</button></div></div>`;
+    const ta = w.querySelector("textarea"); ta.value = plant; document.body.appendChild(w); ta.focus();
+    w.querySelector("[data-x]").onclick = () => w.remove();
+    w.querySelector("[data-ok]").onclick = async () => {
+      const f = {};
+      ta.value.split("\n").forEach((l) => { const m = l.match(/^\s*([^:]+):\s*(.*)$/); if (m) f[m[1].trim().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")] = m[2].trim(); });
+      const g = (...k) => { for (const x of k) if (f[x]) return f[x]; return ""; };
+      const c = g("cliente", "nombre"), desc = g("productos", "producto"), tot = Number(g("total").replace(/[^\d.]/g, ""));
+      if (!c || !desc || !tot) { toast("Faltan Cliente, Productos o Total.", true); return; }
+      const num = g("pedido", "numero") || "M-" + new Date().toISOString().slice(2, 16).replace(/\D/g, "");
+      const o = { n: num, d: new Date().toISOString(), c, p: g("telefono", "tel"), a: g("direccion"), no: "", s: g("entrega y pago", "entrega", "envio"), sp: 0, pay: "",
+        it: [["", desc, "", 1, tot]], sub: tot, disc: 0, dl: "", tot };
+      if (ord.list.some((x) => x.n === o.n)) { toast(`El pedido ${o.n} ya está registrado`); return; }
+      ord.list.unshift({ ...o, status: "nuevo", note: "", log: [{ at: new Date().toISOString(), s: "nuevo" }] });
+      if (await ordSave(`Anotar pedido ${o.n}`)) { w.remove(); toast(`Pedido ${o.n} anotado`); renderOrders(); } else ord.list.shift();
+    };
   };
   // Importar el CSV de pedidos exportado de Shopify (se lee aquí mismo; no sale de tu dispositivo).
   function parseCsv(t) {
