@@ -856,6 +856,7 @@
       <div class="row" style="align-items:end">
         <label style="max-width:220px">Estado<select id="od-status">${Object.entries(ORD_ST).map(([k, v]) => `<option value="${k}" ${k === o.status ? "selected" : ""}>${v}</option>`).join("")}</select></label>
         <a class="btn ghost" href="${esc(wa)}" target="_blank" rel="noopener">WhatsApp de la clienta</a>
+        <button class="btn ghost" type="button" id="od-boxful">Copiar para Boxful</button>
       </div>
       <div class="ord-items">${o.it.map(([id, name, opt, qty, price]) => { const s = productImg(id); return `<div class="it">${s ? `<img src="${esc(s)}" alt="">` : "<span></span>"}<span><b>${esc(name)}</b>${opt ? `<br><small class="muted">${esc(opt)}</small>` : ""}<br><small>${qty} × ${money(price)}</small></span><b>${money(qty * price)}</b></div>`; }).join("")}</div>
       <dl class="ord-kv">
@@ -891,6 +892,21 @@
   $("#ord-detail").addEventListener("click", async (e) => {
     if (e.target.closest("[data-oclose]")) return $("#ord-dialog").close();
     const o = curOrder; if (!o) return;
+    if (e.target.id === "od-boxful") {
+      const cod = /efectivo|contra|entrega|recib/i.test(o.pay || "") || !o.pay;
+      const txt = [
+        `Nombre: ${o.c}`,
+        `Teléfono: ${String(o.p || "").replace(/\D/g, "").replace(/^504(?=\d{8}$)/, "")}`,
+        `Dirección: ${o.a || ""}`,
+        `Contenido: ${o.it.map(([, name, opt, qty]) => `${qty} × ${name}${opt ? ` (${opt})` : ""}`).join(", ")}`,
+        `Monto a cobrar: ${cod ? "L " + Number(o.tot).toFixed(2) : "L 0.00 (ya está pagado)"}`,
+        `Referencia: Pedido ${String(o.n).replace(/[^\x20-\u00FF]/g, "♥")}`,
+        o.no ? `Notas: ${o.no}` : "",
+      ].filter(Boolean).join("\n");
+      try { await navigator.clipboard.writeText(txt); toast("Copiado. Pégalo en Boxful."); }
+      catch { const t = document.createElement("textarea"); t.value = txt; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove(); toast("Copiado. Pégalo en Boxful."); }
+      return;
+    }
     if (e.target.id === "od-del") {
       if (!confirm(`¿Borrar el pedido ${o.n} del historial?`)) return;
       const i = ord.list.indexOf(o); ord.list.splice(i, 1);
