@@ -238,7 +238,7 @@
     const col = DATA.collections.find((c) => c.id === opts.collection);
     const title = col ? col.name : opts.special === "new" ? "Lo nuevo" : opts.special === "sale" ? "Ofertas" : "Todos los productos";
     $("#app").innerHTML = `
-      <a class="back-link" href="${col ? "#/colecciones" : "#/"}">← ${col ? "Colecciones" : "Inicio"}</a>
+      <div class="share-row"><a class="back-link" href="${col ? "#/colecciones" : "#/"}">← ${col ? "Colecciones" : "Inicio"}</a>${col ? `<button type="button" class="share-btn" data-share="collections/${esc(col.id)}" data-title="${esc(col.name)}">Compartir ↗</button>` : ""}</div>
       ${gridBlock(title, col && col.description)}`;
     bindGrid();
     window.scrollTo({ top: 0 });
@@ -569,6 +569,7 @@
       <div class="detail">
         <div class="prod-brand">${esc(DATA.store.name)}</div>
         <h2>${esc(p.name)}</h2>
+        <button type="button" class="share-btn" data-share="products/${esc(p.id)}" data-title="${esc(p.name)}">Compartir ↗</button>
         ${rs ? `<a class="rating" href="#prod-reviews" data-jump>${starsHtml(rs.avg)} <small>${rs.avg.toFixed(1)} · ${rs.count} opinión${rs.count > 1 ? "es" : ""}</small></a>` : ""}
         <div class="price">${money(priceOf(p, opt))}${sale ? `<s>${money(p.comparePrice)}</s>` : ""}</div>
         ${p.preorder ? `<div><span class="badge preorder inline">Por encargo</span></div>` : ""}
@@ -1034,6 +1035,18 @@
   });
 
   let toastTimer;
+  // Compartir un producto o una colección (sirve también en la app instalada, donde no hay barra de direcciones).
+  document.addEventListener("click", async (e) => {
+    const b = e.target.closest("[data-share]"); if (!b) return;
+    const base = String(DATA.store.siteUrl || (location.origin + "/")).replace(/\/?$/, "/");
+    const url = base + b.dataset.share + "/", title = b.dataset.title + " · " + DATA.store.name;
+    try {
+      if (navigator.share) { await navigator.share({ title, text: title, url }); return; }
+    } catch (err) { if (err && err.name === "AbortError") return; }
+    try { await navigator.clipboard.writeText(url); toast("Enlace copiado"); }
+    catch { const x = document.createElement("textarea"); x.value = url; document.body.appendChild(x); x.select(); document.execCommand("copy"); x.remove(); toast("Enlace copiado"); }
+  });
+
   function toast(msg) {
     const t = $("#toast");
     t.textContent = msg; t.hidden = false;

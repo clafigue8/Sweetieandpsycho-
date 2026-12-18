@@ -598,3 +598,9 @@ a.btn.block { text-align: center; }
 .related { margin-top: 1.4rem; }
 .related h3 { margin: 0 0 .6rem; }
 .related .grid { grid-template-columns: repeat(2, 1fr); gap: .7rem; }
+
+/* ---------- Botón compartir ---------- */
+.share-row { display: flex; justify-content: space-between; align-items: center; gap: .6rem; }
+.share-btn { background: color-mix(in srgb, var(--primary) 10%, var(--surface)); color: var(--primary); border: 1px solid color-mix(in srgb, var(--primary) 35%, transparent); border-radius: 999px; padding: .35rem .9rem; font: inherit; font-size: .85rem; font-weight: 700; cursor: pointer; margin-top: 1.2rem; }
+.detail .share-btn { margin: 0 0 .6rem; }
+@media print { .share-btn { display: none !important; } }
