@@ -434,94 +434,6 @@
   ],
   "products": [
     {
-      "id": "calcetines-burbuja",
-      "name": "Calcetines Burbuja (Chicas Superpoderosas)",
-      "description": "Calcetines blancos con la cara de Burbuja de Las Chicas Superpoderosas, con puño, talón y puntera amarillos. Talla única. 💛",
-      "price": 90,
-      "comparePrice": 0,
-      "images": [
-        "assets/products/calcetines-burbuja-1.webp",
-        "assets/products/calcetines-burbuja-2.webp"
-      ],
-      "collections": [
-        "medias",
-        "anime-comics"
-      ],
-      "status": "active",
-      "stock": 1,
-      "optionName": "",
-      "options": [],
-      "paymentLink": "",
-      "featured": false,
-      "createdAt": "2026-12-18",
-      "updatedAt": "2026-12-18T04:41:09.980640",
-      "tags": [
-        "calcetines",
-        "chicas superpoderosas",
-        "burbuja"
-      ],
-      "vendor": "Sweetie.and.psycho"
-    },
-    {
-      "id": "calcetines-manos-magneticas",
-      "name": "Calcetines con manitas magnéticas",
-      "description": "Calcetines blancos con ojitos 3D y manitas con imán: cuando los usas, se agarran de la mano. 1 par, talla única. 🤍",
-      "price": 150,
-      "comparePrice": 0,
-      "images": [
-        "assets/products/calcetines-manos-magneticas-1.webp",
-        "assets/products/calcetines-manos-magneticas-2.webp",
-        "assets/products/calcetines-manos-magneticas-3.webp"
-      ],
-      "collections": [
-        "medias"
-      ],
-      "status": "active",
-      "stock": 1,
-      "optionName": "",
-      "options": [],
-      "paymentLink": "",
-      "featured": false,
-      "createdAt": "2026-12-18",
-      "updatedAt": "2026-12-18T04:34:45.904843",
-      "tags": [
-        "calcetines",
-        "manitas",
-        "magnéticos"
-      ],
-      "vendor": "Sweetie.and.psycho"
-    },
-    {
-      "id": "calcetines-bellota",
-      "name": "Calcetines Bellota (Chicas Superpoderosas)",
-      "description": "Calcetines blancos con la cara de Bellota de Las Chicas Superpoderosas, con puño, talón y puntera verdes. Talla única. 💚",
-      "price": 85,
-      "comparePrice": 0,
-      "images": [
-        "assets/products/calcetines-bellota-1.webp",
-        "assets/products/calcetines-bellota-2.webp",
-        "assets/products/calcetines-bellota-3.webp"
-      ],
-      "collections": [
-        "medias",
-        "anime-comics"
-      ],
-      "status": "active",
-      "stock": 1,
-      "optionName": "",
-      "options": [],
-      "paymentLink": "",
-      "featured": false,
-      "createdAt": "2026-12-18",
-      "updatedAt": "2026-12-18T04:32:16.704341",
-      "tags": [
-        "calcetines",
-        "chicas superpoderosas",
-        "bellota"
-      ],
-      "vendor": "Sweetie.and.psycho"
-    },
-    {
       "id": "bodystocking-red-negro",
       "name": "Bodystocking de red negro",
       "description": "Bodystocking de red negro con tirantes finos, de cuerpo completo hasta los pies. Talla única, muy elástico. 🖤",
@@ -531,8 +443,9 @@
         "assets/products/bodystocking-red-1.webp"
       ],
       "collections": [
-        "ropa",
-        "psycho-girls"
+        "psycho-girls",
+        "medias",
+        "ropa"
       ],
       "status": "active",
       "stock": 1,
@@ -541,13 +454,18 @@
       "paymentLink": "",
       "featured": false,
       "createdAt": "2026-12-18",
-      "updatedAt": "2026-12-18T04:14:36.802023",
+      "updatedAt": "2026-12-18T04:19:08.244Z",
       "tags": [
         "red",
         "bodystocking",
         "dark"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "preorder": false,
+      "restock": false,
+      "restockQty": "",
+      "restockNote": "",
+      "trending": false
     },
     {
       "id": "calcetines-aguacate",
@@ -4058,8 +3976,8 @@
         "psycho-girls",
         "anime-comics"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -4068,7 +3986,8 @@
       "tags": [
         "calcetines"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2026-12-18T04:20:28.095Z"
     },
     {
       "id": "calcetines-bob-esponja-y-patricio",
@@ -4111,7 +4030,7 @@
         "medias"
       ],
       "status": "active",
-      "stock": "",
+      "stock": 1,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -4124,7 +4043,9 @@
       "restock": false,
       "restockQty": "",
       "restockNote": "",
-      "trending": false
+      "trending": false,
+      "preorder": false,
+      "updatedAt": "2026-12-18T04:22:33.919Z"
     },
     {
       "id": "calcetines-de-patas-de-pollo",
@@ -4138,11 +4059,11 @@
         "assets/products/calcetines-de-patas-de-pollo-3.webp"
       ],
       "collections": [
-        "medias",
-        "psycho-girls"
+        "psycho-girls",
+        "medias"
       ],
       "status": "active",
-      "stock": "",
+      "stock": 2,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -4151,7 +4072,13 @@
       "tags": [
         "calcetines"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "preorder": false,
+      "restock": false,
+      "restockQty": "",
+      "restockNote": "",
+      "trending": false,
+      "updatedAt": "2026-12-18T04:21:10.734Z"
     },
     {
       "id": "sudadera-talla-m",
@@ -12410,14 +12337,15 @@
         "accesorios-de-hombre",
         "anime-comics"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
       "featured": false,
       "createdAt": "2026-11-29",
-      "tags": []
+      "tags": [],
+      "updatedAt": "2026-12-18T04:20:40.267Z"
     },
     {
       "id": "calcetines-spiderman-negro",
@@ -13426,6 +13354,94 @@
         "por encargo"
       ],
       "preorder": true
+    },
+    {
+      "id": "calcetines-manos-magneticas",
+      "name": "Calcetines con manitas magnéticas",
+      "description": "Calcetines blancos con ojitos 3D y manitas con imán: cuando los usas, se agarran de la mano. 1 par, talla única. 🤍",
+      "price": 150,
+      "comparePrice": 0,
+      "images": [
+        "assets/products/calcetines-manos-magneticas-1.webp",
+        "assets/products/calcetines-manos-magneticas-2.webp",
+        "assets/products/calcetines-manos-magneticas-3.webp"
+      ],
+      "collections": [
+        "medias"
+      ],
+      "status": "active",
+      "stock": 1,
+      "optionName": "",
+      "options": [],
+      "paymentLink": "",
+      "featured": false,
+      "createdAt": "2026-12-18",
+      "updatedAt": "2026-12-18T04:34:45.904843",
+      "tags": [
+        "calcetines",
+        "manitas",
+        "magnéticos"
+      ],
+      "vendor": "Sweetie.and.psycho"
+    },
+    {
+      "id": "calcetines-bellota",
+      "name": "Calcetines Bellota (Chicas Superpoderosas)",
+      "description": "Calcetines blancos con la cara de Bellota de Las Chicas Superpoderosas, con puño, talón y puntera verdes. Talla única. 💚",
+      "price": 85,
+      "comparePrice": 0,
+      "images": [
+        "assets/products/calcetines-bellota-1.webp",
+        "assets/products/calcetines-bellota-2.webp",
+        "assets/products/calcetines-bellota-3.webp"
+      ],
+      "collections": [
+        "medias",
+        "anime-comics"
+      ],
+      "status": "active",
+      "stock": 1,
+      "optionName": "",
+      "options": [],
+      "paymentLink": "",
+      "featured": false,
+      "createdAt": "2026-12-18",
+      "updatedAt": "2026-12-18T04:32:16.704341",
+      "tags": [
+        "calcetines",
+        "chicas superpoderosas",
+        "bellota"
+      ],
+      "vendor": "Sweetie.and.psycho"
+    },
+    {
+      "id": "calcetines-burbuja",
+      "name": "Calcetines Burbuja (Chicas Superpoderosas)",
+      "description": "Calcetines blancos con la cara de Burbuja de Las Chicas Superpoderosas, con puño, talón y puntera amarillos. Talla única. 💛",
+      "price": 90,
+      "comparePrice": 0,
+      "images": [
+        "assets/products/calcetines-burbuja-1.webp",
+        "assets/products/calcetines-burbuja-2.webp"
+      ],
+      "collections": [
+        "medias",
+        "anime-comics"
+      ],
+      "status": "active",
+      "stock": 1,
+      "optionName": "",
+      "options": [],
+      "paymentLink": "",
+      "featured": false,
+      "createdAt": "2026-12-18",
+      "updatedAt": "2026-12-18T04:41:09.980640",
+      "tags": [
+        "calcetines",
+        "chicas superpoderosas",
+        "burbuja"
+      ],
+      "vendor": "Sweetie.and.psycho"
     }
   ],
   "home": {
