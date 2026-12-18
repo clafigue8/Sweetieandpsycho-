@@ -434,6 +434,36 @@
   ],
   "products": [
     {
+      "id": "calcetines-bellota",
+      "name": "Calcetines Bellota (Chicas Superpoderosas)",
+      "description": "Calcetines blancos con la cara de Bellota de Las Chicas Superpoderosas, con puño, talón y puntera verdes. Talla única. 💚",
+      "price": 0,
+      "comparePrice": 0,
+      "images": [
+        "assets/products/calcetines-bellota-1.webp",
+        "assets/products/calcetines-bellota-2.webp",
+        "assets/products/calcetines-bellota-3.webp"
+      ],
+      "collections": [
+        "medias",
+        "anime-comics"
+      ],
+      "status": "draft",
+      "stock": 1,
+      "optionName": "",
+      "options": [],
+      "paymentLink": "",
+      "featured": false,
+      "createdAt": "2026-12-18",
+      "updatedAt": "2026-12-18T04:31:48.728328",
+      "tags": [
+        "calcetines",
+        "chicas superpoderosas",
+        "bellota"
+      ],
+      "vendor": "Sweetie.and.psycho"
+    },
+    {
       "id": "bodystocking-red-negro",
       "name": "Bodystocking de red negro",
       "description": "Bodystocking de red negro con tirantes finos, de cuerpo completo hasta los pies. Talla única, muy elástico. 🖤",
