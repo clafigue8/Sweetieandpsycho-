@@ -434,6 +434,35 @@
   ],
   "products": [
     {
+      "id": "calcetines-burbuja",
+      "name": "Calcetines Burbuja (Chicas Superpoderosas)",
+      "description": "Calcetines blancos con la cara de Burbuja de Las Chicas Superpoderosas, con puño, talón y puntera amarillos. Talla única. 💛",
+      "price": 90,
+      "comparePrice": 0,
+      "images": [
+        "assets/products/calcetines-burbuja-1.webp",
+        "assets/products/calcetines-burbuja-2.webp"
+      ],
+      "collections": [
+        "medias",
+        "anime-comics"
+      ],
+      "status": "active",
+      "stock": 1,
+      "optionName": "",
+      "options": [],
+      "paymentLink": "",
+      "featured": false,
+      "createdAt": "2026-12-18",
+      "updatedAt": "2026-12-18T04:41:09.980640",
+      "tags": [
+        "calcetines",
+        "chicas superpoderosas",
+        "burbuja"
+      ],
+      "vendor": "Sweetie.and.psycho"
+    },
+    {
       "id": "calcetines-manos-magneticas",
       "name": "Calcetines con manitas magnéticas",
       "description": "Calcetines blancos con ojitos 3D y manitas con imán: cuando los usas, se agarran de la mano. 1 par, talla única. 🤍",
