@@ -434,6 +434,36 @@
   ],
   "products": [
     {
+      "id": "manta-fases-lunares",
+      "name": "Manta de fases lunares",
+      "description": "Manta o tapiz decorativo negro con las fases de la luna. Mide aproximadamente 100 x 80 cm. Para colgar en la pared, cubrir un sofá o llevar de picnic. 🌙",
+      "price": 0,
+      "comparePrice": 0,
+      "images": [
+        "assets/products/manta-fases-lunares-1.webp",
+        "assets/products/manta-fases-lunares-2.webp"
+      ],
+      "collections": [
+        "accesorios",
+        "psycho-girls"
+      ],
+      "status": "draft",
+      "stock": 1,
+      "optionName": "",
+      "options": [],
+      "paymentLink": "",
+      "featured": false,
+      "createdAt": "2026-12-18",
+      "updatedAt": "2026-12-18T06:58:47.002425",
+      "tags": [
+        "manta",
+        "tapiz",
+        "luna",
+        "decoración"
+      ],
+      "vendor": "Sweetie.and.psycho"
+    },
+    {
       "id": "bodystocking-red-negro",
       "name": "Bodystocking de red negro",
       "description": "Bodystocking de red negro con tirantes finos, de cuerpo completo hasta los pies. Talla única, muy elástico. 🖤",
