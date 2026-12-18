@@ -437,7 +437,7 @@
       "id": "calcetines-aguacate",
       "name": "Calcetines de aguacate a rayas",
       "description": "Calcetines blancos con rayas verdes, puño café y un aguacate al frente. Talón y puntera verdes. Talla única. 🥑",
-      "price": 0,
+      "price": 90,
       "comparePrice": 0,
       "images": [
         "assets/products/calcetines-aguacate-1.webp"
@@ -446,14 +446,14 @@
         "medias",
         "accesorios"
       ],
-      "status": "draft",
+      "status": "active",
       "stock": 1,
       "optionName": "",
       "options": [],
       "paymentLink": "",
       "featured": false,
       "createdAt": "2026-12-18",
-      "updatedAt": "2026-12-18T04:00:12.746604",
+      "updatedAt": "2026-12-18T04:00:36.938023",
       "tags": [
         "calcetines",
         "aguacate"
