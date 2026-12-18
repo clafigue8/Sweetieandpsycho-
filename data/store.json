@@ -4041,32 +4041,36 @@
     },
     {
       "id": "calcetines-con-manitas",
-      "name": "calcetines con manitas",
-      "description": "1 Par",
-      "price": 140,
+      "name": "Calcetines con manitas magnéticas",
+      "description": "Calcetines blancos con ojitos 3D y manitas con imán: cuando los usas, se agarran de la mano. 1 par, talla única. 🤍",
+      "price": 150,
       "comparePrice": 0,
       "images": [
         "assets/products/calcetines-con-manitas-1.webp",
-        "assets/products/calcetines-con-manitas-2.webp"
+        "assets/products/calcetines-con-manitas-2.webp",
+        "assets/products/calcetines-con-manitas-3.webp"
       ],
       "collections": [
         "medias"
       ],
       "status": "active",
-      "stock": "",
+      "stock": 1,
       "optionName": "",
       "options": [],
       "paymentLink": "",
       "featured": false,
       "createdAt": "2026-06-30",
       "tags": [
-        "calcetines"
+        "calcetines",
+        "manitas",
+        "magnéticos"
       ],
       "vendor": "Sweetie.and.psycho",
       "restock": false,
       "restockQty": "",
       "restockNote": "",
-      "trending": false
+      "trending": false,
+      "updatedAt": "2026-12-18T04:32:42.368175"
     },
     {
       "id": "calcetines-de-patas-de-pollo",
