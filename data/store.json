@@ -434,6 +434,35 @@
   ],
   "products": [
     {
+      "id": "calcetines-manos-magneticas",
+      "name": "Calcetines con manitas magnéticas",
+      "description": "Calcetines blancos con ojitos 3D y manitas con imán: cuando los usas, se agarran de la mano. 1 par, talla única. 🤍",
+      "price": 150,
+      "comparePrice": 0,
+      "images": [
+        "assets/products/calcetines-manos-magneticas-1.webp",
+        "assets/products/calcetines-manos-magneticas-2.webp",
+        "assets/products/calcetines-manos-magneticas-3.webp"
+      ],
+      "collections": [
+        "medias"
+      ],
+      "status": "active",
+      "stock": 1,
+      "optionName": "",
+      "options": [],
+      "paymentLink": "",
+      "featured": false,
+      "createdAt": "2026-12-18",
+      "updatedAt": "2026-12-18T04:34:45.904843",
+      "tags": [
+        "calcetines",
+        "manitas",
+        "magnéticos"
+      ],
+      "vendor": "Sweetie.and.psycho"
+    },
+    {
       "id": "calcetines-bellota",
       "name": "Calcetines Bellota (Chicas Superpoderosas)",
       "description": "Calcetines blancos con la cara de Bellota de Las Chicas Superpoderosas, con puño, talón y puntera verdes. Talla única. 💚",
@@ -4041,36 +4070,32 @@
     },
     {
       "id": "calcetines-con-manitas",
-      "name": "Calcetines con manitas magnéticas",
-      "description": "Calcetines blancos con ojitos 3D y manitas con imán: cuando los usas, se agarran de la mano. 1 par, talla única. 🤍",
-      "price": 150,
+      "name": "calcetines con manitas",
+      "description": "1 Par",
+      "price": 140,
       "comparePrice": 0,
       "images": [
         "assets/products/calcetines-con-manitas-1.webp",
-        "assets/products/calcetines-con-manitas-2.webp",
-        "assets/products/calcetines-con-manitas-3.webp"
+        "assets/products/calcetines-con-manitas-2.webp"
       ],
       "collections": [
         "medias"
       ],
       "status": "active",
-      "stock": 1,
+      "stock": "",
       "optionName": "",
       "options": [],
       "paymentLink": "",
       "featured": false,
       "createdAt": "2026-06-30",
       "tags": [
-        "calcetines",
-        "manitas",
-        "magnéticos"
+        "calcetines"
       ],
       "vendor": "Sweetie.and.psycho",
       "restock": false,
       "restockQty": "",
       "restockNote": "",
-      "trending": false,
-      "updatedAt": "2026-12-18T04:32:42.368175"
+      "trending": false
     },
     {
       "id": "calcetines-de-patas-de-pollo",
