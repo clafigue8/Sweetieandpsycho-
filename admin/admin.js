@@ -224,8 +224,9 @@
   function renderProducts() {
     const q = $("#p-search").value.trim().toLowerCase();
     const st = $("#p-filter").value;
-    const match = (p) => st === "all" || p.status === st || (st === "soldout" && isOut(p)) || (st === "restock" && p.restock);
-    const list = data.products.filter((p) => match(p) && (!q || (p.name + " " + (p.tags || []).join(" ")).toLowerCase().includes(q)));
+    const match = (p) => st === "recent" ? !!p.updatedAt : st === "all" || p.status === st || (st === "soldout" && isOut(p)) || (st === "restock" && p.restock);
+    let list = data.products.filter((p) => match(p) && (!q || (p.name + " " + (p.tags || []).join(" ")).toLowerCase().includes(q)));
+    if (st === "recent") list = list.sort((a, b) => String(b.updatedAt).localeCompare(String(a.updatedAt))).slice(0, 60);
     const colName = (id) => data.collections.find((c) => c.id === id)?.name || id;
     $("#p-list").innerHTML = list.length ? list.map((p) => {
       const i = data.products.indexOf(p);
@@ -237,6 +238,7 @@
           <div class="meta">
             <span class="status ${p.status}">${STATUS[p.status] || p.status}</span>
             <span>${money(p.price)}</span>
+            ${p.updatedAt ? `<span class="muted" style="font-size:.78rem">Actualizado ${esc(fmtDate(p.updatedAt))}</span>` : ""}
             ${isOut(p) ? `<span class="tag out">Agotado</span>` : `<span>Inventario: ${esc(stock)}</span>`}
             ${p.restock ? `<span class="tag">🛒 Por comprar${p.trending ? " 🔥" : ""}</span>` : ""}
             ${p.preorder ? `<span class="tag">📦 Por encargo</span>` : ""}
@@ -292,6 +294,7 @@
       if (!confirm(`¿Borrar “${p.name}” definitivamente? Si solo quieres ocultarlo, usa Archivar.`)) return;
       data.products.splice(i, 1); toast("Producto borrado");
     }
+    if (b.dataset.act !== "delete") p.updatedAt = new Date().toISOString();
     renderProducts(); renderRestock(); changed();
   });
 
@@ -606,6 +609,7 @@
       trending: f.trending.checked,
       tags: splitList(f.tags.value),
       createdAt: old?.createdAt || new Date().toISOString().slice(0, 10),
+      updatedAt: new Date().toISOString(),
     };
     // Variantes
     const vs = editing.variants.map((v) => ({ ...v, name: String(v.name).trim() })).filter((v) => v.name);
@@ -892,6 +896,7 @@
     let n = 0;
     for (const [id, , opt, qty] of o.it) {
       const p = data.products.find((x) => x.id === id); if (!p) continue;
+      p.updatedAt = new Date().toISOString();
       const v = String(opt || "").split(": ").slice(1).join(": ");
       if (v && p.optionStock && v in p.optionStock) { p.optionStock[v] = Math.max(0, Number(p.optionStock[v]) - qty); n++; }
       if (p.stock !== "" && p.stock != null) { p.stock = Math.max(0, Number(p.stock) - qty); n++; }
