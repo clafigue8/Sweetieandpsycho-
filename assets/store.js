@@ -525,7 +525,7 @@
     const badges = !inStock(p) ? `<span class="badge dark">Agotado</span>`
       : (sale ? `<span class="badge">−${pct}%</span>` : "") +
         (p.preorder ? `<span class="badge preorder">Por encargo</span>` : !sale && NEWEST.has(p.id) ? `<span class="badge new">Nuevo</span>` : "") +
-        (few ? `<span class="badge warn">Últimas piezas</span>` : "");
+        "";
     const alt = (p.images || [])[1];
     return `<a class="card reveal" href="#/producto/${encodeURIComponent(p.id)}">
       <div class="card-media">${media(p)}${alt ? `<img class="alt" src="${esc(alt)}" alt="" loading="lazy">` : ""}<div class="badges">${badges}</div></div>
@@ -557,7 +557,7 @@
     const prs = reviewsFor(p.id), rs = ratingSummary(prs);
     const vs = stockOf(p, opt);
     const stockTxt = vs === "" || vs == null ? "" :
-      Number(vs) <= 0 ? "Agotado" : Number(vs) <= 3 ? `¡Solo quedan ${vs}!` : "Disponible";
+      Number(vs) <= 0 ? "Agotado" : "Disponible";
     $("#product-modal").innerHTML = `
       <button class="icon-btn close" data-close="product" aria-label="Cerrar">✕</button>
       <div class="prod-top"><button data-close="product">← Volver</button><span>${esc(DATA.store.name)}</span></div>

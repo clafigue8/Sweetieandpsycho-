@@ -9040,7 +9040,7 @@
         "psycho-girls"
       ],
       "status": "active",
-      "stock": "",
+      "stock": 1,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -9049,7 +9049,8 @@
       "tags": [
         "Medias"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2026-12-18T03:51:03.421515"
     },
     {
       "id": "medias-de-red-blancas",
