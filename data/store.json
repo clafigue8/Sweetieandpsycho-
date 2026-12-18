@@ -434,6 +434,36 @@
   ],
   "products": [
     {
+      "id": "medias-tokyo-ghoul",
+      "name": "Medias Tokyo Ghoul",
+      "description": "Medias largas oficiales de Tokyo Ghoul (licencia FUNimation). Parte de arriba color piel con la frase «I ♥ Tokyo Ghoul» y degradado negro con gotas de sangre. Nylon con spandex, talla S/M (altura 1.47 a 1.63 m, 41 a 54 kg). Lavar a mano en agua fría.",
+      "price": 135,
+      "comparePrice": 0,
+      "images": [
+        "assets/products/medias-tokyo-ghoul-1.webp",
+        "assets/products/medias-tokyo-ghoul-2.webp"
+      ],
+      "collections": [
+        "medias",
+        "psycho-girls",
+        "anime-comics"
+      ],
+      "status": "active",
+      "stock": 1,
+      "optionName": "",
+      "options": [],
+      "paymentLink": "",
+      "featured": false,
+      "createdAt": "2026-12-18",
+      "updatedAt": "2026-12-18T03:49:07.244859",
+      "tags": [
+        "anime",
+        "Medias",
+        "tokyo ghoul"
+      ],
+      "vendor": "Sweetie.and.psycho"
+    },
+    {
       "id": "calentadores-rana-verde",
       "name": "Calentadores de rana verde a rayas",
       "description": "Calentadores de punto a rayas en dos tonos de verde con carita de rana bordada y corazones rosa. 🐸💚\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
