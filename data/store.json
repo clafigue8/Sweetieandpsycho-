@@ -435,7 +435,7 @@
   "products": [
     {
       "id": "llavero-demon-slayer",
-      "name": "Llavero Demon Slayer (pendiente de Tanjiro)",
+      "name": "Llavero Demon Slayer",
       "description": "Llavero acrílico con el diseño de los pendientes de Tanjiro de Demon Slayer (Kimetsu no Yaiba), con argolla metálica. 🌅",
       "price": 90,
       "comparePrice": 0,
@@ -453,7 +453,7 @@
       "paymentLink": "",
       "featured": false,
       "createdAt": "2026-12-23",
-      "updatedAt": "2026-12-23T01:29:45.780784",
+      "updatedAt": "2026-12-23T01:34:15.454343",
       "tags": [
         "llavero",
         "demon slayer",
@@ -1582,7 +1582,7 @@
     },
     {
       "id": "cinturones-punk-estrellas",
-      "name": "Set de 2 cinturones punk con estrellas (negro y blanco)",
+      "name": "Set de 2 cinturones punk con estrellas",
       "description": "Set de 2 cinturones estilo punk, uno negro y uno blanco, con hebilla doble, ojillos y estrellas metálicas. Se usan con jeans. ⭐\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
       "price": 400,
       "comparePrice": 0,
@@ -1603,9 +1603,12 @@
       "featured": false,
       "createdAt": "2026-11-30",
       "tags": [
-        "por encargo"
+        "por encargo",
+        "negro",
+        "blanco"
       ],
-      "preorder": true
+      "preorder": true,
+      "updatedAt": "2026-12-23T01:34:27.923592"
     },
     {
       "id": "bolso-mezclilla-cuadros-estrellas",
@@ -12506,7 +12509,7 @@
     },
     {
       "id": "anillo-corazon-rosa-plata-925",
-      "name": "Anillo corazón rosa (plata 925)",
+      "name": "Anillo corazón rosa de plata 925",
       "description": "",
       "price": 390,
       "comparePrice": 0,
@@ -12530,7 +12533,8 @@
       "restock": false,
       "restockQty": "",
       "restockNote": "",
-      "trending": false
+      "trending": false,
+      "updatedAt": "2026-12-23T01:34:27.923592"
     },
     {
       "id": "pines-sanrio",
@@ -12901,7 +12905,7 @@
     },
     {
       "id": "set-anillos-goticos-cruz",
-      "name": "Set de anillos góticos (cruz y corazones)",
+      "name": "Set de anillos góticos",
       "description": "Set de 5 anillos plateados con detalles negros: cruz, corazones y espinas. Ajustables. ✨",
       "price": 210,
       "comparePrice": 0,
@@ -12920,7 +12924,11 @@
       "paymentLink": "",
       "featured": false,
       "createdAt": "2026-11-29",
-      "tags": []
+      "tags": [
+        "cruz",
+        "corazones"
+      ],
+      "updatedAt": "2026-12-23T01:34:27.923592"
     },
     {
       "id": "collar-de-hilo-flor",
@@ -13043,7 +13051,7 @@
     },
     {
       "id": "collar-de-l-death-note",
-      "name": "Collar de L (Death Note)",
+      "name": "Collar de L",
       "description": "Collar de L de Death Note en acero inoxidable, con cordón negro. Unisex. 🖤",
       "price": 140,
       "comparePrice": 0,
@@ -13064,7 +13072,10 @@
       "paymentLink": "",
       "featured": false,
       "createdAt": "2026-11-29",
-      "tags": []
+      "tags": [
+        "death note"
+      ],
+      "updatedAt": "2026-12-23T01:34:27.923592"
     },
     {
       "id": "aritos-de-estrella-negra",
@@ -13115,7 +13126,7 @@
     },
     {
       "id": "set-lip-rings-orejitas",
-      "name": "Set de Lip Rings (orejitas, picos y doble aro)",
+      "name": "Set de Lip Rings",
       "description": "Set de lip rings falsos, no necesitan perforación: con orejitas de gato, con picos, sencillos y de doble aro. 💗",
       "price": 280,
       "comparePrice": 0,
@@ -13135,12 +13146,16 @@
       "createdAt": "2026-11-29",
       "tags": [
         "piercing",
-        "septum"
-      ]
+        "septum",
+        "orejitas",
+        "picos",
+        "doble aro"
+      ],
+      "updatedAt": "2026-12-23T01:34:27.923592"
     },
     {
       "id": "collar-arcane",
-      "name": "Collar Arcane (rosa giratoria)",
+      "name": "Collar Arcane",
       "description": "Collar de Arcane (League of Legends) con dije giratorio de rosa azul por un lado y plateada por el otro, cordón negro. ✨",
       "price": 140,
       "comparePrice": 0,
@@ -13161,12 +13176,14 @@
       "featured": false,
       "createdAt": "2026-11-29",
       "tags": [
-        "arcane"
-      ]
+        "arcane",
+        "rosa giratoria"
+      ],
+      "updatedAt": "2026-12-23T01:34:27.923592"
     },
     {
       "id": "pulseras-spiderman-hilo",
-      "name": "Pulseras Spiderman de hilo (araña y telaraña)",
+      "name": "Pulseras Spiderman de hilo",
       "description": "Par de pulseras de hilo con dije de araña y de telaraña, ajustables. 💗",
       "price": 260,
       "comparePrice": 0,
@@ -13186,11 +13203,15 @@
       "paymentLink": "",
       "featured": false,
       "createdAt": "2026-11-29",
-      "tags": []
+      "tags": [
+        "araña",
+        "telaraña"
+      ],
+      "updatedAt": "2026-12-23T01:34:27.923592"
     },
     {
       "id": "pulseras-spiderman-metal",
-      "name": "Pulseras Spiderman de metal (araña y telaraña)",
+      "name": "Pulseras Spiderman de metal",
       "description": "Par de pulseras de cadena de acero con dije de araña y de telaraña. 💗",
       "price": 380,
       "comparePrice": 0,
@@ -13209,7 +13230,11 @@
       "paymentLink": "",
       "featured": false,
       "createdAt": "2026-11-29",
-      "tags": []
+      "tags": [
+        "araña",
+        "telaraña"
+      ],
+      "updatedAt": "2026-12-23T01:34:27.923592"
     },
     {
       "id": "collar-flor-sol-circonias",
@@ -13445,7 +13470,7 @@
     },
     {
       "id": "calcetines-bellota",
-      "name": "Calcetines Bellota (Chicas Superpoderosas)",
+      "name": "Calcetines Bellota",
       "description": "Calcetines blancos con la cara de Bellota de Las Chicas Superpoderosas, con puño, talón y puntera verdes. Talla única. 💚",
       "price": 90,
       "comparePrice": 0,
@@ -13465,7 +13490,7 @@
       "paymentLink": "",
       "featured": false,
       "createdAt": "2026-12-18",
-      "updatedAt": "2026-12-18T04:42:13.624451",
+      "updatedAt": "2026-12-23T01:34:15.454343",
       "tags": [
         "calcetines",
         "chicas superpoderosas",
@@ -13475,7 +13500,7 @@
     },
     {
       "id": "calcetines-burbuja",
-      "name": "Calcetines Burbuja (Chicas Superpoderosas)",
+      "name": "Calcetines Burbuja",
       "description": "Calcetines blancos con la cara de Burbuja de Las Chicas Superpoderosas, con puño, talón y puntera amarillos. Talla única. 💛",
       "price": 85,
       "comparePrice": 0,
@@ -13494,7 +13519,7 @@
       "paymentLink": "",
       "featured": false,
       "createdAt": "2026-12-18",
-      "updatedAt": "2026-12-18T04:42:13.624451",
+      "updatedAt": "2026-12-23T01:34:15.454343",
       "tags": [
         "calcetines",
         "chicas superpoderosas",
