@@ -434,6 +434,35 @@
   ],
   "products": [
     {
+      "id": "llavero-demon-slayer",
+      "name": "Llavero Demon Slayer (pendiente de Tanjiro)",
+      "description": "Llavero acrílico con el diseño de los pendientes de Tanjiro de Demon Slayer (Kimetsu no Yaiba), con argolla metálica. 🌅",
+      "price": 90,
+      "comparePrice": 0,
+      "images": [
+        "assets/products/llavero-demon-slayer-1.webp"
+      ],
+      "collections": [
+        "anime-comics",
+        "accesorios"
+      ],
+      "status": "active",
+      "stock": 1,
+      "optionName": "",
+      "options": [],
+      "paymentLink": "",
+      "featured": false,
+      "createdAt": "2026-12-23",
+      "updatedAt": "2026-12-23T01:29:45.780784",
+      "tags": [
+        "llavero",
+        "demon slayer",
+        "anime",
+        "tanjiro"
+      ],
+      "vendor": "Sweetie.and.psycho"
+    },
+    {
       "id": "manta-fases-lunares",
       "name": "Manta de fases lunares",
       "description": "Manta o tapiz decorativo negro con las fases de la luna. Mide aproximadamente 100 x 80 cm. Para colgar en la pared, cubrir un sofá o llevar de picnic. 🌙",
