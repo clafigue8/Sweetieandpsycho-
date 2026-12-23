@@ -434,6 +434,37 @@
   ],
   "products": [
     {
+      "id": "set-anillos-rojos",
+      "name": "Set de 5 anillos rojos",
+      "description": "Set de 5 anillos plateados con detalles en rojo: mariposa, hoja, rama con rosas, banda ancha y piedra roja. Ajustables. 🦋❤️",
+      "price": 210,
+      "comparePrice": 0,
+      "images": [
+        "assets/products/set-anillos-rojos-1.webp",
+        "assets/products/set-anillos-rojos-2.webp"
+      ],
+      "collections": [
+        "anillos",
+        "psycho-girls"
+      ],
+      "status": "active",
+      "stock": 1,
+      "optionName": "",
+      "options": [],
+      "paymentLink": "",
+      "featured": false,
+      "createdAt": "2026-12-23",
+      "updatedAt": "2026-12-23T02:27:34.552036",
+      "tags": [
+        "anillos",
+        "set",
+        "rojo",
+        "mariposa",
+        "dark"
+      ],
+      "vendor": "Sweetie.and.psycho"
+    },
+    {
       "id": "llavero-demon-slayer",
       "name": "Llavero Demon Slayer",
       "description": "Llavero acrílico con el diseño de los pendientes de Tanjiro de Demon Slayer (Kimetsu no Yaiba), con argolla metálica. 🌅",
