@@ -1969,7 +1969,7 @@
     },
     {
       "id": "medias-a-la-cintura-copia",
-      "name": "Medias a la cintura (copia)",
+      "name": "Medias a la cintura",
       "description": "",
       "price": 240,
       "comparePrice": 0,
@@ -1993,7 +1993,8 @@
       "restockNote": "",
       "trending": true,
       "tags": [],
-      "createdAt": "2026-11-29"
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-12-23T01:37:22.771158"
     },
     {
       "id": "chaqueta-talla-l",
@@ -2244,36 +2245,6 @@
       "paymentLink": "",
       "featured": false,
       "createdAt": "2026-11-12",
-      "tags": [
-        "Anillos Match",
-        "Spiderman"
-      ],
-      "vendor": "Sweetie.and.psycho"
-    },
-    {
-      "id": "anillos-match-arana-copia",
-      "name": "Anillos match araña (copia)",
-      "description": "",
-      "price": 350,
-      "comparePrice": 0,
-      "images": [
-        "assets/products/anillos-match-arana-1.webp",
-        "assets/products/anillos-match-arana-2.webp",
-        "assets/products/anillos-match-arana-3.webp",
-        "assets/products/anillos-match-arana-4.webp"
-      ],
-      "collections": [
-        "accesorios",
-        "accesorios-match",
-        "anime-comics"
-      ],
-      "status": "draft",
-      "stock": "",
-      "optionName": "",
-      "options": [],
-      "paymentLink": "",
-      "featured": false,
-      "createdAt": "2026-11-28",
       "tags": [
         "Anillos Match",
         "Spiderman"
