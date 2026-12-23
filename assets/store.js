@@ -138,17 +138,27 @@
     backHash = location.hash || "#/";
   }
 
-  function collectionCover(c) {
-    if (c.image) return c.image;
+  function firstProductImage(c) {
     const p = activeProducts().find((x) => (x.collections || []).includes(c.id) && (x.images || []).length);
     return p ? p.images[0] : "";
   }
+  function collectionCover(c) {
+    return c.image || firstProductImage(c);
+  }
+  // Si la portada de una colección no carga, se reintenta una vez y luego se usa la foto de un producto.
+  document.addEventListener("error", (e) => {
+    const im = e.target;
+    if (!(im instanceof HTMLImageElement) || !im.closest(".col-card")) return;
+    if (!im.dataset.retry) { im.dataset.retry = "1"; im.src = im.getAttribute("src").split("?")[0] + "?r=" + Date.now(); }
+    else if (im.dataset.fallback && !im.dataset.fb) { im.dataset.fb = "1"; im.src = im.dataset.fallback; }
+  }, true);
   const countIn = (id) => activeProducts().filter((p) => (p.collections || []).includes(id)).length;
 
   function colCard(c) {
     const img = collectionCover(c);
+    const alt = c.image ? firstProductImage(c) : "";
     return `<a class="col-card reveal" href="#/coleccion/${encodeURIComponent(c.id)}">
-      <div class="card-media">${img ? `<img src="${esc(img)}" alt="${esc(c.name)}" loading="lazy">` : `<div class="placeholder">${esc(c.name[0] || "?")}</div>`}</div>
+      <div class="card-media">${img ? `<img src="${esc(img)}" alt="${esc(c.name)}" loading="lazy"${alt ? ` data-fallback="${esc(alt)}"` : ""}>` : `<div class="placeholder">${esc(c.name[0] || "?")}</div>`}</div>
       <div class="col-name">${esc(c.name)} <small>${countIn(c.id)}</small></div>
     </a>`;
   }
