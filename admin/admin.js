@@ -884,7 +884,7 @@
       <label>Notas internas (solo tú las ves)<textarea id="od-note" rows="2">${esc(o.note || "")}</textarea></label>
       ${o.stockDone ? "" : `<div id="od-link" class="od-link"><b>Productos comprados</b> <small class="muted">Búscalos para descontar bien el inventario${o.it.some((x) => !x[0]) ? " (ahora el pedido solo tiene texto libre)" : ""}.</small>
         <input type="search" id="od-q" placeholder="Buscar producto por nombre…" autocomplete="off"><div id="od-res"></div>
-        ${o.it.some((x) => x[0]) ? `<div class="od-sum">${o.it.map(([id, name, opt, qty], i) => id ? `<span>${qty} × ${esc(name)}${opt ? ` (${esc(opt)})` : ""} <button type="button" class="btn ghost sm" data-odrm="${i}">Quitar</button></span>` : "").join("")}<small class="muted">Suma de productos: ${money(o.it.reduce((s, x) => s + (x[0] ? x[3] * x[4] : 0), 0))} · Total del pedido: ${money(o.tot)}</small></div>` : ""}</div>`}
+        ${o.it.some((x) => x[0]) ? `<div class="od-sum">${o.it.map(([id, name, opt, qty], i) => id ? `<span>${qty} × ${esc(name)}${opt ? ` (${esc(opt)})` : ""} <button type="button" class="btn ghost sm" data-odrm="${i}">Quitar</button></span>` : "").join("")}<small class="muted">Productos ${money(o.it.reduce((s, x) => s + (x[0] ? x[3] * x[4] : 0), 0))}${o.disc ? ` − descuento ${money(o.disc)}` : ""} + envío ${money(o.sp || 0)}</small><label class="od-tot">Total del pedido (se recalcula solo; puedes ajustarlo) <input type="number" id="od-tot" min="0" step="1" value="${Number(o.tot) || 0}"></label></div>` : ""}</div>`}
       ${o.stockDone ? `<p class="muted" style="font-size:.85rem">✓ El inventario ya se descontó por este pedido.</p>` : `<label class="check"><input type="checkbox" id="od-stock" checked> Descontar del inventario al marcarlo como Pagado</label>`}
       <div class="dlg-foot">
         <button class="btn ghost danger" type="button" id="od-del">Borrar</button><span class="grow"></span>
@@ -912,6 +912,12 @@
     const ws = q.split(/\s+/), hits = data.products.filter((p) => p.status !== "archived" && ws.every((w) => foldQ(p.name + " " + (p.tags || []).join(" ")).includes(w))).slice(0, 8);
     box.innerHTML = hits.length ? hits.map((p) => `<button type="button" class="od-hit" data-odadd="${esc(p.id)}">${productImg(p.id) ? `<img src="${esc(productImg(p.id))}" alt="">` : "<span></span>"}<span>${esc(p.name)}<br><small class="muted">${money(p.price)} · inventario ${p.stock === "" || p.stock == null ? "∞" : esc(p.stock)}</small></span></button>`).join("") : `<small class="muted">Sin resultados.</small>`;
   });
+  $("#ord-detail").addEventListener("change", (e) => {
+    if (e.target.id !== "od-tot" || !curOrder) return;
+    const v = Number(e.target.value);
+    if (!(v >= 0)) { e.target.value = curOrder.tot; return; }
+    curOrder.tot = v; toast(`Total del pedido: ${money(v)}`);
+  });
   $("#ord-detail").addEventListener("click", async (e) => {
     if (e.target.closest("[data-oclose]")) return $("#ord-dialog").close();
     const o = curOrder; if (!o) return;
@@ -931,8 +937,10 @@
         const ex = o.it.find((x) => x[0] === pr.id && x[2] === opt);
         if (ex) ex[3] += 1; else o.it.push([pr.id, pr.name, opt, 1, price]);
       }
-      if (!o.it.length) o.it = [["", "(sin productos)", "", 1, o.tot]];
+      const vacio = !o.it.length, antes = o.tot;
+      if (vacio) o.it = [["", "(sin productos)", "", 1, o.tot]];
       o.sub = o.it.reduce((s, x) => s + x[3] * x[4], 0);
+      if (!vacio) { o.tot = Math.max(0, o.sub - (Number(o.disc) || 0) + (Number(o.sp) || 0)); if (o.tot !== antes) toast(`Total recalculado: ${money(o.tot)} (antes ${money(antes)}). Puedes ajustarlo abajo.`); }
       openOrder(o); return;
     }
     if (e.target.id === "od-boxful") {

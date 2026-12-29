@@ -214,3 +214,6 @@ dialog form { padding: 1.2rem 1.4rem; }
 .od-hit { display: flex; gap: 8px; align-items: center; width: 100%; text-align: left; padding: 6px; margin: 3px 0; border: 1px solid var(--line, #ddd); border-radius: 8px; background: transparent; color: inherit; cursor: pointer; font: inherit; }
 .od-hit img { width: 40px; height: 40px; object-fit: cover; border-radius: 6px; }
 .od-sum { display: grid; gap: 4px; margin-top: 8px; font-size: .9rem; }
+
+.od-tot { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem; font-size:.85rem; margin-top:.4rem; }
+.od-tot input { width: 7rem; }
