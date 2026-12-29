@@ -6,7 +6,7 @@
     "announcement": "Hacemos envíos a todo Honduras 🇭🇳",
     "currency": "HNL",
     "locale": "es-HN",
-    "whatsapp": "+50432857535",
+    "whatsapp": "+50498729000",
     "email": "",
     "instagram": "sweetie.and.psycho",
     "shippingCost": 70,
@@ -99,6 +99,15 @@
   "hero": {
     "autoplay": 5,
     "slides": [
+      {
+        "layout": "clean",
+        "image": "assets/slides/aviso-instagram.webp",
+        "ratio": "4 / 5",
+        "title": "",
+        "subtitle": "",
+        "cta": "Hacer mi pedido",
+        "link": "#/colecciones"
+      },
       {
         "layout": "promo",
         "image": "assets/slides/navidad-lila.webp",
