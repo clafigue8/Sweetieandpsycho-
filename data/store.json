@@ -456,14 +456,14 @@
         "anillos",
         "psycho-girls"
       ],
-      "status": "active",
-      "stock": 1,
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
       "featured": false,
       "createdAt": "2026-12-23",
-      "updatedAt": "2026-12-23T02:27:34.552036",
+      "updatedAt": "2026-12-30T16:36:53.176Z",
       "tags": [
         "anillos",
         "set",
