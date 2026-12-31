@@ -5611,8 +5611,8 @@
         "aritos",
         "psycho-girls"
       ],
-      "status": "archived",
-      "stock": 0,
+      "status": "active",
+      "stock": 2,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -5623,7 +5623,9 @@
         "goth"
       ],
       "vendor": "Sweetie.and.psycho",
-      "restock": true
+      "restock": false,
+      "restockQty": "",
+      "trending": false
     },
     {
       "id": "collar-hacha",
@@ -10342,8 +10344,8 @@
         "accesorios",
         "accesorios-de-hombre"
       ],
-      "status": "archived",
-      "stock": 0,
+      "status": "active",
+      "stock": 2,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -10354,7 +10356,9 @@
         "Set de anillos de hombre"
       ],
       "vendor": "Sweetie.and.psycho",
-      "restock": true
+      "restock": false,
+      "restockQty": "",
+      "trending": false
     },
     {
       "id": "lentes-proteccion-azul-23",
@@ -11873,8 +11877,8 @@
       "collections": [
         "carteras"
       ],
-      "status": "archived",
-      "stock": 0,
+      "status": "active",
+      "stock": 1,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -11883,7 +11887,7 @@
       "tags": [
         "cartera"
       ],
-      "restock": true,
+      "restock": false,
       "restockQty": "",
       "trending": false
     },
@@ -12114,8 +12118,8 @@
         "accesorios-match",
         "anillos"
       ],
-      "status": "archived",
-      "stock": 0,
+      "status": "active",
+      "stock": 2,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -12124,7 +12128,9 @@
       "tags": [
         "Match"
       ],
-      "restock": true
+      "restock": false,
+      "restockQty": "",
+      "trending": false
     },
     {
       "id": "collar-de-one-piece-1",
@@ -12142,8 +12148,8 @@
         "collares",
         "anime-comics"
       ],
-      "status": "archived",
-      "stock": 0,
+      "status": "active",
+      "stock": 1,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -12155,7 +12161,9 @@
         "collar",
         "onepiece"
       ],
-      "restock": true
+      "restock": false,
+      "restockQty": "",
+      "trending": false
     },
     {
       "id": "collar-luna-saturno-1",
