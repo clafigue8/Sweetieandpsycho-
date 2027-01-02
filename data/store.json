@@ -178,6 +178,27 @@
         "cruz",
         "septum",
         "piercing"
+      ],
+      "exclude": [
+        "bolso-estrellas-doradas",
+        "bolso-gotico-calavera",
+        "bolso-leopardo-cadenas-estrellas",
+        "bolso-mezclilla-cuadros-estrellas",
+        "bolso-mezclilla-negro-estrellas",
+        "bolso-tote-romwe-cereza-fresa",
+        "bolso-tote-romwe-rayas-negro",
+        "calcetas-cruz-telarana",
+        "calentadores-negros-cruz-telarana",
+        "calentadores-peluche-rosa-neon",
+        "camisa-corbata-anime-gotico",
+        "choker-alas-murcielago-cruz",
+        "cinturones-punk-estrellas",
+        "collar-gotico-dorado-rubies",
+        "gorra-cuero-mano-esqueleto",
+        "gorra-cuero-picos-goticos",
+        "gorra-cuero-picos-hebilla",
+        "medias-altas-calavera-espinas",
+        "medias-terciopelo-goticas"
       ]
     },
     {
@@ -196,7 +217,31 @@
         "girasol",
         "sakura"
       ],
-      "exclude": []
+      "exclude": [
+        "anillos-fresas-hongos-set5",
+        "bolso-hello-kitty-acolchado",
+        "bolso-lazo-blanco",
+        "bolso-mini-bucket-cerezas",
+        "calentadores-fresas-rosa",
+        "calentadores-peluche-blancos",
+        "cinturon-cadena-perlas-flores",
+        "cinturon-hello-kitty-estrellas",
+        "cinturon-holografico-corazon",
+        "collar-flor-sol-circonias",
+        "collar-fresa-perla-rosa",
+        "collar-fresa-perlas-corazones",
+        "guantes-patita-gato",
+        "guantes-sin-dedos-conejo",
+        "llavero-teclado-gatitos",
+        "medias-flores-libelula",
+        "medias-fresas-cerezas-blancas",
+        "medias-gatitos-peces",
+        "peluche-oveja-vestido-azul",
+        "pulsera-charms-strawberry-shortcake",
+        "pulsera-girasol-morado",
+        "top-strawberry-shortcake",
+        "vestido-noche-estrellada"
+      ]
     },
     {
       "id": "accesorios-match",
@@ -233,9 +278,23 @@
         "camisa-rodan-godzilla-talla-xl",
         "chaqueta-hombre-talla-m",
         "chaqueta-shein-talla-m",
+        "cinturon-cadena-perlas-flores",
+        "cinturon-hello-kitty-estrellas",
+        "cinturon-holografico-corazon",
+        "cinturones-punk-estrellas",
+        "gorra-cuero-mano-esqueleto",
+        "gorra-cuero-picos-goticos",
+        "gorra-cuero-picos-hebilla",
+        "gorro-gato-ramen",
+        "guantes-patita-gato",
+        "guantes-sin-dedos-conejo",
         "hoodie-arcane-hombre-talla-l",
         "hoodie-fortnite-hombre-talla-l",
-        "hoodie-hombre-talla-s-m"
+        "hoodie-hombre-talla-s-m",
+        "llavero-teclado-gatitos",
+        "peluche-oveja-vestido-azul",
+        "pulsera-charms-strawberry-shortcake",
+        "pulsera-girasol-morado"
       ]
     },
     {
@@ -246,6 +305,11 @@
       "visible": true,
       "keywords": [
         "hombre"
+      ],
+      "exclude": [
+        "billetera-arana-hombre",
+        "billetera-batman",
+        "camisa-corbata-anime-gotico"
       ]
     },
     {
@@ -256,6 +320,9 @@
       "visible": true,
       "keywords": [
         "anillo"
+      ],
+      "exclude": [
+        "anillos-fresas-hongos-set5"
       ]
     },
     {
@@ -281,6 +348,22 @@
         "cartera",
         "bolso",
         "bolsa"
+      ],
+      "exclude": [
+        "billetera-arana-hombre",
+        "billetera-batman",
+        "bolso-estrellas-doradas",
+        "bolso-gotico-calavera",
+        "bolso-hello-kitty-acolchado",
+        "bolso-hello-kitty-y2k-negro",
+        "bolso-hogwarts-maletin",
+        "bolso-lazo-blanco",
+        "bolso-leopardo-cadenas-estrellas",
+        "bolso-mezclilla-cuadros-estrellas",
+        "bolso-mezclilla-negro-estrellas",
+        "bolso-mini-bucket-cerezas",
+        "bolso-tote-romwe-cereza-fresa",
+        "bolso-tote-romwe-rayas-negro"
       ]
     },
     {
@@ -294,6 +377,13 @@
         "choker",
         "cadena",
         "dije"
+      ],
+      "exclude": [
+        "choker-alas-murcielago-cruz",
+        "collar-flor-sol-circonias",
+        "collar-fresa-perla-rosa",
+        "collar-fresa-perlas-corazones",
+        "collar-gotico-dorado-rubies"
       ]
     },
     {
@@ -328,6 +418,19 @@
         "medias",
         "calcetas",
         "calcetines"
+      ],
+      "exclude": [
+        "calcetas-cruz-telarana",
+        "calentadores-fresas-rosa",
+        "calentadores-gatos-estrellas",
+        "calentadores-negros-cruz-telarana",
+        "calentadores-peluche-blancos",
+        "calentadores-peluche-rosa-neon",
+        "medias-altas-calavera-espinas",
+        "medias-flores-libelula",
+        "medias-fresas-cerezas-blancas",
+        "medias-gatitos-peces",
+        "medias-terciopelo-goticas"
       ]
     },
     {
@@ -360,7 +463,10 @@
         "sudadera"
       ],
       "exclude": [
-        "chaqueta-shein-talla-m"
+        "camisa-corbata-anime-gotico",
+        "chaqueta-shein-talla-m",
+        "top-strawberry-shortcake",
+        "vestido-noche-estrellada"
       ]
     },
     {
@@ -413,7 +519,21 @@
         "baby yoda",
         "venom"
       ],
-      "exclude": []
+      "exclude": [
+        "billetera-arana-hombre",
+        "billetera-batman",
+        "bolso-hello-kitty-acolchado",
+        "bolso-hello-kitty-y2k-negro",
+        "bolso-hogwarts-maletin",
+        "calentadores-gatos-estrellas",
+        "calentadores-negros-cruz-telarana",
+        "camisa-corbata-anime-gotico",
+        "cinturon-hello-kitty-estrellas",
+        "gorro-gato-ramen",
+        "pulsera-charms-strawberry-shortcake",
+        "pulsera-girasol-morado",
+        "top-strawberry-shortcake"
+      ]
     }
   ],
   "products": [
@@ -634,8 +754,6 @@
         "assets/products/guantes-patita-gato-4.webp"
       ],
       "collections": [
-        "accesorios",
-        "sweet-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -670,8 +788,6 @@
         "assets/products/cinturon-holografico-corazon-2.webp"
       ],
       "collections": [
-        "accesorios",
-        "sweet-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -697,8 +813,6 @@
         "assets/products/cinturon-cadena-perlas-flores-2.webp"
       ],
       "collections": [
-        "accesorios",
-        "sweet-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -723,8 +837,6 @@
         "assets/products/choker-alas-murcielago-cruz-1.webp"
       ],
       "collections": [
-        "collares",
-        "psycho-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -751,10 +863,6 @@
         "assets/products/camisa-corbata-anime-gotico-3.webp"
       ],
       "collections": [
-        "ropa",
-        "anime-comics",
-        "accesorios-de-hombre",
-        "psycho-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -785,8 +893,6 @@
         "assets/products/bolso-lazo-blanco-2.webp"
       ],
       "collections": [
-        "carteras",
-        "sweet-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -811,9 +917,6 @@
         "assets/products/pulsera-girasol-morado-1.webp"
       ],
       "collections": [
-        "accesorios",
-        "sweet-girls",
-        "anime-comics",
         "por-encargo"
       ],
       "status": "active",
@@ -838,8 +941,6 @@
         "assets/products/collar-fresa-perlas-corazones-1.webp"
       ],
       "collections": [
-        "collares",
-        "sweet-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -867,8 +968,6 @@
         "assets/products/llavero-teclado-gatitos-4.webp"
       ],
       "collections": [
-        "accesorios",
-        "sweet-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -893,8 +992,6 @@
         "assets/products/bolso-tote-romwe-cereza-fresa-1.webp"
       ],
       "collections": [
-        "carteras",
-        "psycho-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -920,8 +1017,6 @@
         "assets/products/bolso-tote-romwe-rayas-negro-2.webp"
       ],
       "collections": [
-        "carteras",
-        "psycho-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -948,8 +1043,6 @@
         "assets/products/calentadores-peluche-rosa-neon-3.webp"
       ],
       "collections": [
-        "medias",
-        "psycho-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -977,9 +1070,6 @@
         "assets/products/billetera-arana-hombre-4.webp"
       ],
       "collections": [
-        "carteras",
-        "accesorios-de-hombre",
-        "anime-comics",
         "por-encargo"
       ],
       "status": "active",
@@ -1014,8 +1104,6 @@
         "assets/products/medias-fresas-cerezas-blancas-2.webp"
       ],
       "collections": [
-        "medias",
-        "sweet-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -1041,8 +1129,6 @@
         "assets/products/medias-gatitos-peces-2.webp"
       ],
       "collections": [
-        "medias",
-        "sweet-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -1068,8 +1154,6 @@
         "assets/products/medias-flores-libelula-2.webp"
       ],
       "collections": [
-        "medias",
-        "sweet-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -1095,8 +1179,6 @@
         "assets/products/anillos-fresas-hongos-set5-2.webp"
       ],
       "collections": [
-        "anillos",
-        "sweet-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -1121,9 +1203,6 @@
         "assets/products/pulsera-charms-strawberry-shortcake-1.webp"
       ],
       "collections": [
-        "accesorios",
-        "sweet-girls",
-        "anime-comics",
         "por-encargo"
       ],
       "status": "active",
@@ -1148,8 +1227,6 @@
         "assets/products/collar-fresa-perla-rosa-1.webp"
       ],
       "collections": [
-        "collares",
-        "sweet-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -1175,8 +1252,6 @@
         "assets/products/collar-gotico-dorado-rubies-2.webp"
       ],
       "collections": [
-        "collares",
-        "psycho-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -1202,8 +1277,6 @@
         "assets/products/calcetas-cruz-telarana-2.webp"
       ],
       "collections": [
-        "medias",
-        "psycho-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -1229,8 +1302,6 @@
         "assets/products/calentadores-gatos-estrellas-2.webp"
       ],
       "collections": [
-        "medias",
-        "anime-comics",
         "por-encargo"
       ],
       "status": "active",
@@ -1256,8 +1327,6 @@
         "assets/products/medias-altas-calavera-espinas-2.webp"
       ],
       "collections": [
-        "medias",
-        "psycho-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -1283,8 +1352,6 @@
         "assets/products/calentadores-peluche-blancos-2.webp"
       ],
       "collections": [
-        "medias",
-        "sweet-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -1310,8 +1377,6 @@
         "assets/products/medias-terciopelo-goticas-2.webp"
       ],
       "collections": [
-        "medias",
-        "psycho-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -1337,9 +1402,6 @@
         "assets/products/cinturon-hello-kitty-estrellas-2.webp"
       ],
       "collections": [
-        "accesorios",
-        "anime-comics",
-        "sweet-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -1368,9 +1430,6 @@
         "assets/products/billetera-batman-5.webp"
       ],
       "collections": [
-        "carteras",
-        "anime-comics",
-        "accesorios-de-hombre",
         "por-encargo"
       ],
       "status": "active",
@@ -1407,8 +1466,6 @@
         "assets/products/bolso-estrellas-doradas-2.webp"
       ],
       "collections": [
-        "carteras",
-        "psycho-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -1434,8 +1491,6 @@
         "assets/products/vestido-noche-estrellada-2.webp"
       ],
       "collections": [
-        "ropa",
-        "sweet-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -1466,9 +1521,6 @@
         "assets/products/top-strawberry-shortcake-2.webp"
       ],
       "collections": [
-        "ropa",
-        "anime-comics",
-        "sweet-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -1498,8 +1550,6 @@
         "assets/products/calentadores-fresas-rosa-1.webp"
       ],
       "collections": [
-        "medias",
-        "sweet-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -1524,8 +1574,6 @@
         "assets/products/gorra-cuero-mano-esqueleto-1.webp"
       ],
       "collections": [
-        "psycho-girls",
-        "accesorios",
         "por-encargo"
       ],
       "status": "active",
@@ -1550,8 +1598,6 @@
         "assets/products/gorra-cuero-picos-hebilla-1.webp"
       ],
       "collections": [
-        "psycho-girls",
-        "accesorios",
         "por-encargo"
       ],
       "status": "active",
@@ -1576,8 +1622,6 @@
         "assets/products/gorra-cuero-picos-goticos-1.webp"
       ],
       "collections": [
-        "psycho-girls",
-        "accesorios",
         "por-encargo"
       ],
       "status": "active",
@@ -1603,8 +1647,6 @@
         "assets/products/cinturones-punk-estrellas-2.webp"
       ],
       "collections": [
-        "accesorios",
-        "psycho-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -1633,8 +1675,6 @@
         "assets/products/bolso-mezclilla-cuadros-estrellas-2.webp"
       ],
       "collections": [
-        "carteras",
-        "psycho-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -1662,8 +1702,6 @@
         "assets/products/bolso-mezclilla-negro-estrellas-2.webp"
       ],
       "collections": [
-        "carteras",
-        "psycho-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -1691,8 +1729,6 @@
         "assets/products/bolso-hello-kitty-y2k-negro-2.webp"
       ],
       "collections": [
-        "carteras",
-        "anime-comics",
         "por-encargo"
       ],
       "status": "active",
@@ -1720,8 +1756,6 @@
         "assets/products/bolso-mini-bucket-cerezas-2.webp"
       ],
       "collections": [
-        "carteras",
-        "sweet-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -1750,8 +1784,6 @@
         "assets/products/bolso-gotico-calavera-3.webp"
       ],
       "collections": [
-        "carteras",
-        "psycho-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -1779,8 +1811,6 @@
         "assets/products/bolso-hogwarts-maletin-2.webp"
       ],
       "collections": [
-        "carteras",
-        "anime-comics",
         "por-encargo"
       ],
       "status": "active",
@@ -1808,9 +1838,6 @@
         "assets/products/bolso-hello-kitty-acolchado-2.webp"
       ],
       "collections": [
-        "carteras",
-        "anime-comics",
-        "sweet-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -13282,8 +13309,6 @@
         "assets/products/collar-flor-sol-circonias-4.webp"
       ],
       "collections": [
-        "collares",
-        "sweet-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -13323,9 +13348,6 @@
         "assets/products/calentadores-negros-cruz-telarana-2.webp"
       ],
       "collections": [
-        "medias",
-        "psycho-girls",
-        "anime-comics",
         "por-encargo"
       ],
       "status": "active",
@@ -13350,8 +13372,6 @@
         "assets/products/gorro-gato-ramen-1.webp"
       ],
       "collections": [
-        "accesorios",
-        "anime-comics",
         "por-encargo"
       ],
       "status": "active",
@@ -13393,8 +13413,6 @@
         "assets/products/guantes-sin-dedos-conejo-3.webp"
       ],
       "collections": [
-        "accesorios",
-        "sweet-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -13430,8 +13448,6 @@
         "assets/products/bolso-leopardo-cadenas-estrellas-1.webp"
       ],
       "collections": [
-        "carteras",
-        "psycho-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -13457,8 +13473,6 @@
         "assets/products/peluche-oveja-vestido-azul-2.webp"
       ],
       "collections": [
-        "accesorios",
-        "sweet-girls",
         "por-encargo"
       ],
       "status": "active",
@@ -13760,8 +13774,7 @@
       ],
       "collections": [
         "medias",
-        "sweet-girls",
-        "por-encargo"
+        "sweet-girls"
       ],
       "status": "active",
       "stock": 1,
