@@ -406,7 +406,8 @@
       "keywords": [
         "lentes",
         "gafas"
-      ]
+      ],
+      "exclude": []
     },
     {
       "id": "medias",
@@ -2215,8 +2216,8 @@
       "collections": [
         "ropa"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -2229,7 +2230,8 @@
       "restock": false,
       "restockQty": "",
       "restockNote": "",
-      "trending": false
+      "trending": false,
+      "updatedAt": "2027-01-02T07:22:15.282Z"
     },
     {
       "id": "ganchitos-kuromi",
@@ -4446,8 +4448,8 @@
       "collections": [
         "ropa"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -4456,7 +4458,8 @@
       "tags": [
         "Ropa"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:22:24.038Z"
     },
     {
       "id": "sueter-sanrio-talla-s",
@@ -5032,7 +5035,7 @@
         "aritos",
         "anime-comics"
       ],
-      "status": "active",
+      "status": "archived",
       "stock": 0,
       "optionName": "",
       "options": [],
@@ -5044,7 +5047,7 @@
         "Aritos"
       ],
       "vendor": "Sweetie.and.psycho",
-      "updatedAt": "2027-01-02T07:13:27.781Z",
+      "updatedAt": "2027-01-02T07:21:04.482Z",
       "restock": true
     },
     {
@@ -5959,8 +5962,8 @@
       "collections": [
         "lentes"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -5969,7 +5972,8 @@
       "tags": [
         "Lentes de sol"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:22:41.920Z"
     },
     {
       "id": "lentes-proteccion-azul-6",
@@ -6036,7 +6040,7 @@
       "collections": [
         "lentes"
       ],
-      "status": "active",
+      "status": "archived",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -6047,7 +6051,8 @@
         "Fotocromáticos",
         "lentes"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:22:50.384Z"
     },
     {
       "id": "set-de-anillos-1",
@@ -6930,8 +6935,8 @@
       "collections": [
         "lentes"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -6941,7 +6946,8 @@
         "Fotocromáticos",
         "lentes"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:22:52.469Z"
     },
     {
       "id": "lentes-proteccion-azul-16",
@@ -8614,8 +8620,8 @@
       "collections": [
         "lentes"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -8624,7 +8630,8 @@
       "tags": [
         "Lentes de sol"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:23:00.136Z"
     },
     {
       "id": "aritos-de-arte",
@@ -8937,8 +8944,8 @@
       "collections": [
         "lentes"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -8947,7 +8954,8 @@
       "tags": [
         "lentes"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:23:15.389Z"
     },
     {
       "id": "collares-match-4",
@@ -10003,8 +10011,8 @@
       "collections": [
         "lentes"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -10013,7 +10021,8 @@
       "tags": [
         "Lentes de sol"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:23:23.635Z"
     },
     {
       "id": "collar-hk",
@@ -10673,8 +10682,8 @@
       "collections": [
         "lentes"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -10684,7 +10693,8 @@
         "lentes"
       ],
       "vendor": "Sweetie.and.psycho",
-      "productType": "Lentes de protección"
+      "productType": "Lentes de protección",
+      "updatedAt": "2027-01-02T07:23:31.341Z"
     },
     {
       "id": "llavero-t-rex",
@@ -10724,8 +10734,8 @@
       "collections": [
         "lentes"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -10734,7 +10744,8 @@
       "tags": [
         "Lentes de sol"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:23:33.156Z"
     },
     {
       "id": "lentes-proteccion-azul-4",
@@ -11155,7 +11166,7 @@
         "lentes"
       ],
       "status": "active",
-      "stock": "",
+      "stock": 1,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -11164,7 +11175,8 @@
       "tags": [
         "Lentes de sol"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:23:41.592Z"
     },
     {
       "id": "llaveros-match-1",
@@ -11411,8 +11423,8 @@
       "collections": [
         "lentes"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -11422,7 +11434,8 @@
         "Lentes de sol",
         "sunny"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:23:44.084Z"
     },
     {
       "id": "set-de-12-aritos-de-clip",
@@ -12882,8 +12895,8 @@
       "collections": [
         "lentes"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -12893,7 +12906,8 @@
       "restock": false,
       "restockQty": "",
       "restockNote": "",
-      "trending": false
+      "trending": false,
+      "updatedAt": "2027-01-02T07:23:48.828Z"
     },
     {
       "id": "camisa-avatar-talla-s",
