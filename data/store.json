@@ -63,7 +63,7 @@
     "orderKey": "6a899ae4-f8f1-43cf-9025-269f6c51939c",
     "orderButton": "Agendar pedido",
     "promo": {
-      "enabled": true,
+      "enabled": false,
       "percent": 20,
       "label": "Primera compra en línea",
       "firstOrderOnly": true
@@ -106,7 +106,8 @@
         "cta": "Ver catálogo",
         "link": "#/colecciones",
         "layout": "clean",
-        "ratio": "4 / 5"
+        "ratio": "4 / 5",
+        "note": "Pedidos por WhatsApp: +504 9872-9000"
       },
       {
         "layout": "clean",

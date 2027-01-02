@@ -604,3 +604,6 @@ a.btn.block { text-align: center; }
 .share-btn { background: color-mix(in srgb, var(--primary) 10%, var(--surface)); color: var(--primary); border: 1px solid color-mix(in srgb, var(--primary) 35%, transparent); border-radius: 999px; padding: .35rem .9rem; font: inherit; font-size: .85rem; font-weight: 700; cursor: pointer; margin-top: 1.2rem; }
 .detail .share-btn { margin: 0 0 .6rem; }
 @media print { .share-btn { display: none !important; } }
+
+.clean-note { font-family: "Baloo 2", var(--font); font-weight: 600; font-size: .78rem; color: #5b2a9a; margin-top: .15rem; text-shadow: 0 0 3px #fff, 0 0 8px #fff; }
+.slide.clean.dark .clean-note { color: #fff; text-shadow: 0 1px 6px rgba(0,0,0,.5); }

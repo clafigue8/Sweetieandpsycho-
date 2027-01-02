@@ -280,6 +280,7 @@
         <div class="clean-band">
           ${s.title ? `<div class="clean-title">${esc(s.title)}</div>` : ""}
           ${s.subtitle ? `<div class="clean-sub">${esc(s.subtitle)}</div>` : ""}
+          ${s.note ? `<div class="clean-note">${esc(s.note)}</div>` : ""}
           ${s.cta ? `<span class="btn promo-btn">${esc(s.cta)}</span>` : ""}
         </div>
       </a>`;
