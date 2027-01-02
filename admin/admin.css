@@ -217,3 +217,8 @@ dialog form { padding: 1.2rem 1.4rem; }
 
 .od-tot { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem; font-size:.85rem; margin-top:.4rem; }
 .od-tot input { width: 7rem; }
+
+.pick-list .pick-acts { grid-column: 2 / -1; display: flex; flex-wrap: wrap; gap: .35rem; }
+.pick-list .pick-acts .btn { font-size: .78rem; padding: .3rem .55rem; }
+#c-products.pick-list { max-height: 55vh; }
+.pick-chips { display: flex; flex-wrap: wrap; gap: .35rem; margin-bottom: .45rem; }

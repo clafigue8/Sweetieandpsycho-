@@ -1197,15 +1197,54 @@
   function drawColProducts() {
     const q = norm($("#c-psearch").value.trim()), mode = $("#c-pfilter").value;
     const list = data.products.filter((p) => (!q || norm(p.name).includes(q)) &&
-      (mode === "all" || (mode === "in") === colPick.has(p.id)));
+      (mode === "all" ? true : mode === "out" ? !colPick.has(p.id) : colPick.has(p.id) &&
+        (mode === "in" || (mode === "archived" ? p.status === "archived" : isOut(p) && p.status !== "archived"))));
+    const mine = data.products.filter((p) => colPick.has(p.id));
+    $("#c-chips").innerHTML = [["in", "Todos", mine.length],
+      ["soldout", "Agotados", mine.filter((p) => isOut(p) && p.status !== "archived").length],
+      ["archived", "Archivados", mine.filter((p) => p.status === "archived").length]]
+      .map(([v, l, n]) => `<button type="button" class="btn sm ${mode === v ? "" : "ghost"}" data-cview="${v}">${l} (${n})</button>`).join("");
     $("#c-count").textContent = `(${colPick.size})`;
     $("#c-products").innerHTML = list.slice(0, 200).map((p) => `<label>
       <input type="checkbox" value="${esc(p.id)}" ${colPick.has(p.id) ? "checked" : ""}>
       ${p.images[0] ? `<img src="${esc(imgSrc(p.images[0]))}" alt="" loading="lazy">` : `<span class="ph"></span>`}
-      <span>${esc(p.name)}</span><small>${p.status === "active" ? "" : STATUS[p.status] || ""}</small></label>`).join("")
+      <span>${esc(p.name)}</span><small>${[p.status === "active" ? "" : STATUS[p.status] || "", isOut(p) ? "Agotado" : "", p.restock ? "🛒" : ""].filter(Boolean).join(" · ")}</small>
+      <span class="pick-acts">
+        <button type="button" class="btn ghost sm" data-cact="restock" data-id="${esc(p.id)}">${p.restock ? "Quitar de compras" : "🛒 A compras"}</button>
+        <button type="button" class="btn ghost sm" data-cact="${isOut(p) ? "instock" : "soldout"}" data-id="${esc(p.id)}">${isOut(p) ? "Hay inventario" : "Agotado"}</button>
+        <button type="button" class="btn ghost sm" data-cact="${p.status === "archived" ? "restore" : "archive"}" data-id="${esc(p.id)}">${p.status === "archived" ? "Restaurar" : "Archivar"}</button>
+      </span></label>`).join("")
       || `<p class="empty" style="padding:1rem">Sin resultados.</p>`;
   }
+  // Acciones rápidas sobre un producto sin salir de la colección
+  $("#c-products").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-cact]"); if (!b) return;
+    e.preventDefault();
+    const p = data.products.find((x) => x.id === b.dataset.id); if (!p) return;
+    const act = b.dataset.cact, vars = (p.options || []).length && p.optionStock;
+    if (act === "restock") p.restock = !p.restock;
+    if (act === "archive") p.status = "archived";
+    if (act === "restore") p.status = "active";
+    if (act === "soldout") {
+      p.stock = 0;
+      if (vars) p.optionStock = Object.fromEntries(p.options.map((o) => [o, 0]));
+    }
+    if (act === "instock") {
+      if (vars) return alert("Este producto tiene variantes: escribe el inventario de cada una desde Productos.");
+      const n = prompt(`¿Cuántas piezas de “${p.name}” tienes ahora? (vacío = sin control de inventario)`, "");
+      if (n == null) return;
+      p.stock = n.trim() === "" ? "" : Math.max(0, Math.round(Number(n)) || 0);
+    }
+    p.updatedAt = new Date().toISOString();
+    const box = $("#c-products"), top = box.scrollTop;
+    drawColProducts(); box.scrollTop = top;
+    renderProducts(); renderRestock(); changed();
+  });
   $("#c-psearch").oninput = drawColProducts;
+  $("#c-chips").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-cview]"); if (!b) return;
+    $("#c-pfilter").value = b.dataset.cview; drawColProducts(); $("#c-products").scrollTop = 0;
+  });
   $("#c-pfilter").onchange = drawColProducts;
   $("#c-products").addEventListener("change", (e) => {
     const id = e.target.value; e.target.checked ? colPick.add(id) : colPick.delete(id);
