@@ -608,3 +608,11 @@ a.btn.block { text-align: center; }
 
 .clean-note { font-family: "Baloo 2", var(--font); font-weight: 600; font-size: .78rem; color: #5b2a9a; margin-top: .15rem; text-shadow: 0 0 3px #fff, 0 0 8px #fff; }
 .slide.clean.dark .clean-note { color: #fff; text-shadow: 0 1px 6px rgba(0,0,0,.5); }
+
+/* Celular: 3 productos por fila */
+@media (max-width: 700px) {
+  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem; }
+  .grid .card-body { padding: .4rem .45rem .55rem; }
+  .grid .card-body h3, .grid .card-body * { font-size: .74rem; }
+  .grid .badge { font-size: .6rem; padding: .1rem .35rem; }
+}
