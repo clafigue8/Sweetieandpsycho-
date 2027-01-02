@@ -2537,7 +2537,7 @@
       "collections": [
         "pines-metalicos"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -2548,7 +2548,8 @@
         "gatito",
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:29:50.997Z"
     },
     {
       "id": "set-de-5-pines-sanrio",
@@ -3658,7 +3659,7 @@
       "collections": [
         "pines-metalicos"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -3668,7 +3669,8 @@
       "tags": [
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:29:58.435Z"
     },
     {
       "id": "pin-metalico-8",
@@ -3710,7 +3712,7 @@
         "accesorios",
         "pines-metalicos"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -3721,7 +3723,8 @@
         "dark",
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:29:56.189Z"
     },
     {
       "id": "pin-metalico-9",
@@ -3736,7 +3739,7 @@
       "collections": [
         "pines-metalicos"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -3746,7 +3749,8 @@
       "tags": [
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:30:02.746Z"
     },
     {
       "id": "pin-metalico-38",
@@ -3821,7 +3825,7 @@
       "collections": [
         "pines-metalicos"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -3831,7 +3835,8 @@
       "tags": [
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:29:45.305Z"
     },
     {
       "id": "set-pines-stitch",
@@ -3898,7 +3903,7 @@
       "collections": [
         "pines-metalicos"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -3908,7 +3913,8 @@
       "tags": [
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:29:43.663Z"
     },
     {
       "id": "set-de-3-pines-2",
@@ -4399,7 +4405,7 @@
         "anime-comics"
       ],
       "status": "active",
-      "stock": 0,
+      "stock": 1,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -4409,7 +4415,7 @@
         "pines metálicos"
       ],
       "vendor": "Sweetie.and.psycho",
-      "updatedAt": "2027-01-02T07:25:16.404Z",
+      "updatedAt": "2027-01-02T07:29:02.764Z",
       "restock": true
     },
     {
