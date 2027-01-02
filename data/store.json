@@ -13729,7 +13729,8 @@
       "price": 340,
       "comparePrice": 0,
       "images": [
-        "assets/products/calentadores-peluche-blancos-largos-1.webp"
+        "assets/products/calentadores-peluche-blancos-largos-1.webp",
+        "assets/products/calentadores-peluche-blancos-largos-2.webp"
       ],
       "collections": [
         "medias",
@@ -13746,7 +13747,7 @@
         "blancos"
       ],
       "vendor": "Sweetie.and.psycho",
-      "updatedAt": "2027-01-02T06:53:24.628058"
+      "updatedAt": "2027-01-02T06:55:50.273458"
     },
     {
       "id": "set-pulseras-punk-calaveras",
@@ -13775,6 +13776,86 @@
       ],
       "vendor": "Sweetie.and.psycho",
       "updatedAt": "2027-01-02T06:53:24.628058"
+    },
+    {
+      "id": "faja-estrella-animal-print",
+      "name": "Faja de estrella animal print",
+      "description": "Faja animal print gris con hebilla de estrella con brillantes y ojales en forma de estrella. Estilo Y2K. ⭐",
+      "price": 220,
+      "comparePrice": 0,
+      "images": [
+        "assets/products/faja-estrella-animal-print-1.webp"
+      ],
+      "collections": [
+        "accesorios",
+        "psycho-girls"
+      ],
+      "status": "active",
+      "stock": 1,
+      "featured": false,
+      "createdAt": "2027-01-02T06:55:50.273458",
+      "tags": [
+        "faja",
+        "cinturón",
+        "estrella",
+        "y2k"
+      ],
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T06:55:50.273458"
+    },
+    {
+      "id": "faja-estrella-negra",
+      "name": "Faja de estrella negra",
+      "description": "Faja negra con hebilla de estrella con brillantes y ojales en forma de estrella. Combina con todo. 🖤",
+      "price": 220,
+      "comparePrice": 0,
+      "images": [
+        "assets/products/faja-estrella-negra-1.webp"
+      ],
+      "collections": [
+        "accesorios",
+        "psycho-girls"
+      ],
+      "status": "active",
+      "stock": 1,
+      "featured": false,
+      "createdAt": "2027-01-02T06:55:50.273458",
+      "tags": [
+        "faja",
+        "cinturón",
+        "estrella",
+        "negra"
+      ],
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T06:55:50.273458"
+    },
+    {
+      "id": "collares-match-luna-y-planeta",
+      "name": "Collares match luna y planeta",
+      "description": "Par de collares dorados con luna, brillantes y un planeta azul galaxia. Uno para ti y otro para esa persona especial. 🌙🪐",
+      "price": 290,
+      "comparePrice": 0,
+      "images": [
+        "assets/products/collares-match-luna-y-planeta-1.webp",
+        "assets/products/collares-match-luna-y-planeta-2.webp"
+      ],
+      "collections": [
+        "collares",
+        "accesorios-match"
+      ],
+      "status": "active",
+      "stock": 1,
+      "featured": false,
+      "createdAt": "2027-01-02T06:55:50.273458",
+      "tags": [
+        "collar",
+        "match",
+        "luna",
+        "planeta",
+        "galaxia"
+      ],
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T06:55:50.273458"
     }
   ],
   "home": {
