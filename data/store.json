@@ -5260,8 +5260,8 @@
       "collections": [
         "accesorios"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -5270,7 +5270,8 @@
       "tags": [
         "chain Pant"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:43:09.670Z"
     },
     {
       "id": "monedero-my-melody",
@@ -6052,8 +6053,8 @@
         "accesorios",
         "accesorios-match"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -6063,7 +6064,8 @@
         "collares",
         "Match"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:43:32.874Z"
     },
     {
       "id": "collares-capibara",
@@ -9727,8 +9729,8 @@
         "accesorios",
         "accesorios-match"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -9737,7 +9739,9 @@
       "tags": [
         "Match"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:44:10.105Z",
+      "restock": true
     },
     {
       "id": "reloj-de-las-reliquias",
@@ -11554,8 +11558,8 @@
       "collections": [
         "accesorios"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -11565,7 +11569,8 @@
         "pulseras",
         "universo"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:44:19.857Z"
     },
     {
       "id": "anillo-talla-variable",
