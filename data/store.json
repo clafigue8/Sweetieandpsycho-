@@ -13642,6 +13642,139 @@
       "vendor": "Sweetie.and.psycho",
       "updatedAt": "2027-01-02T04:30:32.597315",
       "options": []
+    },
+    {
+      "id": "sombrilla-gato-noche-estrellada",
+      "name": "Sombrilla gato noche estrellada",
+      "description": "Sombrilla plegable con un gato negro bajo un cielo de noche estrellada. Compacta para llevar en la mochila o el bolso. 🐈‍⬛✨",
+      "price": 360,
+      "comparePrice": 0,
+      "images": [
+        "assets/products/sombrilla-gato-noche-estrellada-1.webp",
+        "assets/products/sombrilla-gato-noche-estrellada-2.webp"
+      ],
+      "collections": [
+        "accesorios",
+        "sweet-girls"
+      ],
+      "status": "active",
+      "stock": 1,
+      "featured": false,
+      "createdAt": "2027-01-02T06:53:24.628058",
+      "tags": [
+        "sombrilla",
+        "paraguas",
+        "gato"
+      ],
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T06:53:24.628058"
+    },
+    {
+      "id": "boina-punk-cuadros-cadenas",
+      "name": "Boina punk con cuadros y cadenas",
+      "description": "Boina negra con parche a cuadros rojos, cadenas, aros y gancho. Estilo punk y gótico. 🖤",
+      "price": 290,
+      "comparePrice": 0,
+      "images": [
+        "assets/products/boina-punk-cuadros-cadenas-1.webp",
+        "assets/products/boina-punk-cuadros-cadenas-2.webp"
+      ],
+      "collections": [
+        "accesorios",
+        "psycho-girls"
+      ],
+      "status": "active",
+      "stock": 1,
+      "featured": false,
+      "createdAt": "2027-01-02T06:53:24.628058",
+      "tags": [
+        "boina",
+        "gorra",
+        "punk",
+        "gótico"
+      ],
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T06:53:24.628058"
+    },
+    {
+      "id": "reloj-perlas-rosa",
+      "name": "Reloj de perlas rosa",
+      "description": "Reloj de cuarzo con esfera rosa, piedras brillantes y pulsera de perlas rosadas. Se ajusta con la cadena. 🎀",
+      "price": 240,
+      "comparePrice": 0,
+      "images": [
+        "assets/products/reloj-perlas-rosa-1.webp",
+        "assets/products/reloj-perlas-rosa-2.webp"
+      ],
+      "collections": [
+        "accesorios",
+        "sweet-girls"
+      ],
+      "status": "active",
+      "stock": 1,
+      "featured": false,
+      "createdAt": "2027-01-02T06:53:24.628058",
+      "tags": [
+        "reloj",
+        "perlas",
+        "rosa"
+      ],
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T06:53:24.628058"
+    },
+    {
+      "id": "calentadores-peluche-blancos-largos",
+      "name": "Calentadores blancos de peluche largo",
+      "description": "Calentadores blancos de peluche de pelo largo, suaves y abrigados. Se ponen sobre las botas o zapatos. 🤍",
+      "price": 340,
+      "comparePrice": 0,
+      "images": [
+        "assets/products/calentadores-peluche-blancos-largos-1.webp"
+      ],
+      "collections": [
+        "medias",
+        "sweet-girls",
+        "por-encargo"
+      ],
+      "status": "active",
+      "stock": 1,
+      "featured": false,
+      "createdAt": "2027-01-02T06:53:24.628058",
+      "tags": [
+        "calentadores",
+        "peluche",
+        "blancos"
+      ],
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T06:53:24.628058"
+    },
+    {
+      "id": "set-pulseras-punk-calaveras",
+      "name": "Set de pulseras punk con calaveras y estrellas",
+      "description": "Set punk de muñequeras negras con calaveras, picos y estrellas, pulsera de cuadros metálicos y cadenas. 💀⭐",
+      "price": 280,
+      "comparePrice": 0,
+      "images": [
+        "assets/products/set-pulseras-punk-calaveras-1.webp",
+        "assets/products/set-pulseras-punk-calaveras-2.webp"
+      ],
+      "collections": [
+        "accesorios",
+        "psycho-girls",
+        "accesorios-de-hombre"
+      ],
+      "status": "active",
+      "stock": 1,
+      "featured": false,
+      "createdAt": "2027-01-02T06:53:24.628058",
+      "tags": [
+        "pulseras",
+        "punk",
+        "calavera",
+        "estrellas"
+      ],
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T06:53:24.628058"
     }
   ],
   "home": {
