@@ -1208,10 +1208,10 @@
     $("#c-products").innerHTML = list.slice(0, 200).map((p) => `<label>
       <input type="checkbox" value="${esc(p.id)}" ${colPick.has(p.id) ? "checked" : ""}>
       ${p.images[0] ? `<img src="${esc(imgSrc(p.images[0]))}" alt="" loading="lazy">` : `<span class="ph"></span>`}
-      <span>${esc(p.name)}</span><small>${[p.status === "active" ? "" : STATUS[p.status] || "", isOut(p) ? "Agotado" : "", p.restock ? "🛒" : ""].filter(Boolean).join(" · ")}</small>
+      <span class="pick-name">${esc(p.name)}<small>${[p.status === "active" ? "" : STATUS[p.status] || "", isOut(p) ? "Agotado" : "", p.restock ? "🛒" : ""].filter(Boolean).join(" · ")}</small></span>
       <span class="pick-acts">
-        <button type="button" class="btn ghost sm" data-cact="restock" data-id="${esc(p.id)}">${p.restock ? "Quitar de compras" : "🛒 A compras"}</button>
-        <button type="button" class="btn ghost sm" data-cact="${isOut(p) ? "instock" : "soldout"}" data-id="${esc(p.id)}">${isOut(p) ? "Hay inventario" : "Agotado"}</button>
+        <button type="button" class="btn ghost sm" data-cact="restock" data-id="${esc(p.id)}">${p.restock ? "✓ Compras" : "🛒 Compras"}</button>
+        <button type="button" class="btn ghost sm" data-cact="${isOut(p) ? "instock" : "soldout"}" data-id="${esc(p.id)}">${isOut(p) ? "Hay stock" : "Agotado"}</button>
         <button type="button" class="btn ghost sm" data-cact="${p.status === "archived" ? "restore" : "archive"}" data-id="${esc(p.id)}">${p.status === "archived" ? "Restaurar" : "Archivar"}</button>
       </span></label>`).join("")
       || `<p class="empty" style="padding:1rem">Sin resultados.</p>`;
