@@ -336,6 +336,12 @@
     }
     if (!list.length || sec.visible === false) return "";
     const title = sec.title || DATA.collections.find((c) => c.id === sec.collection)?.name || "";
+    // Lo nuevo va hacia abajo: 3 filas y el botón "Ver todo" al final
+    if (sec.type === "new") return `<section class="home-section reveal">
+      <div class="row-head"><h2>${esc(title)}</h2></div>
+      <div class="grid new-grid">${list.slice(0, 12).map(card).join("")}</div>
+      <a class="btn block" style="margin-top:1rem" href="${link}">Ver todo →</a>
+    </section>`;
     return `<section class="home-section reveal">
       <div class="row-head"><h2>${esc(title)}</h2><a href="${link}">Ver todo →</a></div>
       <div class="scroller">${list.slice(0, 12).map(card).join("")}<a class="see-all" href="${link}">Ver todo<span>→</span></a></div>

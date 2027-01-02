@@ -616,3 +616,4 @@ a.btn.block { text-align: center; }
   .grid .card-body h3, .grid .card-body * { font-size: .74rem; }
   .grid .badge { font-size: .6rem; padding: .1rem .35rem; }
 }
+@media (max-width: 700px) { .new-grid > :nth-child(n+10) { display: none; } }
