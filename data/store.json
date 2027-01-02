@@ -3076,8 +3076,8 @@
         "medias",
         "psycho-girls"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -3086,7 +3086,9 @@
       "tags": [
         "Medias"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2026-12-31T03:01:57.371Z",
+      "restock": true
     },
     {
       "id": "pin-de-alicia",
@@ -3434,8 +3436,8 @@
         "medias",
         "psycho-girls"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -3444,7 +3446,9 @@
       "tags": [
         "Medias"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2026-12-31T03:02:06.844Z",
+      "restock": true
     },
     {
       "id": "collar-de-arana",
@@ -7637,8 +7641,8 @@
         "accesorios-match",
         "accesorios"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -7649,10 +7653,11 @@
         "Match"
       ],
       "vendor": "Sweetie.and.psycho",
-      "restock": false,
+      "restock": true,
       "restockQty": "",
       "restockNote": "",
-      "trending": false
+      "trending": false,
+      "updatedAt": "2027-01-02T05:32:23.761Z"
     },
     {
       "id": "collares-match-hello-kitty",
@@ -7699,8 +7704,8 @@
         "accesorios",
         "accesorios-match"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -7710,7 +7715,9 @@
         "Anillos Match",
         "Match"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:32:25.441Z",
+      "restock": true
     },
     {
       "id": "lentes-de-proteccion-azul-2",
@@ -7752,8 +7759,8 @@
         "accesorios-de-plata-925",
         "sweet-girls"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -7765,7 +7772,9 @@
         "Antiestrés",
         "Girasol"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:32:31.096Z",
+      "restock": true
     },
     {
       "id": "set-de-piercings-fake",
@@ -8009,8 +8018,8 @@
         "accesorios-de-hombre",
         "accesorios-match"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -8022,7 +8031,9 @@
         "Match",
         "pulseras"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:32:37.993Z",
+      "restock": true
     },
     {
       "id": "collar-esfera-de-dragon-5",
@@ -8342,8 +8353,8 @@
         "accesorios",
         "accesorios-de-hombre"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -8353,7 +8364,8 @@
         "Accesorios de hombre",
         "Set de anillos de hombre"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:32:46.186Z"
     },
     {
       "id": "anillo-de-promesa-3",
@@ -9192,8 +9204,8 @@
         "medias",
         "psycho-girls"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -9202,7 +9214,8 @@
       "tags": [
         "Medias"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2026-12-31T03:02:17.087Z"
     },
     {
       "id": "set-de-aritos-5",
@@ -11887,8 +11900,8 @@
         "anillos",
         "anime-comics"
       ],
-      "status": "archived",
-      "stock": 0,
+      "status": "active",
+      "stock": 1,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -11899,7 +11912,8 @@
         "animacion",
         "Match"
       ],
-      "restock": true
+      "restock": false,
+      "updatedAt": "2027-01-02T05:33:16.332Z"
     },
     {
       "id": "collar-luna-y-sol",
@@ -13015,14 +13029,16 @@
         "anime-comics",
         "sweet-girls"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
       "featured": false,
       "createdAt": "2026-11-29",
-      "tags": []
+      "tags": [],
+      "updatedAt": "2027-01-02T05:33:48.088Z",
+      "restock": true
     },
     {
       "id": "llaveros-match-miles-y-gwen",
@@ -13560,7 +13576,8 @@
       "restockQty": "",
       "restockNote": "",
       "trending": false,
-      "updatedAt": "2027-01-02T04:14:19.844987"
+      "updatedAt": "2027-01-02T04:14:19.844987",
+      "options": []
     },
     {
       "id": "pin-snoopy-woodstock",
@@ -13596,7 +13613,8 @@
       "restockQty": "",
       "restockNote": "",
       "trending": false,
-      "updatedAt": "2027-01-02T04:14:19.844987"
+      "updatedAt": "2027-01-02T04:14:19.844987",
+      "options": []
     },
     {
       "id": "collares-match-spiderman-iman",
@@ -13627,7 +13645,8 @@
         "corazón imán"
       ],
       "vendor": "Sweetie.and.psycho",
-      "updatedAt": "2027-01-02T04:30:32.597315"
+      "updatedAt": "2027-01-02T04:30:32.597315",
+      "options": []
     }
   ],
   "home": {
