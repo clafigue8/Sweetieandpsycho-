@@ -51,7 +51,7 @@ a { color: inherit; }
   display: flex; align-items: center; gap: .6rem;
   color: var(--secondary);
 }
-.brand img { height: 44px; width: auto; border-radius: 6px; }
+.brand img { height: 46px; width: 46px; object-fit: cover; border-radius: 10px; }
 .header-left { display: flex; align-items: center; gap: .4rem; }
 .header-actions { display: flex; gap: .3rem; }
 .icon-btn {
