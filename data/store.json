@@ -218,7 +218,9 @@
       "keywords": [
         "por encargo"
       ],
-      "exclude": []
+      "exclude": [
+        "calentadores-rana-verde"
+      ]
     },
     {
       "id": "accesorios",
@@ -599,7 +601,7 @@
     {
       "id": "calentadores-rana-verde",
       "name": "Calentadores de rana verde a rayas",
-      "description": "Calentadores de punto a rayas en dos tonos de verde con carita de rana bordada y corazones rosa. 🐸💚\n\n📦 Por encargo: tarda de 20 a 25 días en llegar. Se encarga depositando la mitad del precio.",
+      "description": "Calentadores de punto a rayas en dos tonos de verde con carita de rana bordada y corazones rosa. 🐸💚",
       "price": 270,
       "comparePrice": 0,
       "images": [
@@ -607,20 +609,17 @@
       ],
       "collections": [
         "medias",
-        "sweet-girls",
-        "por-encargo"
+        "sweet-girls"
       ],
       "status": "active",
-      "stock": "",
+      "stock": 1,
       "optionName": "",
       "options": [],
       "paymentLink": "",
       "featured": false,
       "createdAt": "2026-12-01",
-      "tags": [
-        "por encargo"
-      ],
-      "preorder": true
+      "tags": [],
+      "updatedAt": "2027-01-02T07:15:59.757665"
     },
     {
       "id": "guantes-patita-gato",
