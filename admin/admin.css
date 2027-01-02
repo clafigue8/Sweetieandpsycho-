@@ -231,3 +231,4 @@ dialog form { padding: 1.2rem 1.4rem; }
 dialog.zoom { border: 0; border-radius: 14px; padding: .6rem; width: min(96vw, 700px); max-width: 96vw; text-align: center; }
 dialog.zoom::backdrop { background: rgba(0,0,0,.75); }
 dialog.zoom img { display: block; width: 100%; max-height: 80vh; object-fit: contain; margin-bottom: .5rem; }
+dialog.zoom .btn { margin: 0 .25rem; }

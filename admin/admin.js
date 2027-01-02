@@ -1020,7 +1020,28 @@
     const d = document.createElement("dialog"); d.className = "zoom";
     const full = document.createElement("img"); full.src = img.src; full.alt = "";
     const close = document.createElement("button"); close.type = "button"; close.className = "btn"; close.textContent = "Cerrar";
-    d.append(full, close); document.body.append(d);
+    // Descargar en JPG. El archivo se prepara al abrir para que el iPhone deje compartirlo al tocar.
+    const dl = document.createElement("button"); dl.type = "button"; dl.className = "btn ghost"; dl.textContent = "⬇ Descargar"; dl.disabled = true;
+    const name = (img.closest(".item, li, article")?.querySelector("b, strong, h3")?.textContent || "foto")
+      .normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-zA-Z0-9]+/g, "-").replace(/^-+|-+$/g, "").toLowerCase() || "foto";
+    let file = null;
+    const pre = new Image(); pre.crossOrigin = "anonymous";
+    pre.onload = () => {
+      const cv = document.createElement("canvas"); cv.width = pre.naturalWidth; cv.height = pre.naturalHeight;
+      const g = cv.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, cv.width, cv.height); g.drawImage(pre, 0, 0);
+      cv.toBlob((bl) => { if (bl) { file = new File([bl], name + ".jpg", { type: "image/jpeg" }); dl.disabled = false; } }, "image/jpeg", 0.93);
+    };
+    pre.src = img.src;
+    dl.addEventListener("click", async (ev) => {
+      ev.stopPropagation();
+      if (matchMedia("(pointer: coarse)").matches && navigator.canShare?.({ files: [file] })) {
+        try { await navigator.share({ files: [file] }); return; } catch (err) { if (err.name === "AbortError") return; }
+      }
+      const link = document.createElement("a"); link.href = URL.createObjectURL(file); link.download = file.name;
+      d.append(link); link.addEventListener("click", (x) => x.stopPropagation()); link.click(); link.remove();
+      setTimeout(() => URL.revokeObjectURL(link.href), 5000);
+    });
+    d.append(full, dl, close); document.body.append(d);
     d.addEventListener("click", () => d.close());
     d.addEventListener("close", () => d.remove());
     d.showModal();
