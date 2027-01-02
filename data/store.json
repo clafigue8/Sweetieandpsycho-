@@ -2066,7 +2066,7 @@
       "description": "",
       "price": 160,
       "comparePrice": 0,
-      "stock": 2,
+      "stock": 0,
       "images": [
         "assets/products/aritos-de-snoopy-mwuah3mf.png"
       ],
@@ -2077,16 +2077,17 @@
       "optionName": "",
       "options": [],
       "paymentLink": "",
-      "status": "active",
+      "status": "archived",
       "featured": true,
-      "restock": false,
+      "restock": true,
       "restockQty": "",
       "restockNote": "",
       "trending": false,
       "tags": [
         "Snoopy"
       ],
-      "createdAt": "2026-11-24"
+      "createdAt": "2026-11-24",
+      "updatedAt": "2027-01-02T07:12:19.714Z"
     },
     {
       "id": "calentadores-blancos",
@@ -2120,7 +2121,7 @@
       "description": "",
       "price": 540,
       "comparePrice": 0,
-      "stock": 1,
+      "stock": 0,
       "images": [
         "assets/products/snoopy-que-respira-mwuaehju.png"
       ],
@@ -2131,9 +2132,9 @@
       "optionName": "",
       "options": [],
       "paymentLink": "",
-      "status": "active",
+      "status": "archived",
       "featured": true,
-      "restock": false,
+      "restock": true,
       "restockQty": "",
       "restockNote": "",
       "trending": true,
@@ -2141,7 +2142,8 @@
         "Snoopy",
         "peluche"
       ],
-      "createdAt": "2026-11-24"
+      "createdAt": "2026-11-24",
+      "updatedAt": "2027-01-02T07:12:23.374Z"
     },
     {
       "id": "anillos-match-de-van-gogh",
@@ -2218,8 +2220,8 @@
         "accesorios",
         "anime-comics"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -2231,7 +2233,8 @@
         "Sanrio"
       ],
       "vendor": "Sweetie.and.psycho",
-      "updatedAt": "2027-01-02T05:36:20.434392"
+      "updatedAt": "2027-01-02T07:12:29.035Z",
+      "restock": true
     },
     {
       "id": "anillos-match-arana",
@@ -2717,8 +2720,8 @@
         "accesorios",
         "anime-comics"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -2729,7 +2732,8 @@
         "Oferta"
       ],
       "vendor": "Sweetie.and.psycho",
-      "updatedAt": "2027-01-02T05:36:20.434392"
+      "updatedAt": "2027-01-02T07:12:34.151Z",
+      "restock": true
     },
     {
       "id": "collar-unisex",
@@ -3267,7 +3271,7 @@
         "anime-comics"
       ],
       "status": "archived",
-      "stock": "",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -3278,10 +3282,11 @@
         "pines metálicos"
       ],
       "vendor": "Sweetie.and.psycho",
-      "restock": false,
+      "restock": true,
       "restockQty": "",
       "restockNote": "",
-      "trending": true
+      "trending": true,
+      "updatedAt": "2027-01-02T07:12:40.865Z"
     },
     {
       "id": "hoodie-spiderman-talla-m",
@@ -3374,8 +3379,8 @@
       "collections": [
         "anime-comics"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -3384,7 +3389,9 @@
       "tags": [
         "Spiderman"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:12:51.776Z",
+      "restock": true
     },
     {
       "id": "llavero-8",
@@ -3457,8 +3464,8 @@
         "collares",
         "anime-comics"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -3470,7 +3477,9 @@
         "collar",
         "Spiderman"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:12:54.538Z",
+      "restock": true
     },
     {
       "id": "set-de-6-anillos-2",
@@ -3534,8 +3543,8 @@
       "collections": [
         "anime-comics"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -3545,7 +3554,9 @@
         "peluche",
         "stitch"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:12:57.331Z",
+      "restock": true
     },
     {
       "id": "gancho-de-tulipanes",
@@ -3997,8 +4008,8 @@
       "collections": [
         "anime-comics"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -4008,7 +4019,9 @@
         "peluche",
         "stitch"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:13:02.556Z",
+      "restock": true
     },
     {
       "id": "calcetines-star-wars",
@@ -4035,7 +4048,8 @@
         "calcetines"
       ],
       "vendor": "Sweetie.and.psycho",
-      "updatedAt": "2026-12-18T04:20:28.095Z"
+      "updatedAt": "2027-01-02T07:13:04.975Z",
+      "restock": true
     },
     {
       "id": "calcetines-bob-esponja-y-patricio",
@@ -4351,7 +4365,7 @@
         "anime-comics"
       ],
       "status": "archived",
-      "stock": "",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -4360,7 +4374,9 @@
       "tags": [
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:13:11.957Z",
+      "restock": true
     },
     {
       "id": "pin-swiftie",
@@ -4431,8 +4447,8 @@
         "ropa",
         "anime-comics"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -4442,7 +4458,8 @@
         "Ropa",
         "Sanrio"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:13:22.636Z"
     },
     {
       "id": "hoodie-hombre-talla-s-m",
@@ -4989,7 +5006,7 @@
         "anime-comics"
       ],
       "status": "active",
-      "stock": "",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -4999,7 +5016,9 @@
         "anime",
         "Aritos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:13:27.781Z",
+      "restock": true
     },
     {
       "id": "pines-metalicos-2",
@@ -5800,8 +5819,8 @@
         "accesorios-match",
         "anime-comics"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -5814,7 +5833,8 @@
         "Joyería",
         "Sanrio"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:13:34.210Z"
     },
     {
       "id": "set-de-3-collares-2",
@@ -6397,8 +6417,8 @@
         "collares",
         "anime-comics"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -6407,7 +6427,9 @@
       "tags": [
         "collar"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:13:40.717Z",
+      "restock": true
     },
     {
       "id": "par-de-anillos-de-batman",
@@ -6545,8 +6567,8 @@
       "collections": [
         "anime-comics"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -6556,7 +6578,8 @@
         "peluche",
         "stitch"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:13:43.425Z"
     },
     {
       "id": "set-de-collar-y-anillo🌷",
@@ -6708,8 +6731,8 @@
       "collections": [
         "anime-comics"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -6719,7 +6742,8 @@
         "lamparas",
         "stitch"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:13:45.179Z"
     },
     {
       "id": "anillo-tulipan",
@@ -13666,7 +13690,8 @@
         "gato"
       ],
       "vendor": "Sweetie.and.psycho",
-      "updatedAt": "2027-01-02T06:53:24.628058"
+      "updatedAt": "2027-01-02T06:53:24.628058",
+      "options": []
     },
     {
       "id": "boina-punk-cuadros-cadenas",
@@ -13693,7 +13718,8 @@
         "gótico"
       ],
       "vendor": "Sweetie.and.psycho",
-      "updatedAt": "2027-01-02T06:53:24.628058"
+      "updatedAt": "2027-01-02T06:53:24.628058",
+      "options": []
     },
     {
       "id": "reloj-perlas-rosa",
@@ -13719,7 +13745,8 @@
         "rosa"
       ],
       "vendor": "Sweetie.and.psycho",
-      "updatedAt": "2027-01-02T06:53:24.628058"
+      "updatedAt": "2027-01-02T06:53:24.628058",
+      "options": []
     },
     {
       "id": "calentadores-peluche-blancos-largos",
@@ -13746,7 +13773,8 @@
         "blancos"
       ],
       "vendor": "Sweetie.and.psycho",
-      "updatedAt": "2027-01-02T06:55:50.273458"
+      "updatedAt": "2027-01-02T06:55:50.273458",
+      "options": []
     },
     {
       "id": "set-pulseras-punk-calaveras",
@@ -13774,7 +13802,8 @@
         "estrellas"
       ],
       "vendor": "Sweetie.and.psycho",
-      "updatedAt": "2027-01-02T06:53:24.628058"
+      "updatedAt": "2027-01-02T06:53:24.628058",
+      "options": []
     },
     {
       "id": "faja-estrella-animal-print",
@@ -13800,7 +13829,8 @@
         "y2k"
       ],
       "vendor": "Sweetie.and.psycho",
-      "updatedAt": "2027-01-02T06:55:50.273458"
+      "updatedAt": "2027-01-02T06:55:50.273458",
+      "options": []
     },
     {
       "id": "faja-estrella-negra",
@@ -13826,7 +13856,8 @@
         "negra"
       ],
       "vendor": "Sweetie.and.psycho",
-      "updatedAt": "2027-01-02T06:55:50.273458"
+      "updatedAt": "2027-01-02T06:55:50.273458",
+      "options": []
     },
     {
       "id": "collares-match-luna-y-planeta",
@@ -13854,7 +13885,8 @@
         "galaxia"
       ],
       "vendor": "Sweetie.and.psycho",
-      "updatedAt": "2027-01-02T06:55:50.273458"
+      "updatedAt": "2027-01-02T06:55:50.273458",
+      "options": []
     }
   ],
   "home": {
