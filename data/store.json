@@ -270,14 +270,6 @@
       ]
     },
     {
-      "id": "ofertas",
-      "name": "Black Fridays",
-      "description": "",
-      "image": "assets/collections/ofertas.webp",
-      "visible": true,
-      "keywords": []
-    },
-    {
       "id": "carteras",
       "name": "Carteras",
       "description": "",
@@ -2215,8 +2207,8 @@
       "id": "ganchitos-kuromi",
       "name": "Ganchitos Kuromi",
       "description": "",
-      "price": 65,
-      "comparePrice": 90,
+      "price": 90,
+      "comparePrice": 0,
       "images": [
         "assets/products/ganchitos-kuromi-1.webp",
         "assets/products/ganchitos-kuromi-2.webp",
@@ -2225,7 +2217,6 @@
       ],
       "collections": [
         "accesorios",
-        "ofertas",
         "anime-comics"
       ],
       "status": "active",
@@ -2240,7 +2231,8 @@
         "Oferta",
         "Sanrio"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "anillos-match-arana",
@@ -2276,8 +2268,8 @@
       "id": "anillo-de-engranaje",
       "name": "Anillo de Engranaje",
       "description": "",
-      "price": 80,
-      "comparePrice": 180,
+      "price": 180,
+      "comparePrice": 0,
       "images": [
         "assets/products/anillo-de-engranaje-1.webp",
         "assets/products/anillo-de-engranaje-2.webp",
@@ -2285,8 +2277,7 @@
       ],
       "collections": [
         "accesorios",
-        "accesorios-de-hombre",
-        "ofertas"
+        "accesorios-de-hombre"
       ],
       "status": "active",
       "stock": "",
@@ -2299,7 +2290,8 @@
         "Accesorios de hombre",
         "Oferta"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "lentes-cat-eyes-1",
@@ -2386,14 +2378,13 @@
       "id": "collar-mariposa-estilo-boho",
       "name": "Collar mariposa estilo boho",
       "description": "",
-      "price": 85,
-      "comparePrice": 160,
+      "price": 160,
+      "comparePrice": 0,
       "images": [
         "assets/products/collar-mariposa-estilo-boho-1.webp",
         "assets/products/collar-mariposa-estilo-boho-2.webp"
       ],
       "collections": [
-        "ofertas",
         "collares"
       ],
       "status": "active",
@@ -2408,14 +2399,15 @@
         "mariposa",
         "Oferta"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "anillos-match-26",
       "name": "Anillos Match",
       "description": "Material:cobre\n\nTalla Ajustable",
-      "price": 120,
-      "comparePrice": 290,
+      "price": 290,
+      "comparePrice": 0,
       "images": [
         "assets/products/anillos-match-26-1.webp",
         "assets/products/anillos-match-26-2.webp",
@@ -2424,7 +2416,6 @@
       ],
       "collections": [
         "accesorios",
-        "ofertas",
         "accesorios-match"
       ],
       "status": "active",
@@ -2439,7 +2430,8 @@
         "Match",
         "Oferta"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "collar-luna-y-amatista",
@@ -2716,15 +2708,14 @@
       "id": "gorra-the-punisher-marvel",
       "name": "Gorra The Punisher Marvel",
       "description": "",
-      "price": 120,
-      "comparePrice": 240,
+      "price": 240,
+      "comparePrice": 0,
       "images": [
         "assets/products/gorra-the-punisher-marvel-1.webp",
         "assets/products/gorra-the-punisher-marvel-2.webp"
       ],
       "collections": [
         "accesorios",
-        "ofertas",
         "anime-comics"
       ],
       "status": "active",
@@ -2738,7 +2729,8 @@
         "Gorra",
         "Oferta"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "collar-unisex",
@@ -2864,8 +2856,8 @@
       "id": "pulsera-estilo-italiana",
       "name": "Pulsera estilo Italiana",
       "description": "Acero Inoxidable y baño",
-      "price": 120,
-      "comparePrice": 280,
+      "price": 280,
+      "comparePrice": 0,
       "images": [
         "assets/products/pulsera-estilo-italiana-1.webp",
         "assets/products/pulsera-estilo-italiana-2.webp",
@@ -2873,9 +2865,7 @@
       ],
       "collections": [
         "accesorios",
-        "accesorios",
-        "accesorios-de-hombre",
-        "ofertas"
+        "accesorios-de-hombre"
       ],
       "status": "active",
       "stock": "",
@@ -2889,7 +2879,8 @@
         "Oferta",
         "pulseras"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "collar-corazon-azul",
@@ -3009,14 +3000,13 @@
       "id": "par-de-pines",
       "name": "Par de Pines",
       "description": "",
-      "price": 80,
-      "comparePrice": 170,
+      "price": 170,
+      "comparePrice": 0,
       "images": [
         "assets/products/par-de-pines-1.webp"
       ],
       "collections": [
         "accesorios",
-        "ofertas",
         "accesorios-match",
         "pines-metalicos"
       ],
@@ -3032,7 +3022,8 @@
         "Oferta",
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "collar-arana",
@@ -3094,13 +3085,12 @@
       "id": "pin-de-alicia",
       "name": "Pin de Alicia",
       "description": "",
-      "price": 40,
-      "comparePrice": 85,
+      "price": 85,
+      "comparePrice": 0,
       "images": [
         "assets/products/pin-de-alicia-1.webp"
       ],
       "collections": [
-        "ofertas",
         "pines-metalicos"
       ],
       "status": "archived",
@@ -3114,20 +3104,20 @@
         "Oferta",
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "llavero-spiderman",
       "name": "Llavero Spiderman",
       "description": "",
-      "price": 110,
-      "comparePrice": 190,
+      "price": 190,
+      "comparePrice": 0,
       "images": [
         "assets/products/llavero-spiderman-1.webp"
       ],
       "collections": [
         "accesorios",
-        "ofertas",
         "anime-comics"
       ],
       "status": "active",
@@ -3142,7 +3132,8 @@
         "Oferta",
         "Spiderman"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "calcetas-a-la-rodilla-1",
@@ -3561,15 +3552,14 @@
       "id": "gancho-de-tulipanes",
       "name": "Gancho de tulipanes",
       "description": "",
-      "price": 65,
-      "comparePrice": 110,
+      "price": 110,
+      "comparePrice": 0,
       "images": [
         "assets/products/gancho-de-tulipanes-1.webp",
         "assets/products/gancho-de-tulipanes-2.webp"
       ],
       "collections": [
         "accesorios",
-        "ofertas",
         "sweet-girls"
       ],
       "status": "active",
@@ -3585,7 +3575,8 @@
         "Oferta",
         "Tulipanes"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "pin-de-taylor-swift",
@@ -4051,13 +4042,12 @@
       "id": "calcetines-bob-esponja-y-patricio",
       "name": "Calcetines Bob esponja y Patricio",
       "description": "",
-      "price": 110,
-      "comparePrice": 250,
+      "price": 250,
+      "comparePrice": 0,
       "images": [
         "assets/products/calcetines-bob-esponja-y-patricio-1.webp"
       ],
       "collections": [
-        "ofertas",
         "medias",
         "psycho-girls"
       ],
@@ -4072,7 +4062,8 @@
         "calcetines",
         "Oferta"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "calcetines-con-manitas",
@@ -4534,14 +4525,15 @@
       "id": "anillo-ranita",
       "name": "Anillo Ranita",
       "description": "",
-      "price": 45,
-      "comparePrice": 95,
+      "price": 95,
+      "comparePrice": 0,
       "images": [
         "assets/products/anillo-ranita-1.webp",
         "assets/products/anillo-ranita-2.webp"
       ],
       "collections": [
-        "ofertas"
+        "anillos",
+        "accesorios"
       ],
       "status": "active",
       "stock": "",
@@ -4554,7 +4546,8 @@
         "Oferta",
         "rana"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "pin-metalico-44",
@@ -4640,8 +4633,8 @@
       "id": "set-de-3-ramitas",
       "name": "Rama para decoración",
       "description": "Mide 2mts",
-      "price": 50,
-      "comparePrice": 75,
+      "price": 75,
+      "comparePrice": 0,
       "images": [
         "assets/products/set-de-3-ramitas-1.webp",
         "assets/products/set-de-3-ramitas-2.webp",
@@ -4649,7 +4642,7 @@
         "assets/products/set-de-3-ramitas-4.webp"
       ],
       "collections": [
-        "ofertas"
+        "accesorios"
       ],
       "status": "active",
       "stock": "",
@@ -4661,7 +4654,8 @@
       "tags": [
         "Oferta"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "anillos-match-de-delfin",
@@ -4770,14 +4764,13 @@
       "id": "collar-pacman",
       "name": "Collar Pacman",
       "description": "",
-      "price": 55,
-      "comparePrice": 140,
+      "price": 140,
+      "comparePrice": 0,
       "images": [
         "assets/products/collar-pacman-1.webp",
         "assets/products/collar-pacman-2.webp"
       ],
       "collections": [
-        "ofertas",
         "collares"
       ],
       "status": "active",
@@ -4791,7 +4784,8 @@
         "collar",
         "Oferta"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "anillo-talla-7",
@@ -5142,15 +5136,14 @@
       "id": "llavero-kuromi",
       "name": "Llavero Kuromi",
       "description": "",
-      "price": 50,
-      "comparePrice": 75,
+      "price": 75,
+      "comparePrice": 0,
       "images": [
         "assets/products/llavero-kuromi-1.webp",
         "assets/products/llavero-kuromi-2.webp",
         "assets/products/llavero-kuromi-3.webp"
       ],
       "collections": [
-        "ofertas",
         "anime-comics"
       ],
       "status": "active",
@@ -5163,20 +5156,20 @@
       "tags": [
         "Oferta"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "llavero-match-de-gatitos",
       "name": "Llavero Match de Gatitos",
       "description": "",
-      "price": 50,
-      "comparePrice": 140,
+      "price": 140,
+      "comparePrice": 0,
       "images": [
         "assets/products/llavero-match-de-gatitos-1.webp"
       ],
       "collections": [
-        "accesorios",
-        "ofertas"
+        "accesorios"
       ],
       "status": "active",
       "stock": 1,
@@ -5189,7 +5182,8 @@
         "llavero",
         "Oferta"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "anillos-match-7",
@@ -5335,14 +5329,13 @@
       "id": "monedero-my-melody",
       "name": "Monedero My Melody",
       "description": "",
-      "price": 50,
-      "comparePrice": 90,
+      "price": 90,
+      "comparePrice": 0,
       "images": [
         "assets/products/monedero-my-melody-1.webp",
         "assets/products/monedero-my-melody-2.webp"
       ],
       "collections": [
-        "ofertas",
         "carteras",
         "anime-comics"
       ],
@@ -5357,7 +5350,8 @@
         "monedero",
         "Oferta"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "monedero-1",
@@ -6069,14 +6063,13 @@
       "id": "collares-best-friends",
       "name": "Collares Best Friends",
       "description": "Materido: Acero inoxidable",
-      "price": 90,
-      "comparePrice": 190,
+      "price": 190,
+      "comparePrice": 0,
       "images": [
         "assets/products/collares-best-friends-1.webp"
       ],
       "collections": [
         "accesorios",
-        "ofertas",
         "accesorios-match"
       ],
       "status": "active",
@@ -6091,7 +6084,8 @@
         "Match",
         "Oferta"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "sin-nombre-12feb_15-39",
@@ -6178,15 +6172,14 @@
       "id": "anillo-giratorio-antiestres",
       "name": "Anillo giratorio antiestrés",
       "description": "No incluye cajita\n\nTalla ajustable",
-      "price": 80,
-      "comparePrice": 190,
+      "price": 190,
+      "comparePrice": 0,
       "images": [
         "assets/products/anillo-giratorio-antiestres-1.webp"
       ],
       "collections": [
         "accesorios",
         "anillos",
-        "ofertas",
         "accesorios-de-plata-925",
         "sweet-girls"
       ],
@@ -6203,7 +6196,8 @@
         "Girasol",
         "Oferta"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "anillo-anti-estres-1",
@@ -6763,15 +6757,14 @@
       "id": "anillo-promesa",
       "name": "Anillo promesa",
       "description": "Talla 6\nMaterial: cobre",
-      "price": 120,
-      "comparePrice": 280,
+      "price": 280,
+      "comparePrice": 0,
       "images": [
         "assets/products/anillo-promesa-1.webp",
         "assets/products/anillo-promesa-2.webp"
       ],
       "collections": [
         "accesorios",
-        "ofertas",
         "accesorios-match"
       ],
       "status": "active",
@@ -6786,7 +6779,8 @@
         "Match",
         "Oferta"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "collar-match",
@@ -7811,8 +7805,8 @@
       "id": "brazalete-vikingo",
       "name": "Brazalete Vikingo",
       "description": "material: Aleación de zinc",
-      "price": 85,
-      "comparePrice": 190,
+      "price": 190,
+      "comparePrice": 0,
       "images": [
         "assets/products/brazalete-vikingo-1.webp",
         "assets/products/brazalete-vikingo-2.webp",
@@ -7820,9 +7814,7 @@
       ],
       "collections": [
         "accesorios",
-        "accesorios",
-        "accesorios-de-hombre",
-        "ofertas"
+        "accesorios-de-hombre"
       ],
       "status": "active",
       "stock": "",
@@ -7836,7 +7828,8 @@
         "Oferta",
         "pulseras"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "lentes-de-proteccion-azul-5",
@@ -10160,15 +10153,16 @@
       "id": "earcuff-2",
       "name": "Earcuff",
       "description": "",
-      "price": 50,
-      "comparePrice": 75,
+      "price": 75,
+      "comparePrice": 0,
       "images": [
         "assets/products/earcuff-2-1.webp",
         "assets/products/earcuff-2-2.webp",
         "assets/products/earcuff-2-3.webp"
       ],
       "collections": [
-        "ofertas"
+        "aritos",
+        "accesorios"
       ],
       "status": "active",
       "stock": "",
@@ -10180,7 +10174,8 @@
       "tags": [
         "Oferta"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "anillos-match-14",
@@ -11833,14 +11828,13 @@
       "id": "llavero-de-lotso",
       "name": "Llavero de lotso",
       "description": "",
-      "price": 50,
-      "comparePrice": 90,
+      "price": 90,
+      "comparePrice": 0,
       "images": [
         "assets/products/llavero-de-lotso-1.webp"
       ],
       "collections": [
-        "accesorios",
-        "ofertas"
+        "accesorios"
       ],
       "status": "active",
       "stock": 10,
@@ -11856,7 +11850,8 @@
       "restock": false,
       "restockQty": "",
       "restockNote": "",
-      "trending": false
+      "trending": false,
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "cartera-1",
@@ -12011,15 +12006,14 @@
       "id": "collar-doble-luna-y-sol",
       "name": "Collar doble luna y sol",
       "description": "",
-      "price": 80,
-      "comparePrice": 140,
+      "price": 140,
+      "comparePrice": 0,
       "images": [
         "assets/products/collar-doble-luna-y-sol-1.webp",
         "assets/products/collar-doble-luna-y-sol-2.webp",
         "assets/products/collar-doble-luna-y-sol-3.webp"
       ],
       "collections": [
-        "ofertas",
         "collares"
       ],
       "status": "archived",
@@ -12033,7 +12027,8 @@
         "collar",
         "Oferta"
       ],
-      "restock": true
+      "restock": true,
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "girasol-eterno-que-gira",
@@ -12280,8 +12275,8 @@
       "id": "brazalete-y-anillo-unisex",
       "name": "Brazalete y anillo unisex",
       "description": "Material : Aleación de zinc",
-      "price": 80,
-      "comparePrice": 250,
+      "price": 250,
+      "comparePrice": 0,
       "images": [
         "assets/products/brazalete-y-anillo-unisex-1.webp",
         "assets/products/brazalete-y-anillo-unisex-2.webp",
@@ -12291,7 +12286,6 @@
       "collections": [
         "accesorios",
         "accesorios-de-hombre",
-        "ofertas",
         "anillos"
       ],
       "status": "archived",
@@ -12307,14 +12301,15 @@
         "pulseras",
         "Set de anillos de hombre"
       ],
-      "restock": true
+      "restock": true,
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "soporte-para-celular",
       "name": "Soporte para celular",
       "description": "",
-      "price": 25,
-      "comparePrice": 75,
+      "price": 75,
+      "comparePrice": 0,
       "images": [
         "assets/products/soporte-para-celular-1.webp",
         "assets/products/soporte-para-celular-2.webp",
@@ -12323,8 +12318,7 @@
         "assets/products/soporte-para-celular-5.webp"
       ],
       "collections": [
-        "accesorios",
-        "ofertas"
+        "accesorios"
       ],
       "status": "active",
       "stock": 5,
@@ -12340,7 +12334,8 @@
       ],
       "restock": false,
       "restockQty": "",
-      "trending": false
+      "trending": false,
+      "updatedAt": "2027-01-02T05:36:20.434392"
     },
     {
       "id": "gama-chan-de-naruto",
