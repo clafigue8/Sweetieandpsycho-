@@ -444,7 +444,8 @@
         "pin",
         "pines",
         "broche"
-      ]
+      ],
+      "exclude": []
     },
     {
       "id": "ropa",
@@ -3125,7 +3126,7 @@
       "collections": [
         "pines-metalicos"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -3137,7 +3138,7 @@
         "pines metálicos"
       ],
       "vendor": "Sweetie.and.psycho",
-      "updatedAt": "2027-01-02T05:36:20.434392"
+      "updatedAt": "2027-01-02T07:24:25.247Z"
     },
     {
       "id": "llavero-spiderman",
@@ -3682,7 +3683,7 @@
       "collections": [
         "pines-metalicos"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -3692,7 +3693,8 @@
       "tags": [
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:24:37.861Z"
     },
     {
       "id": "pin-metalico-11",
@@ -3762,7 +3764,7 @@
         "pines-metalicos",
         "psycho-girls"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -3773,7 +3775,8 @@
         "goth",
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:24:43.559Z"
     },
     {
       "id": "pin-metalico-51",
@@ -3790,7 +3793,7 @@
         "pines-metalicos",
         "anime-comics"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -3801,7 +3804,8 @@
         "anime",
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:24:45.455Z"
     },
     {
       "id": "pin-metalico-55",
@@ -4366,7 +4370,7 @@
       "collections": [
         "pines-metalicos"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -4376,7 +4380,8 @@
       "tags": [
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:24:49.768Z"
     },
     {
       "id": "pin-de-levi-ackerman",
@@ -4393,7 +4398,7 @@
         "pines-metalicos",
         "anime-comics"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": 0,
       "optionName": "",
       "options": [],
@@ -4404,7 +4409,7 @@
         "pines metálicos"
       ],
       "vendor": "Sweetie.and.psycho",
-      "updatedAt": "2027-01-02T07:13:11.957Z",
+      "updatedAt": "2027-01-02T07:25:16.404Z",
       "restock": true
     },
     {
@@ -4421,7 +4426,7 @@
       "collections": [
         "pines-metalicos"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -4431,7 +4436,8 @@
       "tags": [
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:24:52.563Z"
     },
     {
       "id": "hoodie-nike-talla-s",
@@ -4530,7 +4536,7 @@
       "collections": [
         "pines-metalicos"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -4540,7 +4546,8 @@
       "tags": [
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:24:54.042Z"
     },
     {
       "id": "pin-metalico-29",
@@ -4555,7 +4562,7 @@
       "collections": [
         "pines-metalicos"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -4565,7 +4572,8 @@
       "tags": [
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:24:55.293Z"
     },
     {
       "id": "anillo-ranita",
@@ -4609,7 +4617,7 @@
       "collections": [
         "pines-metalicos"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -4620,7 +4628,8 @@
         "pines metálicos",
         "rana"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:25:14.663Z"
     },
     {
       "id": "gancho-de-flor",
@@ -4741,7 +4750,7 @@
       "collections": [
         "pines-metalicos"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -4751,7 +4760,8 @@
       "tags": [
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:25:13.175Z"
     },
     {
       "id": "pin-baby-yoda",
@@ -4768,7 +4778,7 @@
         "pines-metalicos",
         "anime-comics"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -4779,7 +4789,8 @@
         "pines metálicos",
         "stitch"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:24:58.609Z"
     },
     {
       "id": "pin-de-heisenberg",
@@ -4794,7 +4805,7 @@
       "collections": [
         "pines-metalicos"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -4804,7 +4815,8 @@
       "tags": [
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:25:02.215Z"
     },
     {
       "id": "collar-pacman",
@@ -4899,7 +4911,7 @@
       "collections": [
         "pines-metalicos"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -4909,7 +4921,8 @@
       "tags": [
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:25:03.884Z"
     },
     {
       "id": "pin-bateria-social",
@@ -4924,7 +4937,7 @@
       "collections": [
         "pines-metalicos"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -4934,7 +4947,8 @@
       "tags": [
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:25:04.829Z"
     },
     {
       "id": "anillo-de-promesa",
@@ -4980,7 +4994,7 @@
         "pines-metalicos",
         "anime-comics"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -4991,7 +5005,8 @@
         "anime",
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:25:08.246Z"
     },
     {
       "id": "set-de-pines-acrilicos",
@@ -5064,7 +5079,7 @@
       "collections": [
         "pines-metalicos"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -5074,7 +5089,8 @@
       "tags": [
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:25:09.828Z"
     },
     {
       "id": "pin-corazon-de-van-gogh",
@@ -5089,7 +5105,7 @@
       "collections": [
         "pines-metalicos"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -5099,7 +5115,8 @@
       "tags": [
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:25:11.850Z"
     },
     {
       "id": "pin-metalico-2",
@@ -5113,7 +5130,7 @@
       "collections": [
         "pines-metalicos"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -5123,7 +5140,8 @@
       "tags": [
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:25:17.976Z"
     },
     {
       "id": "pin-metalico-26",
@@ -11569,7 +11587,7 @@
       "collections": [
         "pines-metalicos"
       ],
-      "status": "archived",
+      "status": "active",
       "stock": "",
       "optionName": "",
       "options": [],
@@ -11579,7 +11597,8 @@
       "tags": [
         "pines metálicos"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:25:19.807Z"
     },
     {
       "id": "set-de-anillos-4",
