@@ -1014,6 +1014,17 @@
     const sug = data.products.filter((p) => !p.restock && isOut(p) && p.status !== "archived");
     $("#r-suggest").innerHTML = sug.length ? sug.map((p) => restockRow(p, true)).join("") : `<p class="empty">No hay otros agotados.</p>`;
   }
+  // Tocar la foto en "Por comprar" la muestra completa
+  $("#tab-restock").addEventListener("click", (e) => {
+    const img = e.target.closest("img"); if (!img) return;
+    const d = document.createElement("dialog"); d.className = "zoom";
+    const full = document.createElement("img"); full.src = img.src; full.alt = "";
+    const close = document.createElement("button"); close.type = "button"; close.className = "btn"; close.textContent = "Cerrar";
+    d.append(full, close); document.body.append(d);
+    d.addEventListener("click", () => d.close());
+    d.addEventListener("close", () => d.remove());
+    d.showModal();
+  });
   $("#tab-restock").addEventListener("click", (e) => {
     const b = e.target.closest("button[data-r]"); if (!b) return;
     const p = data.products[Number(b.dataset.i)];
