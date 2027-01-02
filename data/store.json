@@ -13597,6 +13597,37 @@
       "restockNote": "",
       "trending": false,
       "updatedAt": "2027-01-02T04:14:19.844987"
+    },
+    {
+      "id": "collares-match-spiderman-iman",
+      "name": "Collares match Spiderman con corazón imán",
+      "description": "Par de collares match de Spiderman y Gwen: dije rojo de Spiderman y dije blanco de Gwen con ojos rosados. Cadena plateada y corazón imán que se une al juntarlos. Uno para cada quien. 🕷️💞",
+      "price": 290,
+      "comparePrice": 0,
+      "images": [
+        "assets/products/collares-match-spiderman-iman-1.webp",
+        "assets/products/collares-match-spiderman-iman-2.webp",
+        "assets/products/collares-match-spiderman-iman-3.webp"
+      ],
+      "collections": [
+        "collares",
+        "accesorios-match",
+        "anime-comics"
+      ],
+      "status": "active",
+      "stock": 1,
+      "featured": false,
+      "createdAt": "2027-01-02T04:30:32.597315",
+      "tags": [
+        "spiderman",
+        "gwen",
+        "spider-gwen",
+        "match",
+        "pareja",
+        "corazón imán"
+      ],
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T04:30:32.597315"
     }
   ],
   "home": {
