@@ -6943,8 +6943,8 @@
         "accesorios",
         "psycho-girls"
       ],
-      "status": "active",
-      "stock": "",
+      "status": "archived",
+      "stock": 0,
       "optionName": "",
       "options": [],
       "paymentLink": "",
@@ -6954,7 +6954,9 @@
         "disfraz",
         "goth"
       ],
-      "vendor": "Sweetie.and.psycho"
+      "vendor": "Sweetie.and.psycho",
+      "updatedAt": "2027-01-02T07:41:07.699Z",
+      "restock": true
     },
     {
       "id": "collares-gatitos",
@@ -10248,31 +10250,6 @@
         "anillo",
         "Antiestrés",
         "luna"
-      ],
-      "vendor": "Sweetie.and.psycho"
-    },
-    {
-      "id": "pantuflas-de-tiburon-gris",
-      "name": "Pantuflas de tiburón gris",
-      "description": "",
-      "price": 190,
-      "comparePrice": 0,
-      "images": [
-        "assets/products/pantuflas-de-tiburon-gris-1.webp",
-        "assets/products/pantuflas-de-tiburon-gris-2.webp"
-      ],
-      "collections": [
-        "accesorios"
-      ],
-      "status": "active",
-      "stock": "",
-      "optionName": "",
-      "options": [],
-      "paymentLink": "",
-      "featured": false,
-      "createdAt": "2023-12-23",
-      "tags": [
-        "Pantuflas"
       ],
       "vendor": "Sweetie.and.psycho"
     },
