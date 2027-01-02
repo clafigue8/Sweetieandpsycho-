@@ -154,6 +154,7 @@ main { max-width: 1200px; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2.5rem) 4r
 .badge.dark { background: var(--text); color: var(--bg); }
 .card-body { padding: .8rem 1rem 1rem; }
 .card-body h3 { font-size: .98rem; font-weight: 600; margin: 0 0 .25rem; }
+.card-body h3 { display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis; }
 .price { font-weight: 700; color: var(--primary); }
 .price s { color: var(--muted); font-weight: 400; margin-left: .4rem; font-size: .9em; }
 .more { text-align: center; margin-top: 2rem; }
