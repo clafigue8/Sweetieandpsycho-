@@ -13545,6 +13545,77 @@
         "burbuja"
       ],
       "vendor": "Sweetie.and.psycho"
+    },
+    {
+      "id": "pin-snoopy-casita",
+      "name": "Pin Snoopy en su casita",
+      "description": "Pin metálico esmaltado de Snoopy durmiendo sobre su casita roja. Perfecto para mochilas, chaquetas y gorras. 🐶",
+      "price": 90,
+      "comparePrice": 0,
+      "images": [
+        "assets/products/pin-snoopy-casita-1.webp",
+        "assets/products/pin-snoopy-casita-2.webp"
+      ],
+      "collections": [
+        "pines-metalicos",
+        "anime-comics",
+        "sweet-girls"
+      ],
+      "status": "active",
+      "stock": 1,
+      "featured": false,
+      "createdAt": "2027-01-02T04:14:19.844987",
+      "tags": [
+        "snoopy",
+        "pin",
+        "peanuts"
+      ],
+      "optionImages": {
+        "Reze": "assets/products/pines-chainsaw-man-2.webp",
+        "Personaje con máscara": "assets/products/pines-chainsaw-man-3.webp",
+        "Denji": "assets/products/pines-chainsaw-man-4.webp",
+        "Pochita y tiburón": "assets/products/pines-chainsaw-man-5.webp"
+      },
+      "restockQty": "",
+      "restockNote": "",
+      "trending": false,
+      "updatedAt": "2027-01-02T04:14:19.844987"
+    },
+    {
+      "id": "pin-snoopy-woodstock",
+      "name": "Pin Snoopy y Woodstock",
+      "description": "Pin metálico esmaltado de Snoopy abrazando a Woodstock. Perfecto para mochilas, chaquetas y gorras. 💛",
+      "price": 90,
+      "comparePrice": 0,
+      "images": [
+        "assets/products/pin-snoopy-woodstock-1.webp",
+        "assets/products/pin-snoopy-woodstock-2.webp"
+      ],
+      "collections": [
+        "pines-metalicos",
+        "anime-comics",
+        "sweet-girls"
+      ],
+      "status": "active",
+      "stock": 1,
+      "featured": false,
+      "createdAt": "2027-01-02T04:14:19.844987",
+      "tags": [
+        "snoopy",
+        "woodstock",
+        "pin",
+        "peanuts"
+      ],
+      "optionImages": {
+        "Reze": "assets/products/pines-chainsaw-man-2.webp",
+        "Personaje con máscara": "assets/products/pines-chainsaw-man-3.webp",
+        "Denji": "assets/products/pines-chainsaw-man-4.webp",
+        "Pochita y tiburón": "assets/products/pines-chainsaw-man-5.webp"
+      },
+      "restockQty": "",
+      "restockNote": "",
+      "trending": false,
+      "updatedAt": "2027-01-02T04:14:19.844987"
     }
   ],
   "home": {
